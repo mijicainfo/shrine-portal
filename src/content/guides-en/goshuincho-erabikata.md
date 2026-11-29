@@ -77,8 +77,8 @@ The Japan Tourism Agency's multilingual commentary database (the commentary on t
 - **Watoji:** A shape bound with thread, which opens like a book.
 
 <figure class="not-prose my-8">
-<img src="/images/guides/goshuincho-guide/jabara.svg" alt="Illustration showing a closed goshuincho and the same book opened out like an accordion" width="960" height="250" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25" />
-<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">An image of a jabara goshuincho (closed, and opened out)</figcaption>
+<img src="/images/guides/goshuincho-guide/jabara-types.webp" alt="Illustration of an accordion-fold goshuin book, closed and spread out on a table (left), and Japanese thread-bound goshuin books, closed and open (right)" width="1376" height="768" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25" />
+<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">Accordion-fold (left) and thread-bound (right) goshuin books</figcaption>
 </figure>
 
 <div class="not-prose my-8 grid grid-cols-1 gap-4 sm:grid-cols-2">

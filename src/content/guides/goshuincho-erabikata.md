@@ -77,8 +77,8 @@ publishDate: 2026-11-24
 - **和綴じ（わとじ）：** 糸で綴じた形で、本のように開きます。
 
 <figure class="not-prose my-8">
-<img src="/images/guides/goshuincho-guide/jabara.svg" alt="閉じた御朱印帳と、同じ帳面を蛇腹のように広げた様子を示したイラスト" width="960" height="250" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25" />
-<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">蛇腹の御朱印帳のイメージ（閉じた状態と、広げた状態）</figcaption>
+<img src="/images/guides/goshuincho-guide/jabara-types.webp" alt="蛇腹の御朱印帳を閉じた状態と机に広げた状態（左）と、和綴じの御朱印帳を閉じた状態と開いた状態（右）を描いたイラスト" width="1376" height="768" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25" />
+<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">蛇腹（左）と和綴じ（右）の御朱印帳のイメージ</figcaption>
 </figure>
 
 <div class="not-prose my-8 grid grid-cols-1 gap-4 sm:grid-cols-2">

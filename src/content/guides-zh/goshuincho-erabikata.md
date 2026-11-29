@@ -77,8 +77,8 @@ publishDate: 2026-11-24
 - <strong>和綴式（わとじ）：</strong>以線裝訂的形式，像書一樣翻開。
 
 <figure class="not-prose my-8">
-<img src="/images/guides/goshuincho-guide/jabara.svg" alt="表示已闔上的御朱印帳，以及同一本冊子像蛇腹一樣展開的樣子的插圖" width="960" height="250" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25" />
-<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">蛇腹式御朱印帳的示意（闔上的狀態與展開的狀態）</figcaption>
+<img src="/images/guides/goshuincho-guide/jabara-types.webp" alt="插圖：左側為蛇腹式御朱印帳的闔起狀態與在桌上展開的樣子，右側為和綴裝訂御朱印帳的闔起與翻開狀態" width="1376" height="768" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25" />
+<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">蛇腹式（左）與和綴裝訂（右）御朱印帳示意圖</figcaption>
 </figure>
 
 <div class="not-prose my-8 grid grid-cols-1 gap-4 sm:grid-cols-2">

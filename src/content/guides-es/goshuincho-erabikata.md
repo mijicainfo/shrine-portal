@@ -77,8 +77,8 @@ La base de datos de textos explicativos multilingües de la Agencia de Turismo d
 - **Watoji (encuadernación japonesa cosida):** es una forma cosida con hilo, que se abre como un libro.
 
 <figure class="not-prose my-8">
-<img src="/images/guides/goshuincho-guide/jabara.svg" alt="Ilustración de un goshuincho cerrado y del mismo cuaderno desplegado como un acordeón" width="960" height="250" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25" />
-<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">Imagen de un goshuincho jabara (cerrado y desplegado)</figcaption>
+<img src="/images/guides/goshuincho-guide/jabara-types.webp" alt="Ilustración de un goshuincho plegado en acordeón, cerrado y extendido sobre una mesa (izquierda), y de goshuincho cosidos a la japonesa, cerrados y abierto (derecha)" width="1376" height="768" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25" />
+<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">Goshuincho en acordeón (izquierda) y cosido a la japonesa (derecha)</figcaption>
 </figure>
 
 <div class="not-prose my-8 grid grid-cols-1 gap-4 sm:grid-cols-2">

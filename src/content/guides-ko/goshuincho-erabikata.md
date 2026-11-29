@@ -77,8 +77,8 @@ publishDate: 2026-11-24
 - **와토지(和綴じ):** 실로 엮은 모양으로, 책처럼 펼칩니다.
 
 <figure class="not-prose my-8">
-<img src="/images/guides/goshuincho-guide/jabara.svg" alt="닫힌 고슈인초와, 같은 책자를 자바라처럼 펼친 모습을 나타낸 일러스트" width="960" height="250" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25" />
-<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">자바라 고슈인초의 이미지(닫힌 상태와 펼친 상태)</figcaption>
+<img src="/images/guides/goshuincho-guide/jabara-types.webp" alt="아코디언처럼 접는 고슈인초를 접은 상태와 책상 위에 펼친 모습(왼쪽), 실로 묶은 일본식 제본 고슈인초의 닫은 모습과 펼친 모습(오른쪽)을 그린 일러스트" width="1376" height="768" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25" />
+<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">자바라(아코디언식, 왼쪽)와 와토지(실 제본, 오른쪽) 고슈인초의 이미지</figcaption>
 </figure>
 
 <div class="not-prose my-8 grid grid-cols-1 gap-4 sm:grid-cols-2">

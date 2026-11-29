@@ -77,8 +77,8 @@ La base de données de textes explicatifs multilingues de l’Agence du tourisme
 - **Watoji (reliure japonaise) :** un carnet relié par un fil, qui s’ouvre comme un livre.
 
 <figure class="not-prose my-8">
-<img src="/images/guides/goshuincho-guide/jabara.svg" alt="Illustration d’un goshuincho fermé et du même carnet déplié en accordéon" width="960" height="250" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25" />
-<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">Un goshuincho jabara (en accordéon), fermé et déplié</figcaption>
+<img src="/images/guides/goshuincho-guide/jabara-types.webp" alt="Illustration d’un goshuincho plié en accordéon, fermé puis déplié sur une table (à gauche), et de goshuincho à reliure japonaise cousue, fermés et ouvert (à droite)" width="1376" height="768" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25" />
+<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">Goshuincho en accordéon (à gauche) et à reliure japonaise (à droite)</figcaption>
 </figure>
 
 <div class="not-prose my-8 grid grid-cols-1 gap-4 sm:grid-cols-2">
