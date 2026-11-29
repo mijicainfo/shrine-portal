@@ -131,6 +131,46 @@ publishDate: 2026-11-24
 </figure>
 </div>
 
+<div class="not-prose my-10 rounded-2xl border border-shrine-gold/30 bg-shrine-paper-dark p-5" data-aff-placement="recommended">
+<div class="flex flex-wrap items-center gap-2">
+  <span class="rounded bg-shrine-ink-soft/15 px-1.5 py-0.5 text-[10px] font-bold text-shrine-ink-soft">PR</span>
+  <p class="font-serif-jp text-lg font-bold text-shrine-ink">추천 고슈인초</p>
+</div>
+<p class="mt-1 text-sm leading-relaxed text-shrine-ink-soft">제본 방식과 크기가 다른 3가지를 골랐습니다. 가격과 재고는 판매 페이지에서 확인해 주세요.</p>
+<div class="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-3">
+  <div class="flex flex-col rounded-xl border border-shrine-gold/20 bg-white p-4">
+    <p class="text-xs font-bold text-shrine-vermillion-dark">큰 크기・자바라</p>
+    <a href="https://hb.afl.rakuten.co.jp/hgc/56c886ca.b45eb0da.56c886cb.c7bcc58d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkyoto-chisen%2F10000067%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Fkyoto-chisen%2F10000067%2F" target="_blank" rel="nofollow sponsored noopener" class="mt-2 block"><img src="https://hbb.afl.rakuten.co.jp/hgb/5a214189.1d1aac3f.5a21418a.60f5f348/?me_id=1356718&amp;item_id=10000067&amp;pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fkyoto-chisen%2Fcabinet%2Fcompass1649313958.jpg%3F_ex%3D240x240&amp;s=240x240&amp;t=pict" alt="비취색 꽃무늬 금란 표지(교토 치센)" width="240" height="240" loading="lazy" decoding="async" class="mx-auto aspect-square w-full max-w-[240px] object-contain" /></a>
+    <p class="mt-2 text-sm font-bold leading-snug text-shrine-ink">비취색 꽃무늬 금란 표지(교토 치센)</p>
+    <p class="mt-1 text-xs leading-relaxed text-shrine-ink-soft">자바라(아코디언식)／약 18×12cm／48페이지</p>
+    <div class="mt-auto space-y-2 pt-3">
+      <a href="https://hb.afl.rakuten.co.jp/hgc/56c886ca.b45eb0da.56c886cb.c7bcc58d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkyoto-chisen%2F10000067%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Fkyoto-chisen%2F10000067%2F" target="_blank" rel="nofollow sponsored noopener" class="block rounded-full bg-shrine-vermillion-dark px-4 py-2 text-center text-sm font-bold text-white no-underline">라쿠텐 이치바에서 보기(일본어)</a>
+      <a href="https://www.amazon.co.jp/s?k=%E5%BE%A1%E6%9C%B1%E5%8D%B0%E5%B8%B3%20%E8%9B%87%E8%85%B9%20%E5%A4%A7%E5%88%A4&amp;language=en_US&amp;tag=shrine036-22" target="_blank" rel="nofollow sponsored noopener" class="block text-center text-xs text-shrine-vermillion-dark underline">일본 아마존에서 큰 자바라 찾기 →</a>
+    </div>
+  </div>
+  <div class="flex flex-col rounded-xl border border-shrine-gold/20 bg-white p-4">
+    <p class="text-xs font-bold text-shrine-vermillion-dark">작은 크기・자바라</p>
+    <a href="https://hb.afl.rakuten.co.jp/hgc/56c886ca.b45eb0da.56c886cb.c7bcc58d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkochiseihon%2Fkoshu-hagi21%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Fkochiseihon%2Fkoshu-hagi21%2F" target="_blank" rel="nofollow sponsored noopener" class="mt-2 block"><img src="https://hbb.afl.rakuten.co.jp/hgb/5a214441.2a94b911.5a214442.c812fe22/?me_id=1313724&amp;item_id=10000049&amp;pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fkochiseihon%2Fcabinet%2Fjakin%2F04491219%2Fimgrc0066604745.jpg%3F_ex%3D240x240&amp;s=240x240&amp;t=pict" alt="조주기가 니시진 금란 표지(고치 세이혼)" width="240" height="240" loading="lazy" decoding="async" class="mx-auto aspect-square w-full max-w-[240px] object-contain" /></a>
+    <p class="mt-2 text-sm font-bold leading-snug text-shrine-ink">조주기가 니시진 금란 표지(고치 세이혼)</p>
+    <p class="mt-1 text-xs leading-relaxed text-shrine-ink-soft">자바라(아코디언식)／약 11×16cm／48페이지</p>
+    <div class="mt-auto space-y-2 pt-3">
+      <a href="https://hb.afl.rakuten.co.jp/hgc/56c886ca.b45eb0da.56c886cb.c7bcc58d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkochiseihon%2Fkoshu-hagi21%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Fkochiseihon%2Fkoshu-hagi21%2F" target="_blank" rel="nofollow sponsored noopener" class="block rounded-full bg-shrine-vermillion-dark px-4 py-2 text-center text-sm font-bold text-white no-underline">라쿠텐 이치바에서 보기(일본어)</a>
+      <a href="https://www.amazon.co.jp/s?k=%E5%BE%A1%E6%9C%B1%E5%8D%B0%E5%B8%B3%20%E8%9B%87%E8%85%B9%2011%C3%9716&amp;language=en_US&amp;tag=shrine036-22" target="_blank" rel="nofollow sponsored noopener" class="block text-center text-xs text-shrine-vermillion-dark underline">일본 아마존에서 작은 자바라 찾기 →</a>
+    </div>
+  </div>
+  <div class="flex flex-col rounded-xl border border-shrine-gold/20 bg-white p-4">
+    <p class="text-xs font-bold text-shrine-vermillion-dark">와토지</p>
+    <a href="https://hb.afl.rakuten.co.jp/hgc/56c886ca.b45eb0da.56c886cb.c7bcc58d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhotokudo%2Fapd008%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Fhotokudo%2Fapd008%2F" target="_blank" rel="nofollow sponsored noopener" class="mt-2 block"><img src="https://hbb.afl.rakuten.co.jp/hgb/5a214498.c2703610.5a214499.e94f851a/?me_id=1270375&amp;item_id=10000112&amp;pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fhotokudo%2Fcabinet%2Fnokyotyo%2Fsyuintyo%2F60-black1.jpg%3F_ex%3D240x240&amp;s=240x240&amp;t=pict" alt="꽃무늬 당초 책 형식・커버 포함(고야산 호토쿠도)" width="240" height="240" loading="lazy" decoding="async" class="mx-auto aspect-square w-full max-w-[240px] object-contain" /></a>
+    <p class="mt-2 text-sm font-bold leading-snug text-shrine-ink">꽃무늬 당초 책 형식・커버 포함(고야산 호토쿠도)</p>
+    <p class="mt-1 text-xs leading-relaxed text-shrine-ink-soft">와토지(실 제본)／커버 포함 약 18×13.6cm／60페이지</p>
+    <div class="mt-auto space-y-2 pt-3">
+      <a href="https://hb.afl.rakuten.co.jp/hgc/56c886ca.b45eb0da.56c886cb.c7bcc58d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhotokudo%2Fapd008%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Fhotokudo%2Fapd008%2F" target="_blank" rel="nofollow sponsored noopener" class="block rounded-full bg-shrine-vermillion-dark px-4 py-2 text-center text-sm font-bold text-white no-underline">라쿠텐 이치바에서 보기(일본어)</a>
+      <a href="https://www.amazon.co.jp/s?k=%E5%BE%A1%E6%9C%B1%E5%8D%B0%E5%B8%B3%20%E5%92%8C%E7%B6%B4%E3%81%98&amp;language=en_US&amp;tag=shrine036-22" target="_blank" rel="nofollow sponsored noopener" class="block text-center text-xs text-shrine-vermillion-dark underline">일본 아마존에서 와토지 찾기 →</a>
+    </div>
+  </div>
+</div>
+</div>
+
 ## 들고 다니기: 주머니와 케이스
 
 고슈인초를 넣는 주머니나 케이스를 수여하는 신사도 있습니다.

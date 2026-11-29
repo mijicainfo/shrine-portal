@@ -131,6 +131,46 @@ publishDate: 2026-11-24
 </figure>
 </div>
 
+<div class="not-prose my-10 rounded-2xl border border-shrine-gold/30 bg-shrine-paper-dark p-5" data-aff-placement="recommended">
+<div class="flex flex-wrap items-center gap-2">
+  <span class="rounded bg-shrine-ink-soft/15 px-1.5 py-0.5 text-[10px] font-bold text-shrine-ink-soft">PR</span>
+  <p class="font-serif-jp text-lg font-bold text-shrine-ink">オススメ御朱印帳</p>
+</div>
+<p class="mt-1 text-sm leading-relaxed text-shrine-ink-soft">形と大きさが違う3点を選びました。値段や在庫は、販売ページでご確認ください。</p>
+<div class="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-3">
+  <div class="flex flex-col rounded-xl border border-shrine-gold/20 bg-white p-4">
+    <p class="text-xs font-bold text-shrine-vermillion-dark">大きめ・蛇腹</p>
+    <a href="https://hb.afl.rakuten.co.jp/hgc/56c886ca.b45eb0da.56c886cb.c7bcc58d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkyoto-chisen%2F10000067%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Fkyoto-chisen%2F10000067%2F" target="_blank" rel="nofollow sponsored noopener" class="mt-2 block"><img src="https://hbb.afl.rakuten.co.jp/hgb/5a214189.1d1aac3f.5a21418a.60f5f348/?me_id=1356718&amp;item_id=10000067&amp;pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fkyoto-chisen%2Fcabinet%2Fcompass1649313958.jpg%3F_ex%3D240x240&amp;s=240x240&amp;t=pict" alt="翡翠花吹雪の金襴表紙（京都ちせん）" width="240" height="240" loading="lazy" decoding="async" class="mx-auto aspect-square w-full max-w-[240px] object-contain" /></a>
+    <p class="mt-2 text-sm font-bold leading-snug text-shrine-ink">翡翠花吹雪の金襴表紙（京都ちせん）</p>
+    <p class="mt-1 text-xs leading-relaxed text-shrine-ink-soft">蛇腹式／約18×12cm／48ページ</p>
+    <div class="mt-auto space-y-2 pt-3">
+      <a href="https://hb.afl.rakuten.co.jp/hgc/56c886ca.b45eb0da.56c886cb.c7bcc58d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkyoto-chisen%2F10000067%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Fkyoto-chisen%2F10000067%2F" target="_blank" rel="nofollow sponsored noopener" class="block rounded-full bg-shrine-vermillion-dark px-4 py-2 text-center text-sm font-bold text-white no-underline">楽天市場で見る</a>
+      <a href="https://www.amazon.co.jp/s?k=%E5%BE%A1%E6%9C%B1%E5%8D%B0%E5%B8%B3%20%E8%9B%87%E8%85%B9%20%E5%A4%A7%E5%88%A4&amp;tag=shrine036-22" target="_blank" rel="nofollow sponsored noopener" class="block text-center text-xs text-shrine-vermillion-dark underline">Amazonで大判の蛇腹を探す →</a>
+    </div>
+  </div>
+  <div class="flex flex-col rounded-xl border border-shrine-gold/20 bg-white p-4">
+    <p class="text-xs font-bold text-shrine-vermillion-dark">小さめ・蛇腹</p>
+    <a href="https://hb.afl.rakuten.co.jp/hgc/56c886ca.b45eb0da.56c886cb.c7bcc58d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkochiseihon%2Fkoshu-hagi21%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Fkochiseihon%2Fkoshu-hagi21%2F" target="_blank" rel="nofollow sponsored noopener" class="mt-2 block"><img src="https://hbb.afl.rakuten.co.jp/hgb/5a214441.2a94b911.5a214442.c812fe22/?me_id=1313724&amp;item_id=10000049&amp;pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fkochiseihon%2Fcabinet%2Fjakin%2F04491219%2Fimgrc0066604745.jpg%3F_ex%3D240x240&amp;s=240x240&amp;t=pict" alt="鳥獣戯画の西陣金襴表紙（高知製本）" width="240" height="240" loading="lazy" decoding="async" class="mx-auto aspect-square w-full max-w-[240px] object-contain" /></a>
+    <p class="mt-2 text-sm font-bold leading-snug text-shrine-ink">鳥獣戯画の西陣金襴表紙（高知製本）</p>
+    <p class="mt-1 text-xs leading-relaxed text-shrine-ink-soft">蛇腹式／約11×16cm／48ページ</p>
+    <div class="mt-auto space-y-2 pt-3">
+      <a href="https://hb.afl.rakuten.co.jp/hgc/56c886ca.b45eb0da.56c886cb.c7bcc58d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkochiseihon%2Fkoshu-hagi21%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Fkochiseihon%2Fkoshu-hagi21%2F" target="_blank" rel="nofollow sponsored noopener" class="block rounded-full bg-shrine-vermillion-dark px-4 py-2 text-center text-sm font-bold text-white no-underline">楽天市場で見る</a>
+      <a href="https://www.amazon.co.jp/s?k=%E5%BE%A1%E6%9C%B1%E5%8D%B0%E5%B8%B3%20%E8%9B%87%E8%85%B9%2011%C3%9716&amp;tag=shrine036-22" target="_blank" rel="nofollow sponsored noopener" class="block text-center text-xs text-shrine-vermillion-dark underline">Amazonで小型の蛇腹を探す →</a>
+    </div>
+  </div>
+  <div class="flex flex-col rounded-xl border border-shrine-gold/20 bg-white p-4">
+    <p class="text-xs font-bold text-shrine-vermillion-dark">和綴じ</p>
+    <a href="https://hb.afl.rakuten.co.jp/hgc/56c886ca.b45eb0da.56c886cb.c7bcc58d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhotokudo%2Fapd008%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Fhotokudo%2Fapd008%2F" target="_blank" rel="nofollow sponsored noopener" class="mt-2 block"><img src="https://hbb.afl.rakuten.co.jp/hgb/5a214498.c2703610.5a214499.e94f851a/?me_id=1270375&amp;item_id=10000112&amp;pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fhotokudo%2Fcabinet%2Fnokyotyo%2Fsyuintyo%2F60-black1.jpg%3F_ex%3D240x240&amp;s=240x240&amp;t=pict" alt="華紋唐草のブック式・カバー付き（高野山法徳堂）" width="240" height="240" loading="lazy" decoding="async" class="mx-auto aspect-square w-full max-w-[240px] object-contain" /></a>
+    <p class="mt-2 text-sm font-bold leading-snug text-shrine-ink">華紋唐草のブック式・カバー付き（高野山法徳堂）</p>
+    <p class="mt-1 text-xs leading-relaxed text-shrine-ink-soft">和綴じ／カバー装着時 約18×13.6cm／60ページ</p>
+    <div class="mt-auto space-y-2 pt-3">
+      <a href="https://hb.afl.rakuten.co.jp/hgc/56c886ca.b45eb0da.56c886cb.c7bcc58d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhotokudo%2Fapd008%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Fhotokudo%2Fapd008%2F" target="_blank" rel="nofollow sponsored noopener" class="block rounded-full bg-shrine-vermillion-dark px-4 py-2 text-center text-sm font-bold text-white no-underline">楽天市場で見る</a>
+      <a href="https://www.amazon.co.jp/s?k=%E5%BE%A1%E6%9C%B1%E5%8D%B0%E5%B8%B3%20%E5%92%8C%E7%B6%B4%E3%81%98&amp;tag=shrine036-22" target="_blank" rel="nofollow sponsored noopener" class="block text-center text-xs text-shrine-vermillion-dark underline">Amazonで和綴じを探す →</a>
+    </div>
+  </div>
+</div>
+</div>
+
 ## 持ち運び：袋やケース
 
 御朱印帳を入れる袋やケースを授与している神社もあります。
