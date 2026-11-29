@@ -359,6 +359,7 @@ export const tripCityIds: Record<string, number> = {
   "新潟県|長岡市": 50128,
   "埼玉県|加須市": 111476,
   "青森県|つがる市": 99389,
+  "秋田県|男鹿市": 50199,
 };
 
 /**
@@ -591,4 +592,5 @@ export const tripActivityCityIds: Record<string, number> = {
   "新潟県|長岡市": 56614,
   "埼玉県|加須市": 56781,
   "青森県|つがる市": 57221,
+  "秋田県|男鹿市": 57157,
 };
