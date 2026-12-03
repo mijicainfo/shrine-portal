@@ -17,7 +17,8 @@ const liveLangs = await availableLangs(basePath);
 const listPath = basePath.startsWith('/guides/') ? '/guides/' : '/shrines/';
 const buildPath = (lang: Locale) => {
   const target = liveLangs.includes(lang) ? basePath : listPath;
-  return lang === 'ja' ? target : `/${lang}${target === '/' ? '' : target}`;
+  // Keep the trailing slash (`/en/`, not `/en`): the bare form 308-redirects, which Search Console reports as "page with redirect".
+  return lang === 'ja' ? target : `/${lang}${target}`;
 };
 
 const links = [
