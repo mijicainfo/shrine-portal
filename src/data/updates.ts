@@ -43,6 +43,19 @@ export interface UpdateEntry {
 // translated line per locale (and an optional `href`).
 export const updates: UpdateEntry[] = [
   {
+    date: '2026-12-03',
+    category: 'guide',
+    note: {
+      ja: '特集記事「合格祈願の神社11選｜受験・資格試験で参拝したい神社」を公開しました',
+      en: 'Published a new featured guide: "11 Shrines for Exam Success: Where to Pray Before an Entrance or Certification Exam"',
+      zh: '發布了新的精選文章「合格祈願神社11選｜考試・資格測驗前想參拜的神社」',
+      es: 'Publicamos un nuevo artículo destacado: "11 santuarios para pedir éxito en los exámenes"',
+      fr: 'Publication d’un nouvel article à la une : « 11 sanctuaires pour réussir ses examens »',
+      ko: '새로운 특집 기사 "합격 기원 신사 11선｜입시・자격시험 전에 참배하고 싶은 신사"를 공개했습니다',
+      href: '/guides/goukaku-kigan-jinja/',
+    },
+  },
+  {
     date: '2026-11-30',
     shrineSlugs: ['higashi-fushimi-inari-jinja', 'shinzan-jinja-oga', 'shitaya-jinja', 'hakusan-jinja-tokyo', 'jiyugaoka-kumano-jinja'],
   },
@@ -61,19 +74,6 @@ export const updates: UpdateEntry[] = [
       fr: 'Nous avons ajouté des idées à Tokyo et dans le Kanto au guide de l’année du Mouton 2027',
       ko: '특집 기사 "2027년 양의 해 참배 가이드"에 도쿄・간토의 참배지 안내를 추가했습니다',
       href: '/guides/hitsujidoshi-2027/',
-    },
-  },
-  {
-    date: '2026-11-24',
-    category: 'guide',
-    note: {
-      ja: '特集記事「御朱印帳の選び方｜入手場所・形・値段の違いを解説」を公開しました',
-      en: 'Published a new featured guide: "How to Choose a Goshuincho: Where to Get One, Shapes and Prices Compared"',
-      zh: '發布了新的精選文章「御朱印帳的選擇方式｜取得地點、形式、價格的差異解說」',
-      es: 'Publicamos un nuevo artículo destacado: "Cómo elegir un goshuincho: dónde conseguirlo, formas y precios"',
-      fr: 'Publication d’un nouvel article à la une : « Comment choisir son goshuincho : où l’obtenir, forme, prix et différences expliqués »',
-      ko: '새로운 특집 기사 "고슈인초(御朱印帳) 고르는 법｜구하는 곳・모양・가격의 차이를 설명"를 공개했습니다',
-      href: '/guides/goshuincho-erabikata/',
     },
   },
   {
