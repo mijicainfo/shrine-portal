@@ -19,13 +19,24 @@ entries:
     note: "Benten Jinja is a small shrine on Bentenjima, an islet in Lake Shikaribetsu, Hokkaido. The islet is introduced as home to an enshrined Benzaiten, and every July the \"Hakujahime Matsuri\" (White Snake Princess Festival) is held on the lakeshore, featuring a dance inspired by the lake's \"Hakujahime Monogatari\" (White Snake Princess story). According to tourism information, the dance is based on a legend in which a white snake led Ainu villagers to the lake and saved them from crop failure; its highlight is a snake dance by a 13-meter parent snake and an 8-meter young snake. The islet is normally closed to visitors, so worship is generally done by viewing the torii gate from the lakeshore or a sightseeing boat."
 ---
 
-## Tips for Visiting White Snake Shrines
+## What Are White Snake Shrines? Tips for Visiting White Snake and Snake-Deity Shrines
 
 In Japan, snakes have long been associated with water and bountiful harvests. White snakes in particular are said, in folk belief, to be messengers or manifestations of Benzaiten and to bring financial luck. These are traditions of popular faith, however, and how a snake is enshrined, and why, differs from shrine to shrine.
 
 The shrines in this guide are a varied group: some enshrine the white snake itself, some are tied to Benzaiten or Ugajin, some overlap with dragon-deity worship, and one is an Inari shrine whose sub-shrines preserve snake lore. Most of these stories are traditions handed down by the shrines themselves and have not been verified as historical fact. Likewise, the blessings mentioned here are simply the beliefs each shrine conveys.
 
 At many snake-related shrines, snake days (mi-no-hi, which come around every 12 days, named for the "snake" in the Chinese zodiac) and Tsuchinoto-mi days (once every 60 days) are treated as special festival days, and limited-edition amulets and goshuin may be prepared.
+
+## Choosing by Region
+
+- **Kanto**: [Hebikubo Jinja](/en/shrines/hebikubo-jinja/) (Shinagawa, Tokyo), [Ikejiri Inari Shrine](/en/shrines/ikejiri-inari-jinja/) (Setagaya, Tokyo), [Zeniarai Benzaiten Ugafuku Shrine](/en/shrines/zeniarai-benzaiten-jinja/) (Kamakura), [Enoshima Jinja](/en/shrines/enoshima-jinja/) (Enoshima)
+- **Hokuriku**: [Kanazawa Jinja](/en/shrines/kanazawa-jinja/) (Ishikawa)
+- **Chugoku**: [Iwakuni Shirohebi Shrine](/en/shrines/iwakuni-shirohebi-jinja/) (Iwakuni, Yamaguchi)
+- **Hokkaido**: [Benten Jinja](/en/shrines/benten-jinja-shikaribetsu/) (Lake Shikaribetsu)
+
+## Can You See a Living White Snake?
+
+Of the seven shrines in this guide, the only one whose official website says visitors can see living white snakes is [Iwakuni Shirohebi Shrine](/en/shrines/iwakuni-shirohebi-jinja/) in Iwakuni (at the viewing facility next to the shrine). For the other shrines, this guide has not confirmed that white snakes can be seen. Please check the official website in advance for whether viewing is available and for the hours.
 
 ## Things to Keep in Mind When You Visit
 
