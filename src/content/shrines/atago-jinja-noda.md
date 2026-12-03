@@ -1,5 +1,5 @@
 ---
-name: "愛宕神社"
+name: "愛宕神社（野田）"
 kana: "あたごじんじゃ"
 prefecture: "千葉県"
 city: "野田市"

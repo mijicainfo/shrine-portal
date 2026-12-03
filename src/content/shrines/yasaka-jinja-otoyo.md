@@ -1,5 +1,5 @@
 ---
-name: "八坂神社"
+name: "八坂神社（大豊）"
 kana: "やさかじんじゃ"
 prefecture: "高知県"
 city: "大豊町"
