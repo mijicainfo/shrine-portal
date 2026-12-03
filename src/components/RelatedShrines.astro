@@ -11,7 +11,7 @@ const { shrines, heading } = Astro.props;
 ---
 
 {shrines.length > 0 && (
-  <section class="mt-10">
+  <section class="mt-10" data-link-block="related-shrines">
     <h2 class="font-serif-jp text-xl font-bold text-shrine-ink">{heading}</h2>
     <div class="mt-4 grid gap-4 sm:grid-cols-3">
       {shrines.map((shrine) => <ShrineCard shrine={shrine} />)}

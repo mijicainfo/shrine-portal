@@ -101,3 +101,50 @@ function initAffiliateClickTracking() {
 }
 
 initAffiliateClickTracking();
+
+/**
+ * サイト内リンクのクリック位置（link_block）。回遊導線のどこが使われているかを GA4 で見るため。
+ * 各ブロックの data-link-block を使い、印がないものは header / footer / article-body / other。
+ */
+function detectLinkBlock(link: HTMLAnchorElement): string {
+  const marked = link.closest<HTMLElement>('[data-link-block]');
+  if (marked?.dataset.linkBlock) return marked.dataset.linkBlock;
+  if (link.closest('header')) return 'header';
+  if (link.closest('footer')) return 'footer';
+  if (link.closest('.prose')) return 'article-body';
+  return 'other';
+}
+
+/** リンク先の種類（言語の接頭辞を除いて判定する）。 */
+function detectLinkTarget(pathname: string): string {
+  const path = pathname.replace(/^\/(en|zh|es|fr|ko)(?=\/|$)/, '') || '/';
+  if (path === '/') return 'home';
+  if (/^\/shrines\/[^/]+\/?$/.test(path)) return 'shrine';
+  if (/^\/shrines\/?$/.test(path)) return 'shrine-list';
+  if (/^\/guides\/[^/]+\/?$/.test(path)) return 'guide';
+  if (/^\/guides\/?$/.test(path)) return 'guide-list';
+  if (/^\/calendar(\/|$)/.test(path)) return 'calendar';
+  if (/^\/glossary(\/|$)/.test(path)) return 'glossary';
+  if (/^\/deities(\/|$)/.test(path)) return 'deities';
+  if (/^\/travel(\/|$)/.test(path)) return 'travel';
+  return 'other';
+}
+
+function initInternalLinkTracking() {
+  document.addEventListener('click', (event) => {
+    const link = (event.target as HTMLElement).closest?.('a[href]') as HTMLAnchorElement | null;
+    if (!link) return;
+    // 同じサイト内の別ページへのリンクだけを数える（外部・アフィリエイト・ページ内のジャンプは除く）
+    if (link.origin !== window.location.origin) return;
+    if (link.pathname === window.location.pathname && link.hash) return;
+    const gtag = (window as typeof window & { gtag?: (...args: unknown[]) => void }).gtag;
+    gtag?.('event', 'internal_link_click', {
+      link_block: detectLinkBlock(link),
+      link_target: detectLinkTarget(link.pathname),
+      link_url: link.pathname,
+      page_path: window.location.pathname,
+    });
+  });
+}
+
+initInternalLinkTracking();

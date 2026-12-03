@@ -1,13 +1,11 @@
 ---
 // 神社ページから、その神社を紹介している特集記事へのリンクを出す。
-// 対象の特集は下の FEATURES に足していく（entries にその神社がある特集だけが表示される）。
-import { getPublishedEntry } from '../lib/content';
+// 特集記事の entries から逆引きして自動で出す（手で登録する必要はない）。新しい順に最大3本。
+import { getPublished } from '../lib/content';
 
 interface Props {
   shrineId: string;
 }
-
-const FEATURES = ['hitsujidoshi-2027'];
 
 type Lang = 'ja' | 'en' | 'zh' | 'es' | 'fr' | 'ko';
 const supportedLangs: Lang[] = ['en', 'zh', 'es', 'fr', 'ko'];
@@ -22,14 +20,18 @@ const heading = {
   fr: 'Articles qui présentent ce sanctuaire',
   ko: '이 신사를 소개한 특집 기사',
 }[lang];
+const MAX_LINKS = 3;
 
 const { shrineId } = Astro.props;
-const guides = await Promise.all(FEATURES.map((id) => getPublishedEntry(collection[lang], id)));
-const hits = guides.flatMap((g) => (g && g.data.entries.some((e) => e.shrineId === shrineId) ? [g] : []));
+const guides = await getPublished(collection[lang]);
+const hits = guides
+  .filter((g) => g.data.entries?.some((e: { shrineId: string }) => e.shrineId === shrineId))
+  .sort((a, b) => b.data.publishDate.valueOf() - a.data.publishDate.valueOf())
+  .slice(0, MAX_LINKS);
 ---
 
 {hits.length > 0 && (
-  <aside class="mt-8 rounded-2xl border border-shrine-gold/30 bg-white p-5">
+  <aside class="mt-8 rounded-2xl border border-shrine-gold/30 bg-white p-5" data-link-block="featured-guides">
     <h2 class="font-serif-jp text-lg font-bold text-shrine-ink">{heading}</h2>
     <ul class="mt-2 space-y-1.5 text-sm">
       {hits.map((g) => (

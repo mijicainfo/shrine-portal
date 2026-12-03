@@ -57,7 +57,7 @@ const structuredData = buildItemListStructuredData(
 
   <section class="mx-auto max-w-4xl px-4 py-10 sm:px-6">
     {entries.length > 0 && (
-      <ol class="space-y-10">
+      <ol class="space-y-10" data-link-block="guide-entries">
         {entries.map(({ entry, shrine }, i) => shrine && (
           <li class="border-b border-shrine-gold/15 pb-10 last:border-0 last:pb-0">
             <div class="flex items-start gap-4">

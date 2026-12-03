@@ -24,7 +24,7 @@ const tr = (tag: string) => maps[lang]?.[tag] ?? tag;
 const sep: Record<typeof lang, string> = { ja: '・', en: ', ', zh: '、', es: ', ', fr: ', ', ko: '・' };
 ---
 
-<ul class="grid gap-2 sm:grid-cols-3">
+<ul class="grid gap-2 sm:grid-cols-3" data-link-block="calendar-shrines">
   {shrines.map((s) => (
     <li>
       <a
