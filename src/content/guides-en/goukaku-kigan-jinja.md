@@ -37,7 +37,7 @@ No shrine can guarantee success. A prayer received at a shrine is best taken as 
 
 ### About the Shrines in This Article
 
-On this page, we have chosen **shrines whose official websites list prayers or items for exam success or academic achievement**. Where something could not be confirmed on an official website (such as the offering for items), we note, as far as we can tell, that it is "not stated." The official information was checked as of December 3, 2026. Prayer reception hours and offerings may change, so please check each official website before you visit.
+On this page, we have chosen **shrines whose official websites list prayers or items for exam success or academic achievement**. The official information was checked as of December 3, 2026. Prayer reception hours and offerings may change, so please check each official website before you visit.
 
 ## Choosing by Region
 

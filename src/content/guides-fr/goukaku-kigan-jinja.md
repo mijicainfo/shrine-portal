@@ -37,7 +37,7 @@ Aucun sanctuaire ne garantit la réussite. Il vaut mieux considérer la prière 
 
 ### À propos des sanctuaires présentés dans cet article
 
-Cette page sélectionne **des sanctuaires dont le site officiel permet de confirmer une présentation de prières pour la réussite aux examens et les études, ou d'objets remis**. Pour ce qui n'a pas pu être confirmé sur le site officiel (par exemple le montant de l'offrande pour les amulettes), nous indiquons, autant que possible, qu'il n'est pas mentionné. Les informations officielles ont été vérifiées au 3 décembre 2026. Les horaires d'accueil des prières et les montants des offrandes peuvent changer ; veuillez donc les vérifier sur le site officiel de chaque sanctuaire avant votre visite.
+Cette page sélectionne **des sanctuaires dont le site officiel permet de confirmer une présentation de prières pour la réussite aux examens et les études, ou d'objets remis**. Les informations officielles ont été vérifiées au 3 décembre 2026. Les horaires d'accueil des prières et les montants des offrandes peuvent changer ; veuillez donc les vérifier sur le site officiel de chaque sanctuaire avant votre visite.
 
 ## Choisir selon la région
 

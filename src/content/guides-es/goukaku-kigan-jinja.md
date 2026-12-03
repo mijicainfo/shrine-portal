@@ -37,7 +37,7 @@ Ningún santuario garantiza aprobar. Conviene entender las oraciones que se reci
 
 ### Sobre los santuarios de esta página
 
-En esta página hemos seleccionado **los santuarios cuyos sitios web oficiales presentan oraciones u objetos otorgados para aprobar exámenes y para el éxito en los estudios**. Lo que no pudimos confirmar en el sitio web oficial (por ejemplo, la ofrenda de los objetos otorgados) lo indicamos, en la medida de lo posible, como "sin indicación". Las indicaciones oficiales se consultaron a fecha de 3 de diciembre de 2026. Como los horarios de recepción de las oraciones y las ofrendas pueden cambiar, consulte el sitio web oficial de cada santuario antes de su visita.
+En esta página hemos seleccionado **los santuarios cuyos sitios web oficiales presentan oraciones u objetos otorgados para aprobar exámenes y para el éxito en los estudios**. Las indicaciones oficiales se consultaron a fecha de 3 de diciembre de 2026. Como los horarios de recepción de las oraciones y las ofrendas pueden cambiar, consulte el sitio web oficial de cada santuario antes de su visita.
 
 ## Elegir por región
 

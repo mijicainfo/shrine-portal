@@ -46,6 +46,19 @@ export const updates: UpdateEntry[] = [
     date: '2026-12-03',
     category: 'guide',
     note: {
+      ja: '特集記事「御朱印めぐりモデルコース｜蔵前・浅草・今戸の神社4社」を公開しました',
+      en: 'Published a new featured guide: "Goshuin Walking Course: 4 Shrines in Kuramae, Asakusa and Imado"',
+      zh: '發布了新的精選文章「御朱印巡禮路線｜藏前・淺草・今戶的4座神社」',
+      es: 'Publicamos un nuevo artículo destacado: "Ruta de goshuin: 4 santuarios en Kuramae, Asakusa e Imado"',
+      fr: 'Publication d’un nouvel article à la une : « Parcours goshuin : 4 sanctuaires à Kuramae, Asakusa et Imado »',
+      ko: '새로운 특집 기사 "고슈인 순례 코스｜구라마에・아사쿠사・이마도의 신사 4곳"을 공개했습니다',
+      href: '/guides/goshuin-course-asakusa/',
+    },
+  },
+  {
+    date: '2026-12-03',
+    category: 'guide',
+    note: {
       ja: '特集記事「合格祈願の神社11選｜受験・資格試験で参拝したい神社」を公開しました',
       en: 'Published a new featured guide: "11 Shrines for Exam Success: Where to Pray Before an Entrance or Certification Exam"',
       zh: '發布了新的精選文章「合格祈願神社11選｜考試・資格測驗前想參拜的神社」',
@@ -62,19 +75,6 @@ export const updates: UpdateEntry[] = [
   {
     date: '2026-11-27',
     shrineSlugs: ['tamashiki-jinja', 'shakujii-hikawa-jinja', 'sanno-jinja-nagasaki', 'takayama-inari-jinja', 'aguchi-jinja'],
-  },
-  {
-    date: '2026-11-27',
-    category: 'guide',
-    note: {
-      ja: '特集記事「2027年・未年の参拝ガイド」に、東京・関東の参拝先の案内を追加しました',
-      en: 'Added Tokyo and Kanto options to our "2027 Year of the Sheep Shrine Guide"',
-      zh: '在精選文章「2027年・未年參拜指南」新增了東京・關東的參拜地點介紹',
-      es: 'Añadimos opciones en Tokio y Kanto a la guía de visitas para 2027, Año de la Oveja',
-      fr: 'Nous avons ajouté des idées à Tokyo et dans le Kanto au guide de l’année du Mouton 2027',
-      ko: '특집 기사 "2027년 양의 해 참배 가이드"에 도쿄・간토의 참배지 안내를 추가했습니다',
-      href: '/guides/hitsujidoshi-2027/',
-    },
   },
   {
     date: '2026-11-23',
