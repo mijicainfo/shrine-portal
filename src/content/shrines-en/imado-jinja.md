@@ -20,7 +20,7 @@ parking: "No parking and no restrooms (both stated on the official website); use
 goshuin:
   available: true
   hours: "9:00 AM–4:00 PM (shrine office hours)"
-  fee: "Pre-written (kakioki) only. Reported at ¥500 (per a March 2026 guide article; fees can change, so confirm at the shrine office)"
+  fee: "Pre-written (kakioki) only. Reported at ¥500 (per a guide article as of December 2026; fees can change, so confirm at the shrine office)"
 officialUrl: "https://imadojinja1063.crayonsite.net/"
 themeColor: "vermillion"
 featured: false

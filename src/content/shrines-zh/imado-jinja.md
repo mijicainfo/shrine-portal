@@ -22,7 +22,7 @@ parking: "無停車場（官方網站記載「無停車場」「無洗手間」�
 goshuin:
   available: true
   hours: "9:00〜16:00（社務所的受理時間）"
-  fee: "僅提供書置（事先書寫）。據介紹初穗料為500日圓（依2026年3月時點的介紹文章，可能調整，請向社務所確認）"
+  fee: "僅提供書置（事先書寫）。據介紹初穗料為500日圓（依2026年12月時點的介紹文章，可能調整，請向社務所確認）"
 officialUrl: "https://imadojinja1063.crayonsite.net/"
 themeColor: "vermillion"
 featured: false

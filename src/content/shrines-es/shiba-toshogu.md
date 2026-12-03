@@ -16,8 +16,8 @@ access: "Justo en la salida A4 de la estación Shibakoen (línea Mita de Toei); 
 parking: "El sitio oficial no da información sobre aparcamiento. Como hay varias estaciones cerca, el transporte público es la forma cómoda de llegar"
 goshuin:
   available: true
-  hours: "No figura en el sitio oficial. Un artículo de guía indica de 9:00 a 16:30 (información de agosto de 2018), que puede estar desactualizada, así que conviene confirmarlo por teléfono (03-3431-9658)"
-  fee: "No figura en el sitio oficial. Un artículo de guía indica 500 yenes (por confirmar)"
+  hours: "El horario de entrega de goshuin y el de la oficina del santuario no figuran en el sitio oficial; conviene confirmarlos por teléfono (03-3431-9658)"
+  fee: "No figura en el sitio oficial; conviene confirmarlo por teléfono (03-3431-9658)"
 officialUrl: "https://www.shibatoshogu.com/"
 themeColor: "gold"
 featured: false
@@ -43,7 +43,7 @@ faq:
   - question: "¿Cuál es el horario de visita?"
     answer: "El sitio oficial no indica el horario de visita. GO TOKYO, el sitio de turismo de Tokio, presenta el santuario como abierto todos los días del año y de entrada gratuita, pero no da horario (señala que puede variar según la estación y la época). Para estar seguro, llame al número que figura en el sitio oficial (línea directa de la oficina del santuario Shiba Daijingu, 03-3431-9658)."
   - question: "¿Puedo conseguir un goshuin en Shiba Toshogu?"
-    answer: "Según los artículos de guía, los goshuin se entregan en la oficina del santuario dentro del recinto, y un artículo indica 500 yenes con horario de 9:00 a 16:30 (información de agosto de 2018). Sin embargo, el sitio oficial no indica ni la tarifa ni el horario, y esa información puede estar desactualizada. Lo más seguro es confirmarlo por teléfono antes de ir."
+    answer: "El sitio oficial no indica si se entregan goshuin, ni la tarifa, ni el horario, ni el horario de la oficina del santuario (consultado el 3 de diciembre de 2026). Lo más seguro es confirmarlo por teléfono antes de ir, al número que figura en el sitio oficial (línea directa de la oficina del santuario Shiba Daijingu, 03-3431-9658)."
   - question: "¿Cómo se llega y hay aparcamiento?"
     answer: "Está justo en la salida A4 de la estación Shibakoen de la línea Mita de Toei, y a 2 minutos a pie de la salida A1 de la estación Onarimon. También se llega en 5 minutos desde la estación Daimon (salida A6), en 7 minutos desde la estación Akabanebashi de la línea Oedo y en 12 minutos a pie desde la estación Hamamatsucho de JR (según el sitio oficial). El sitio oficial no menciona el aparcamiento, así que ir en transporte público es lo más cómodo."
   - question: "¿Qué es la estatua de tamaño natural de Ieyasu?"
@@ -74,7 +74,7 @@ El sitio oficial señala además que, aunque resulta misterioso, es un hecho bie
 
 El sitio oficial no indica el horario de visita. GO TOKYO, el sitio de turismo de Tokio, presenta el santuario como abierto todos los días del año y gratuito, pero no da horario. El recinto está rodeado de vegetación en el parque Shiba.
 
-El sitio oficial no menciona los goshuin. Un artículo de guía dice que se entregan en la oficina del santuario por 500 yenes (de 9:00 a 16:30, según la información de agosto de 2018), pero puede estar desactualizado. Antes de ir, lo más seguro es confirmarlo con el número que figura en el sitio oficial (03-3431-9658), que este describe como una línea directa a la oficina del santuario Shiba Daijingu.
+El sitio oficial no menciona los goshuin. Tampoco indica la tarifa, el horario de entrega ni el horario de la oficina del santuario. Antes de ir, lo más seguro es confirmarlo con el número que figura en el sitio oficial (03-3431-9658), que este describe como una línea directa a la oficina del santuario Shiba Daijingu.
 
 El santuario está justo en la salida A4 de la estación Shibakoen de la línea Mita de Toei, a 2 minutos de la estación Onarimon, a 5 minutos de la estación Daimon y a 12 minutos a pie de la estación Hamamatsucho de JR (sitio oficial). El sitio oficial no da información sobre aparcamiento, así que el transporte público resulta cómodo.
 

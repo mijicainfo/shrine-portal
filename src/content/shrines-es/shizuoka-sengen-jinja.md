@@ -17,13 +17,13 @@ benefits:
   - "厄除け"
   - "病気平癒"
 founded: "Según el santuario: el Kanbe Shrine fue entronizado en el reinado del emperador Sujin (hace unos 2.100 años); el Asama Shrine se separó de Fujisan Hongu en 901 (Engi 1) por petición imperial del emperador Daigo; y el Otoshimioya Shrine se fundó en 273 (el 4.º año del emperador Ojin)"
-hours: "El sitio oficial no indica el horario de visita (un sitio de información regional indica de 7:00 a 18:00). Las oraciones rituales se aceptan desde las 9:00, con la última celebración a las 16:00 (sitio oficial)"
+hours: "El sitio oficial no indica el horario de visita (llame al 054-245-1820 antes de acudir). Las oraciones rituales se aceptan desde las 9:00, con la última celebración a las 16:00 (sitio oficial)"
 access: "Unos 8 min en autobús de Shizutetsu Justline (línea Abe o línea Miwa-Otani) desde la parada 9 de la estación Shizuoka de JR, bajar en «Akatorii Sengen Jinja Iriguchi» (190 yenes); o unos 30 min en el autobús Sunpu Roman, tarifa única de 100 yenes (ambos según el sitio oficial)"
 parking: "El primer aparcamiento tiene 80 plazas (según el sitio oficial; límite de 30 minutos, no utilizable para fines distintos del culto). Aparcamiento gratuito para 6 autobuses turísticos frente a la oficina del santuario. Las carreteras de los alrededores se congestionan mucho en Año Nuevo, durante el Hatsukae Festival y durante Shichi-Go-San, por lo que el santuario recomienda los aparcamientos de pago cercanos"
 goshuin:
   available: true
-  hours: "El sitio oficial no da un horario específico para los goshuin. Las oraciones rituales se indican como aceptadas desde las 9:00 con la última a las 16:00, así que procure llegar antes de las 16:00"
-  fee: "El sitio oficial no indica el precio. Un sitio de información regional indica 300 yenes y 1.500 yenes por el cuaderno de goshuin original (información de diciembre de 2023)"
+  hours: "El sitio oficial no indica si se entregan goshuin ni su horario, así que confírmelo por teléfono (054-245-1820)"
+  fee: "El sitio oficial no indica si se entregan goshuin ni su precio, así que confírmelo por teléfono (054-245-1820)"
 officialUrl: "https://www.shizuokasengen.net/"
 themeColor: "gold"
 featured: false
@@ -47,9 +47,9 @@ gallery:
       sourceUrl: "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E6%AD%B3%E5%BE%A1%E7%A5%96%E7%A5%9E%E7%A4%BE.JPG"
 faq:
   - question: "¿Cuál es el horario de visita?"
-    answer: "El sitio oficial no indica el horario de visita del recinto. Un sitio de información regional da de 7:00 a 18:00. En el sitio oficial, las oraciones rituales se aceptan desde las 9:00, con la última celebración a las 16:00, y no se necesita reserva (se requiere reserva para las oraciones de Año Nuevo de empresas o grupos, las oraciones con kagura de 30.000 yenes o más y las visitas formales). Los horarios pueden cambiar en días de festival, así que conviene llamar al 054-245-1820."
+    answer: "El sitio oficial no indica el horario de visita del recinto. Llame al 054-245-1820 antes de acudir. En el sitio oficial, las oraciones rituales se aceptan desde las 9:00, con la última celebración a las 16:00, y no se necesita reserva (se requiere reserva para las oraciones de Año Nuevo de empresas o grupos, las oraciones con kagura de 30.000 yenes o más y las visitas formales). Los horarios pueden cambiar en días de festival."
   - question: "¿Puedo conseguir un goshuin en Shizuoka Sengen Shrine?"
-    answer: "Sí, se entregan goshuin. Sin embargo, el sitio oficial no indica el precio ni el horario. Un sitio de información regional indica 300 yenes, y 1.500 yenes por el cuaderno de goshuin original (información de diciembre de 2023). Como en el sitio oficial las oraciones rituales se aceptan de 9:00 a 16:00, lo mejor es visitarlo antes de las 16:00."
+    answer: "El sitio oficial no indica si se entregan goshuin ni su precio y horario, así que confírmelo por teléfono (054-245-1820)."
   - question: "¿Cómo se llega y hay aparcamiento?"
     answer: "Desde la parada 9 de la estación Shizuoka de JR, tome un autobús de Shizutetsu Justline de la línea Abe o de la línea Miwa-Otani durante unos 8 minutos y baje en «Akatorii Sengen Jinja Iriguchi» (sitio oficial). El autobús Sunpu Roman tarda unos 30 minutos a tarifa única. El primer aparcamiento tiene 80 plazas (límite de 30 minutos, no para fines distintos del culto) y, como la zona se congestiona mucho en Año Nuevo, durante el Hatsukae Festival y durante Shichi-Go-San, el santuario recomienda los aparcamientos de pago cercanos."
   - question: "¿Qué tipo de santuario es Shizuoka Sengen Shrine? He oído que es un conjunto de tres santuarios."
@@ -76,7 +76,7 @@ El recinto alberga también un Museo de Bienes Culturales que exhibe objetos com
 
 ## Consejos para la Visita
 
-El sitio oficial no indica el horario de visita del recinto; un sitio de información regional da de 7:00 a 18:00. Las oraciones rituales se aceptan desde las 9:00, con la última celebración a las 16:00, y no se necesita reserva. La ofrenda parte de 5.000 yenes para particulares y 10.000 yenes para grupos y empresas. Se está llevando a cabo una gran renovación (la «Gran Renovación Heisei») y, según el sitio oficial, las oraciones rituales se celebran actualmente en el salón de oración del Otoshimioya Shrine. El precio y el horario de los goshuin no figuran en el sitio oficial (un sitio de información regional indica 300 yenes).
+El sitio oficial no indica el horario de visita del recinto; llame al 054-245-1820 antes de acudir. Las oraciones rituales se aceptan desde las 9:00, con la última celebración a las 16:00, y no se necesita reserva. La ofrenda parte de 5.000 yenes para particulares y 10.000 yenes para grupos y empresas. Se está llevando a cabo una gran renovación (la «Gran Renovación Heisei») y, según el sitio oficial, las oraciones rituales se celebran actualmente en el salón de oración del Otoshimioya Shrine. El sitio oficial no indica si se entregan goshuin ni su precio y horario, así que confírmelo por teléfono.
 
 El torii de piedra se alza frente a los santuarios Kanbe y Asama (lado de Hase-dori) y el torii rojo frente al Otoshimioya Shrine (lado de Sengen-dori). El sitio oficial dice que ambos son accesos principales y que lo mejor es visitar ambos santuarios principales.
 

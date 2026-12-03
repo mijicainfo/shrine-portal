@@ -12,12 +12,12 @@ benefits:
   - "Business Prosperity"
   - "Good Fortune and Prosperity"
 founded: "Said to have been founded by Toyotomi Hidenaga as the guardian shrine of Koriyama Castle (the official site says that during the Tensho era, when the castle was built, the shrine was moved here from the banks of the Yoshino River and enshrined)"
-hours: "The grounds are open to visit freely (per tourist guides). A Keihan Electric Railway guide page gives the shrine office as 10:00 AM–4:00 PM, closed Wednesdays (except holidays), but the official site does not say"
+hours: "The grounds are open to visit freely (per tourist guides). A Keihan Electric Railway guide page gives the shrine office as 10:00 AM–4:00 PM, closed Wednesdays (except holidays), but the official site does not say; hours vary by source, so please confirm by phone"
 access: "About 10 min on foot from Koriyama Station (Kintetsu Kashihara Line) (official site); about 10 min on foot from Koriyama Station (JR Yamatoji Line / Kansai Main Line) (official site)"
 parking: "The official site does not mention parking, and a travel guide article lists none. Arriving by public transport is the safer choice"
 goshuin:
   available: true
-  hours: "The official site gives no goshuin hours. A Keihan guide page lists the shrine office as 10:00 AM–4:00 PM, closed Wednesdays (except holidays), so aim for the early afternoon. Mail orders are accepted only when visiting is difficult, and only by registered cash mail"
+  hours: "The official site gives no goshuin hours. A Keihan guide page lists the shrine office as 10:00 AM–4:00 PM, closed Wednesdays (except holidays), but hours vary by source, so please call ahead (0743-55-3830). Mail orders are accepted only when visiting is difficult, and only by registered cash mail"
   fee: "Varies by type on the official site: \"Genkuro Inari Daimyojin\" 500 en, the 2026 limited-edition \"Hidenaga-san\" (issued to mark the NHK Taiga drama) 1,000 en, and the \"paper-cut\" goshuin 1,300 en, among others (\"en\" is written with the character 縁, \"bond\", on the official site; a tourist page lists the Hidenaga goshuin as 1,000 yen)"
 officialUrl: "https://gennkurouinari.jimdofree.com/"
 themeColor: "gold"
@@ -42,7 +42,7 @@ gallery:
       sourceUrl: "https://commons.wikimedia.org/wiki/File:Genkurouinari_shurine02.jpg"
 faq:
   - question: "What are the visiting hours and shrine office hours?"
-    answer: "The official site does not give visiting hours or shrine office hours. A Keihan Electric Railway guide page (information as of June 2026) says the grounds can be visited freely and the shrine office is open 10:00 AM–4:00 PM, closed Wednesdays (except holidays). If you want an amulet or goshuin, early afternoon is a good time to go. The contact number on the official site is 0743-55-3830."
+    answer: "The official site does not give visiting hours or shrine office hours. A Keihan Electric Railway guide page (information as of June 2026; it could not be re-checked in December) says the grounds can be visited freely and the shrine office is open 10:00 AM–4:00 PM, closed Wednesdays (except holidays). However, closing times differ by source: the priest's blog gives both 4:00 PM and 5:00 PM, and a site run by shrine staff says the caretakers are at the office from about 9:00 AM to 3:00 PM except Wednesdays (all agree Wednesday is a day off). If you want an amulet or goshuin, call ahead and allow plenty of time. The contact number on the official site is 0743-55-3830."
   - question: "Can I get a goshuin, and how much does it cost?"
     answer: "Yes. The official site presents several goshuin: \"Genkuro Inari Daimyojin\" at 500 en, a \"paper-cut\" goshuin at 1,300 en, and the limited-edition \"Hidenaga-san\" for 2026 at 1,000 en (\"en\" is written with the character 縁 on the official site). Mail orders are accepted only when visiting is difficult, only by registered cash mail, and the site states that they are not proof of a visit. Hours are not given on the official site, so a phone call beforehand is a good idea."
   - question: "How do I get there, and is there parking?"
@@ -73,7 +73,7 @@ The official site also mentions a folk belief that touching the jewel brings luc
 
 ## Visiting Tips
 
-The grounds are open to visit freely, and a Keihan Electric Railway guide page gives the shrine office as 10:00 AM–4:00 PM, closed Wednesdays (except holidays) (the official site does not say). If you want amulets or a goshuin, it is safest to allow plenty of time.
+The grounds are open to visit freely, and a Keihan Electric Railway guide page gives the shrine office as 10:00 AM–4:00 PM, closed Wednesdays (except holidays) (the official site does not say; hours vary by source, so please call ahead). If you want amulets or a goshuin, it is safest to allow plenty of time.
 
 According to the official site, goshuin include "Genkuro Inari Daimyojin" at 500 en, a "paper-cut" goshuin at 1,300 en, and the 2026 limited-edition "Hidenaga-san" at 1,000 en ("en" is written with the character 縁 on the official site). Mail orders are accepted only when visiting is difficult, and only by registered cash mail. The official site also asks people to reconsider buying shrine items that are being resold online at high prices.
 

@@ -20,7 +20,7 @@ parking: "Sin aparcamiento ni aseos (ambos indicados en el sitio web oficial); s
 goshuin:
   available: true
   hours: "9:00–16:00 (horario de la oficina del santuario)"
-  fee: "Solo hojas ya escritas (kakioki). Se informa de ¥500 (según un artículo de guía de marzo de 2026; las tarifas pueden cambiar, así que confírmelo en la oficina del santuario)"
+  fee: "Solo hojas ya escritas (kakioki). Se informa de ¥500 (según un artículo de guía a diciembre de 2026; las tarifas pueden cambiar, así que confírmelo en la oficina del santuario)"
 officialUrl: "https://imadojinja1063.crayonsite.net/"
 themeColor: "vermillion"
 featured: false

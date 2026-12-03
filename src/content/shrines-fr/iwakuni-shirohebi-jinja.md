@@ -22,7 +22,7 @@ parking: "Environ 20 places de stationnement près du sanctuaire (selon le site 
 goshuin:
   available: true
   hours: "Heures d'ouverture du bureau du sanctuaire, de 9h00 à 17h00 (ouvert toute l'année)"
-  fee: "¥300 (selon un article touristique de la préfecture de Yamaguchi, information datant de décembre 2023 ; veuillez confirmer le montant actuel au bureau du sanctuaire)"
+  fee: "¥300 (selon un article touristique de la préfecture de Yamaguchi, information datant de décembre 2023, revérifiée sans changement en décembre 2026 ; le site officiel n'indique pas le montant, veuillez donc le confirmer au bureau du sanctuaire)"
 officialUrl: "https://www.shirohebijinja.com/"
 themeColor: "gold"
 featured: false
@@ -48,7 +48,7 @@ faq:
   - question: "Quels sont les horaires de visite, et y a-t-il un droit d'entrée ?"
     answer: "L'enceinte est ouverte au culte 24 heures sur 24, et le bureau du sanctuaire est ouvert de 9h00 à 17h00 toute l'année. Plusieurs guides mentionnent une donation libre de ¥100 pour la salle d'observation des serpents blancs voisine, mais ses horaires d'ouverture n'ont pas pu être confirmés sur le site officiel ; veuillez donc demander au bureau du sanctuaire (0827-30-3333) avant de partir."
   - question: "Peut-on obtenir un goshuin ?"
-    answer: "Oui, au bureau du sanctuaire. Un article touristique de la préfecture de Yamaguchi (information datant de décembre 2023) indique un montant de ¥300, mais veuillez demander au bureau du sanctuaire le montant actuel et les modèles disponibles."
+    answer: "Oui, au bureau du sanctuaire. Le site officiel n'indique pas le montant du goshuin. Un article touristique de la préfecture de Yamaguchi (information datant de décembre 2023 ; revérifiée sans changement en décembre 2026) indique un montant de ¥300, mais veuillez demander au bureau du sanctuaire le montant actuel et les modèles disponibles."
   - question: "Y a-t-il un parking ?"
     answer: "Le site officiel indique qu'il y a un parking d'environ 20 voitures près du sanctuaire. Des dispositions de stationnement temporaires peuvent être annoncées pour la période des premières visites de l'année ; consultez donc le site officiel pour les dernières informations à ce moment-là."
   - question: "Peut-on voir les serpents blancs toute l'année ?"
@@ -77,7 +77,7 @@ Dans l'enceinte, Imazu Tenmangu, qui vénère Sugawara no Michizane, se dresse f
 
 L'enceinte est ouverte au culte 24 heures sur 24, mais le bureau du sanctuaire, qui s'occupe des goshuin, des amulettes et des demandes de prière, est ouvert de 9h00 à 17h00 (toute l'année). Plusieurs guides mentionnent une donation libre de ¥100 pour la salle d'observation des serpents blancs, mais ses horaires et son tarif n'ont pas pu être confirmés sur le site officiel ; le plus sûr est donc de demander au bureau du sanctuaire (0827-30-3333) avant de venir. Un guide note que la photographie au flash n'est pas autorisée ; veuillez donc suivre les consignes sur place.
 
-Les goshuin sont délivrés au bureau du sanctuaire ; un article touristique de la préfecture de Yamaguchi (information datant de décembre 2023) indique un montant de ¥300. La fête mensuelle a lieu deux fois par mois les Jours du Serpent (mi-no-hi) à 9h30, et selon le site officiel, les visiteurs ordinaires peuvent y assister dans le hall de culte.
+Les goshuin sont délivrés au bureau du sanctuaire ; le site officiel n'indique pas le montant, mais un article touristique de la préfecture de Yamaguchi (information datant de décembre 2023 ; revérifiée sans changement en décembre 2026) indique un montant de ¥300. La fête mensuelle a lieu deux fois par mois les Jours du Serpent (mi-no-hi) à 9h30, et selon le site officiel, les visiteurs ordinaires peuvent y assister dans le hall de culte.
 
 Le site officiel cite comme bienfaits du sanctuaire la chance financière, la bonne fortune, la prospérité des affaires et la sécurité routière, et les guides touristiques mentionnent aussi la santé et la longévité. Il s'agit de croyances telles que présentées par le sanctuaire et les guides, et aucun résultat n'est garanti.
 

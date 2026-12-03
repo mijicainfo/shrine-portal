@@ -16,8 +16,8 @@ access: "Right at Exit A4 of Shibakoen Station (Toei Mita Line); 2 min on foot f
 parking: "No parking information on the official site. With several stations nearby, public transport is the convenient way to come"
 goshuin:
   available: true
-  hours: "Not stated on the official site. One guide article gives 9:00 AM–4:30 PM (as of August 2018), which may be out of date, so confirm by phone (03-3431-9658)"
-  fee: "Not stated on the official site. One guide article gives ¥500 (to be confirmed)"
+  hours: "Goshuin hours and shrine office hours are not stated on the official site; please confirm by phone (03-3431-9658)"
+  fee: "Not stated on the official site; please confirm by phone (03-3431-9658)"
 officialUrl: "https://www.shibatoshogu.com/"
 themeColor: "gold"
 featured: false
@@ -43,7 +43,7 @@ faq:
   - question: "What are the visiting hours?"
     answer: "The official site does not state visiting hours. GO TOKYO, the Tokyo tourism site, lists the shrine as open every day of the year and free to enter, but gives no hours (it notes they may vary by season). To be sure, call the number given on the official site (the Shiba Daijingu shrine office direct line, 03-3431-9658)."
   - question: "Can I get a goshuin at Shiba Toshogu?"
-    answer: "Guide articles say goshuin are available at the shrine office on the grounds, and one article gives ¥500 with hours of 9:00 AM–4:30 PM (as of August 2018). However, the official site states neither a fee nor hours, and that information may be out of date. It is safest to confirm by phone before you go."
+    answer: "The official site does not state whether goshuin are offered, nor the fee, the hours, or the shrine office hours (checked on December 3, 2026). Please confirm by phone before you go, using the number on the official site (the Shiba Daijingu shrine office direct line, 03-3431-9658)."
   - question: "How do I get there, and is there parking?"
     answer: "It is right at Exit A4 of Shibakoen Station on the Toei Mita Line, and 2 minutes on foot from Exit A1 of Onarimon Station. It is also 5 minutes from Daimon Station (Exit A6), 7 minutes from Akabanebashi Station on the Oedo Line, and 12 minutes on foot from JR Hamamatsucho Station (per the official site). The official site does not mention parking, so coming by public transport is convenient."
   - question: "What is the life-size statue of Ieyasu?"
@@ -74,7 +74,7 @@ The official site also notes that it is a mysterious but well-known fact that th
 
 The official site does not state visiting hours. GO TOKYO, the Tokyo tourism site, lists the shrine as open every day of the year and free, but gives no hours. The grounds are surrounded by greenery in Shiba Park.
 
-The official site does not mention goshuin. One guide article says they are available at the shrine office for ¥500 (9:00 AM–4:30 PM as of August 2018), but this may be out of date. Before you go, it is safest to confirm with the number shown on the official site (03-3431-9658), which the official site describes as a direct line to the Shiba Daijingu shrine office.
+The official site does not mention goshuin: it does not state whether they are offered, the fee, the hours, or the shrine office hours. Before you go, it is safest to confirm with the number shown on the official site (03-3431-9658), which the official site describes as a direct line to the Shiba Daijingu shrine office.
 
 The shrine is right at Exit A4 of Shibakoen Station on the Toei Mita Line, 2 minutes from Onarimon Station, 5 minutes from Daimon Station, and 12 minutes on foot from JR Hamamatsucho Station (official site). The official site gives no parking information, so public transport is convenient.
 

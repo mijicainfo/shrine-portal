@@ -12,12 +12,12 @@ benefits:
   - "商売繁盛"
   - "開運招福"
 founded: "Según la tradición, fundado por Toyotomi Hidenaga como santuario guardián del castillo de Koriyama (el sitio oficial dice que, durante la era Tensho, al construirse el castillo, el santuario fue trasladado aquí desde las orillas del río Yoshino y entronizado)"
-hours: "El recinto puede visitarse libremente (según las guías turísticas). Una página de guía de Keihan Electric Railway indica que la oficina del santuario abre de 10:00 a 16:00 y cierra los miércoles (salvo festivos), pero el sitio oficial no lo menciona"
+hours: "El recinto puede visitarse libremente (según las guías turísticas). Una página de guía de Keihan Electric Railway indica que la oficina del santuario abre de 10:00 a 16:00 y cierra los miércoles (salvo festivos), pero el sitio oficial no lo menciona; el horario varía según la fuente, conviene llamar antes"
 access: "Unos 10 min a pie desde la estación Koriyama (línea Kashihara de Kintetsu) (sitio oficial); unos 10 min a pie desde la estación Koriyama (línea Yamatoji / línea principal Kansai de JR) (sitio oficial)"
 parking: "El sitio oficial no menciona aparcamiento, y un artículo de guía de viajes indica que no hay. Es más seguro llegar en transporte público"
 goshuin:
   available: true
-  hours: "El sitio oficial no indica horario para los goshuin. Una página de guía de Keihan indica que la oficina del santuario abre de 10:00 a 16:00, con cierre los miércoles (salvo festivos), así que conviene ir a primera hora de la tarde. Los envíos por correo solo se aceptan cuando no es posible visitar el santuario, y únicamente por correo certificado con efectivo (genkin kakitome)"
+  hours: "El sitio oficial no indica horario para los goshuin. Una página de guía de Keihan indica que la oficina del santuario abre de 10:00 a 16:00, con cierre los miércoles (salvo festivos), pero el horario varía según la fuente, así que conviene llamar antes (0743-55-3830). Los envíos por correo solo se aceptan cuando no es posible visitar el santuario, y únicamente por correo certificado con efectivo (genkin kakitome)"
   fee: "Varía según el tipo en el sitio oficial: «Genkuro Inari Daimyojin» 500 en, el goshuin de edición limitada de 2026 «Hidenaga-san» (emitido para conmemorar el drama Taiga de NHK) 1.000 en y el goshuin de «papel recortado» 1.300 en, entre otros («en» se escribe en el sitio oficial con el carácter 縁, «vínculo»; una página turística indica el goshuin de Hidenaga a 1.000 yenes)"
 officialUrl: "https://gennkurouinari.jimdofree.com/"
 themeColor: "gold"
@@ -42,7 +42,7 @@ gallery:
       sourceUrl: "https://commons.wikimedia.org/wiki/File:Genkurouinari_shurine02.jpg"
 faq:
   - question: "¿Cuál es el horario de visita y el de la oficina del santuario?"
-    answer: "El sitio oficial no indica el horario de visita ni el de la oficina del santuario. Una página de guía de Keihan Electric Railway (información de junio de 2026) dice que el recinto puede visitarse libremente y que la oficina del santuario abre de 10:00 a 16:00, con cierre los miércoles (salvo festivos). Si desea un amuleto o un goshuin, conviene ir a primera hora de la tarde. El teléfono de contacto que figura en el sitio oficial es el 0743-55-3830."
+    answer: "El sitio oficial no indica el horario de visita ni el de la oficina del santuario. Una página de guía de Keihan Electric Railway (información de junio de 2026; no se pudo volver a comprobar en diciembre) dice que el recinto puede visitarse libremente y que la oficina del santuario abre de 10:00 a 16:00, con cierre los miércoles (salvo festivos). Sin embargo, la hora de cierre varía según la fuente: el blog del sacerdote indica tanto las 16:00 como las 17:00, y un sitio gestionado por personal del santuario dice que los encargados están en la oficina de las 9:00 a las 15:00 aproximadamente, salvo los miércoles (todas coinciden en que el miércoles no hay nadie). Si desea un amuleto o un goshuin, conviene llamar antes y dejar tiempo de sobra. El teléfono de contacto que figura en el sitio oficial es el 0743-55-3830."
   - question: "¿Puedo conseguir un goshuin y cuánto cuesta?"
     answer: "Sí. El sitio oficial presenta varios goshuin: «Genkuro Inari Daimyojin» a 500 en, un goshuin de «papel recortado» a 1.300 en y el de edición limitada de 2026 «Hidenaga-san» a 1.000 en («en» se escribe en el sitio oficial con el carácter 縁). Los envíos por correo solo se aceptan cuando no es posible visitar el santuario, únicamente por correo certificado con efectivo, y el sitio aclara que no sirven como prueba de una visita. El sitio oficial no indica el horario, así que conviene llamar antes por teléfono."
   - question: "¿Cómo se llega y hay aparcamiento?"
@@ -73,7 +73,7 @@ El sitio oficial menciona también una creencia popular según la cual tocar la 
 
 ## Consejos para la Visita
 
-El recinto puede visitarse libremente, y una página de guía de Keihan Electric Railway indica que la oficina del santuario abre de 10:00 a 16:00 y cierra los miércoles (salvo festivos) (el sitio oficial no lo menciona). Si desea amuletos o un goshuin, lo más seguro es dejar tiempo de sobra.
+El recinto puede visitarse libremente, y una página de guía de Keihan Electric Railway indica que la oficina del santuario abre de 10:00 a 16:00 y cierra los miércoles (salvo festivos) (el sitio oficial no lo menciona; el horario varía según la fuente, así que conviene llamar antes). Si desea amuletos o un goshuin, lo más seguro es dejar tiempo de sobra.
 
 Según el sitio oficial, entre los goshuin figuran «Genkuro Inari Daimyojin» a 500 en, un goshuin de «papel recortado» a 1.300 en y el de edición limitada de 2026 «Hidenaga-san» a 1.000 en («en» se escribe en el sitio oficial con el carácter 縁). Los envíos por correo solo se aceptan cuando no es posible visitar el santuario, y únicamente por correo certificado con efectivo. El sitio oficial pide además que se reconsidere comprar objetos del santuario que se revenden en internet a precios elevados.
 

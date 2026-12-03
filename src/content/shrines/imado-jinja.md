@@ -20,7 +20,7 @@ parking: "駐車場なし（公式サイトに「駐車場無し」「お手洗�
 goshuin:
   available: true
   hours: "9:00〜16:00（社務所の受付時間）"
-  fee: "書き置きのみ。初穂料は500円との紹介（2026年3月時点の紹介記事による。改定の可能性があるため社務所で要確認）"
+  fee: "書き置きのみ。初穂料は500円との紹介（2026年12月時点の紹介記事による。改定の可能性があるため社務所で要確認）"
 officialUrl: "https://imadojinja1063.crayonsite.net/"
 themeColor: "vermillion"
 featured: false

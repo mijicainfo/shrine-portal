@@ -20,7 +20,7 @@ parking: "주차장 없음(공식 사이트에 '주차장 없음' '화장실 없
 goshuin:
   available: true
   hours: "9:00~16:00(사무소 접수 시간)"
-  fee: "미리 써 둔 고슈인(가키오키)만 수여. 초호료는 500엔으로 소개되어 있음(2026년 3월 시점의 소개 기사에 따름. 개정될 수 있으므로 사무소에서 확인 필요)"
+  fee: "미리 써 둔 고슈인(가키오키)만 수여. 초호료는 500엔으로 소개되어 있음(2026년 12월 시점의 소개 기사에 따름. 개정될 수 있으므로 사무소에서 확인 필요)"
 officialUrl: "https://imadojinja1063.crayonsite.net/"
 themeColor: "vermillion"
 featured: false

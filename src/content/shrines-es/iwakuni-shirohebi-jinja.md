@@ -22,7 +22,7 @@ parking: "Unas 20 plazas de aparcamiento cerca del santuario (según el sitio of
 goshuin:
   available: true
   hours: "Horario de la oficina del santuario, de 9:00 a 17:00 (abierta todo el año)"
-  fee: "300 yenes (según un artículo de turismo de la prefectura de Yamaguchi, información de diciembre de 2023; por favor, confirme la tarifa actual en la oficina del santuario)"
+  fee: "300 yenes (según un artículo de turismo de la prefectura de Yamaguchi con información de diciembre de 2023, vuelto a comprobar sin cambios en diciembre de 2026; el sitio oficial no indica la tarifa, así que confirme la tarifa actual en la oficina del santuario)"
 officialUrl: "https://www.shirohebijinja.com/"
 themeColor: "gold"
 featured: false
@@ -48,7 +48,7 @@ faq:
   - question: "¿Cuál es el horario de visita y hay entrada?"
     answer: "El recinto está abierto para la oración las 24 horas del día, y la oficina del santuario abre de 9:00 a 17:00 todo el año. Varias guías mencionan una donación voluntaria de 100 yenes para la casa de observación de serpientes blancas contigua, pero su horario no pudo confirmarse en el sitio oficial, así que consulte en la oficina del santuario (0827-30-3333) antes de ir."
   - question: "¿Puedo conseguir un goshuin?"
-    answer: "Sí, en la oficina del santuario. Un artículo de turismo de la prefectura de Yamaguchi (información de diciembre de 2023) indica una tarifa de 300 yenes, pero consulte en la oficina del santuario la tarifa actual y los diseños disponibles."
+    answer: "Sí, en la oficina del santuario. El sitio oficial no indica la tarifa del goshuin. Un artículo de turismo de la prefectura de Yamaguchi (información de diciembre de 2023; vuelto a comprobar sin cambios en diciembre de 2026) indica una tarifa de 300 yenes, pero consulte en la oficina del santuario la tarifa actual y los diseños disponibles."
   - question: "¿Hay aparcamiento?"
     answer: "El sitio oficial dice que hay aparcamiento para unos 20 coches cerca del santuario. Durante el período de la primera visita del año pueden anunciarse disposiciones de aparcamiento temporales, así que en esa época consulte el sitio oficial para la información más reciente."
   - question: "¿Se pueden ver las serpientes blancas durante todo el año?"
@@ -77,7 +77,7 @@ En el recinto, Imazu Tenmangu, que venera a Sugawara no Michizane, se encuentra 
 
 El recinto está abierto para la oración las 24 horas del día, pero la oficina del santuario, que atiende los goshuin, los amuletos y las solicitudes de oración, abre de 9:00 a 17:00 (todo el año). Varias guías mencionan una donación voluntaria de 100 yenes para la casa de observación de serpientes blancas, pero su horario y su tarifa no pudieron confirmarse en el sitio oficial, así que lo más seguro es consultar en la oficina del santuario (0827-30-3333) antes de visitarla. Una guía señala que no se permite la fotografía con flash, así que siga las indicaciones del lugar.
 
-Los goshuin se entregan en la oficina del santuario; un artículo de turismo de la prefectura de Yamaguchi (información de diciembre de 2023) indica una tarifa de 300 yenes. El festival mensual se celebra dos veces al mes en los Días de la Serpiente (mi-no-hi) a las 9:30, y según el sitio oficial, el público en general puede asistir en el salón de culto.
+Los goshuin se entregan en la oficina del santuario; el sitio oficial no indica la tarifa, pero un artículo de turismo de la prefectura de Yamaguchi (información de diciembre de 2023; vuelto a comprobar sin cambios en diciembre de 2026) indica una tarifa de 300 yenes. El festival mensual se celebra dos veces al mes en los Días de la Serpiente (mi-no-hi) a las 9:30, y según el sitio oficial, el público en general puede asistir en el salón de culto.
 
 El sitio oficial enumera la fortuna económica, la buena suerte, la prosperidad de los negocios y la seguridad en el tráfico como los beneficios del santuario, y las guías turísticas mencionan también la salud y la longevidad. Se trata de creencias tal como las presentan el santuario y las guías, y no se garantiza ningún resultado.
 

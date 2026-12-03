@@ -17,13 +17,13 @@ benefits:
   - "厄除け"
   - "病気平癒"
 founded: "Selon le sanctuaire : Kanbe Shrine fut vénéré sous le règne de l'empereur Sujin (il y a environ 2,100 ans) ; Asama Shrine fut séparé de Fujisan Hongu en 901 (Engi 1) sur demande impériale de l'empereur Daigo ; et Otoshimioya Shrine fut fondé en 273 (4e année de l'empereur Ojin)"
-hours: "Les heures de visite ne sont pas indiquées sur le site officiel (un site d'information régional indique de 7h00 à 18h00). Les prières rituelles sont acceptées à partir de 9h00, la dernière à 16h00 (site officiel)"
+hours: "Les heures de visite ne sont pas indiquées sur le site officiel (appelez le 054-245-1820 avant de venir). Les prières rituelles sont acceptées à partir de 9h00, la dernière à 16h00 (site officiel)"
 access: "Environ 8 min en bus Shizutetsu Justline (ligne Abe ou ligne Miwa-Otani) depuis le quai 9 devant la gare JR de Shizuoka, descendre à « Akatorii Sengen Jinja Iriguchi » (¥190) ; ou environ 30 min en bus Sunpu Roman, tarif unique ¥100 (les deux selon le site officiel)"
 parking: "Le premier parking compte 80 places (selon le site officiel ; limite de 30 minutes, utilisation réservée au culte). Stationnement gratuit pour 6 autocars de tourisme devant le bureau du sanctuaire. Les routes autour du sanctuaire sont très encombrées au Nouvel An, pendant la fête Hatsukae et pendant Shichi-Go-San ; le sanctuaire recommande donc les parkings payants voisins"
 goshuin:
   available: true
-  hours: "Aucun horaire distinct pour les goshuin n'est indiqué sur le site officiel. Les prières rituelles sont indiquées comme acceptées à partir de 9h00, la dernière à 16h00 ; essayez donc d'arriver avant 16h00"
-  fee: "Le tarif n'est pas indiqué sur le site officiel. Un site d'information régional indique ¥300, et ¥1,500 pour le carnet de goshuin original (information datant de décembre 2023)"
+  hours: "Le site officiel n'indique pas si des goshuin sont délivrés ni leurs horaires ; veuillez confirmer par téléphone (054-245-1820)"
+  fee: "Le site officiel n'indique pas si des goshuin sont délivrés ni leur tarif ; veuillez confirmer par téléphone (054-245-1820)"
 officialUrl: "https://www.shizuokasengen.net/"
 themeColor: "gold"
 featured: false
@@ -47,9 +47,9 @@ gallery:
       sourceUrl: "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E6%AD%B3%E5%BE%A1%E7%A5%96%E7%A5%9E%E7%A4%BE.JPG"
 faq:
   - question: "Quels sont les horaires de visite ?"
-    answer: "Le site officiel n'indique pas d'heures de visite pour l'enceinte. Un site d'information régional donne de 7h00 à 18h00. Sur le site officiel, les prières rituelles sont acceptées à partir de 9h00, la dernière à 16h00, sans réservation (une réservation est requise pour les prières de Nouvel An d'entreprises ou de groupes, les prières de kagura à partir de ¥30,000 et les visites formelles). Les horaires peuvent changer les jours de fête ; un appel au 054-245-1820 est donc une bonne idée."
+    answer: "Le site officiel n'indique pas d'heures de visite pour l'enceinte. Appelez le 054-245-1820 avant de venir. Selon le site officiel, les prières rituelles sont acceptées à partir de 9h00, la dernière à 16h00, sans réservation (réservation requise pour les prières d'entreprise ou de groupe du Nouvel An, les prières avec kagura à partir de ¥30,000 et les visites formelles). Les horaires peuvent changer les jours de fête."
   - question: "Peut-on obtenir un goshuin à Shizuoka Sengen Shrine ?"
-    answer: "Oui, des goshuin sont délivrés. Cependant, le tarif et les horaires ne sont pas indiqués sur le site officiel. Un site d'information régional indique ¥300, et ¥1,500 pour le carnet de goshuin original (information datant de décembre 2023). Comme les prières rituelles sont acceptées de 9h00 à 16h00 selon le site officiel, il vaut mieux venir avant 16h00."
+    answer: "Le site officiel n'indique pas si des goshuin sont délivrés, ni leur tarif ni leurs horaires ; veuillez confirmer par téléphone (054-245-1820)."
   - question: "Comment s'y rendre, et y a-t-il un parking ?"
     answer: "Depuis le quai 9 devant la gare JR de Shizuoka, prenez un bus Shizutetsu Justline de la ligne Abe ou de la ligne Miwa-Otani pendant environ 8 minutes et descendez à « Akatorii Sengen Jinja Iriguchi » (site officiel). Le bus Sunpu Roman prend environ 30 minutes, à tarif unique. Le premier parking compte 80 places (limite de 30 minutes, réservé au culte), et comme le quartier est très encombré au Nouvel An, pendant la fête Hatsukae et pendant Shichi-Go-San, le sanctuaire recommande les parkings payants voisins."
   - question: "Quel genre de sanctuaire est Shizuoka Sengen Shrine ? J'ai entendu dire qu'il s'agit d'un ensemble de trois sanctuaires."
@@ -76,7 +76,7 @@ L'enceinte abrite aussi un Musée des biens culturels qui expose des objets tels
 
 ## Conseils de Visite
 
-Le site officiel n'indique pas d'heures de visite pour l'enceinte ; un site d'information régional donne de 7h00 à 18h00. Les prières rituelles sont acceptées à partir de 9h00, la dernière à 16h00, sans réservation. L'offrande commence à ¥5,000 pour les particuliers et ¥10,000 pour les groupes et les entreprises. Une grande rénovation (la « Grande rénovation de Heisei ») est en cours, et selon le site officiel, les prières rituelles sont actuellement célébrées dans le hall de culte d'Otoshimioya Shrine. Le tarif et les horaires des goshuin ne sont pas indiqués sur le site officiel (un site d'information régional indique ¥300).
+Le site officiel n'indique pas d'heures de visite pour l'enceinte ; appelez le 054-245-1820 avant de venir. Les prières rituelles sont acceptées à partir de 9h00, la dernière à 16h00, sans réservation. L'offrande commence à ¥5,000 pour les particuliers et ¥10,000 pour les groupes et les entreprises. Une grande rénovation (la « Grande rénovation de Heisei ») est en cours, et selon le site officiel, les prières rituelles sont actuellement célébrées dans le hall de culte d'Otoshimioya Shrine. Le site officiel n'indique pas si des goshuin sont délivrés, ni leur tarif ni leurs horaires ; veuillez confirmer par téléphone.
 
 Le torii de pierre se dresse devant Kanbe et Asama (côté Hase-dori) et le torii rouge devant Otoshimioya Shrine (côté Sengen-dori). Le site officiel dit que les deux sont des accès principaux, et qu'il est préférable de visiter les deux sanctuaires principaux.
 

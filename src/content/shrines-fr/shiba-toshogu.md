@@ -16,8 +16,8 @@ access: "Juste à la sortie A4 de la station Shibakoen (ligne Toei Mita) ; 2 min
 parking: "Aucune information sur un parking sur le site officiel. Plusieurs stations étant proches, les transports en commun sont le moyen le plus pratique de s'y rendre"
 goshuin:
   available: true
-  hours: "Non indiqué sur le site officiel. Un article de guide donne 9h00–16h30 (informations d'août 2018), qui peuvent être dépassées ; confirmez donc par téléphone (03-3431-9658)"
-  fee: "Non indiqué sur le site officiel. Un article de guide donne ¥500 (à confirmer)"
+  hours: "Les horaires de délivrance des goshuin et du bureau du sanctuaire ne sont pas indiqués sur le site officiel ; confirmez par téléphone (03-3431-9658)"
+  fee: "Non indiqué sur le site officiel ; confirmez par téléphone (03-3431-9658)"
 officialUrl: "https://www.shibatoshogu.com/"
 themeColor: "gold"
 featured: false
@@ -43,7 +43,7 @@ faq:
   - question: "Quels sont les horaires de visite ?"
     answer: "Le site officiel n'indique pas d'horaires de visite. GO TOKYO, le site touristique de Tokyo, présente le sanctuaire comme ouvert tous les jours de l'année et gratuit, mais ne donne pas d'horaires (il précise qu'ils peuvent varier selon la saison). Pour en avoir le cœur net, appelez le numéro indiqué sur le site officiel (la ligne directe du bureau du sanctuaire Shiba Daijingu, 03-3431-9658)."
   - question: "Peut-on obtenir un goshuin à Shiba Toshogu ?"
-    answer: "Des articles de guide indiquent que les goshuin sont délivrés au bureau du sanctuaire, dans l'enceinte ; l'un d'eux donne ¥500 avec des horaires de 9h00 à 16h30 (informations d'août 2018). Cependant, le site officiel n'indique ni tarif ni horaires, et ces informations peuvent être dépassées. Le plus sûr est de confirmer par téléphone avant de venir."
+    answer: "Le site officiel n'indique ni si des goshuin sont délivrés, ni le tarif, ni les horaires, ni ceux du bureau du sanctuaire (vérifié le 3 décembre 2026). Le plus sûr est de confirmer par téléphone avant de venir, au numéro indiqué sur le site officiel (ligne directe du bureau du sanctuaire Shiba Daijingu, 03-3431-9658)."
   - question: "Comment s'y rendre, et y a-t-il un parking ?"
     answer: "Le sanctuaire se trouve juste à la sortie A4 de la station Shibakoen, sur la ligne Toei Mita, et à 2 minutes à pied de la sortie A1 de la station Onarimon. Il est aussi à 5 minutes de la station Daimon (sortie A6), à 7 minutes de la station Akabanebashi sur la ligne Oedo et à 12 minutes à pied de la gare JR de Hamamatsucho (selon le site officiel). Le site officiel ne mentionne pas de parking ; venir en transports en commun est donc pratique."
   - question: "Que représente la statue grandeur nature d'Ieyasu ?"
@@ -74,7 +74,7 @@ Le site officiel note aussi que c'est un fait mystérieux mais bien connu que le
 
 Le site officiel n'indique pas d'horaires de visite. GO TOKYO, le site touristique de Tokyo, présente le sanctuaire comme ouvert tous les jours de l'année et gratuit, mais ne donne pas d'horaires. L'enceinte est entourée de verdure, dans le parc de Shiba.
 
-Le site officiel ne mentionne pas les goshuin. Un article de guide indique qu'on peut en obtenir au bureau du sanctuaire pour ¥500 (9h00–16h30 en août 2018), mais cette information peut être dépassée. Avant de venir, le plus sûr est de confirmer au numéro indiqué sur le site officiel (03-3431-9658), que le site décrit comme une ligne directe vers le bureau du sanctuaire Shiba Daijingu.
+Le site officiel ne mentionne pas les goshuin. Il n'indique pas non plus le tarif, les horaires de délivrance ni ceux du bureau du sanctuaire. Avant de venir, le plus sûr est de confirmer au numéro indiqué sur le site officiel (03-3431-9658), que le site décrit comme une ligne directe vers le bureau du sanctuaire Shiba Daijingu.
 
 Le sanctuaire se trouve juste à la sortie A4 de la station Shibakoen, sur la ligne Toei Mita, à 2 minutes de la station Onarimon, à 5 minutes de la station Daimon et à 12 minutes à pied de la gare JR de Hamamatsucho (site officiel). Le site officiel ne donne aucune information sur un parking ; les transports en commun sont donc pratiques.
 

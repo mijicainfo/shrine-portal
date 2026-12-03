@@ -17,13 +17,13 @@ benefits:
   - "Protection from Misfortune"
   - "Recovery from Illness"
 founded: "According to the shrine: Kanbe Shrine was enshrined in the reign of Emperor Sujin (about 2,100 years ago); Asama Shrine was split off from Fujisan Hongu in 901 (Engi 1) by imperial request of Emperor Daigo; and Otoshimioya Shrine was founded in 273 (the 4th year of Emperor Ojin)"
-hours: "Visiting hours are not stated on the official site (a regional info site lists 7:00 AM–6:00 PM). Prayer services are accepted from 9:00 AM, with the last service at 4:00 PM (official site)"
+hours: "Visiting hours are not stated on the official site (please call 054-245-1820 before visiting). Prayer services are accepted from 9:00 AM, with the last service at 4:00 PM (official site)"
 access: "About 8 min by Shizutetsu Justline bus (Abe Line or Miwa-Otani Line) from bus stop 9 at JR Shizuoka Station, get off at \"Akatorii Sengen Jinja Iriguchi\" (¥190); or about 30 min on the Sunpu Roman Bus, flat ¥100 (both per the official site)"
 parking: "First parking lot has 80 spaces (per the official site; 30-minute limit, not usable for purposes other than worship). Free parking for 6 tour buses in front of the shrine office. Roads around the shrine are very crowded at New Year's, during the Hatsukae Festival and during Shichi-Go-San, so the shrine recommends nearby paid parking"
 goshuin:
   available: true
-  hours: "No separate goshuin hours are given on the official site. Prayer services are listed as accepted from 9:00 AM with the last at 4:00 PM, so aim to arrive before 4:00 PM"
-  fee: "The fee is not stated on the official site. A regional info site lists ¥300 and ¥1,500 for the original goshuin book (information as of December 2023)"
+  hours: "Whether goshuin are offered, and their hours, are not stated on the official site, so please confirm by phone (054-245-1820)"
+  fee: "Whether goshuin are offered, and their fee, are not stated on the official site, so please confirm by phone (054-245-1820)"
 officialUrl: "https://www.shizuokasengen.net/"
 themeColor: "gold"
 featured: false
@@ -47,9 +47,9 @@ gallery:
       sourceUrl: "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E6%AD%B3%E5%BE%A1%E7%A5%96%E7%A5%9E%E7%A4%BE.JPG"
 faq:
   - question: "What are the visiting hours?"
-    answer: "The official site does not list visiting hours for the grounds. A regional info site gives 7:00 AM–6:00 PM. On the official site, prayer services are accepted from 9:00 AM with the last service at 4:00 PM, and no reservation is needed (reservations are required for corporate or group New Year prayers, kagura prayers of ¥30,000 or more, and formal visits). Hours can change on festival days, so a call to 054-245-1820 is a good idea."
+    answer: "The official site does not list visiting hours for the grounds. Please call 054-245-1820 before visiting. On the official site, prayer services are accepted from 9:00 AM with the last service at 4:00 PM, and no reservation is needed (reservations are required for corporate or group New Year prayers, kagura prayers of ¥30,000 or more, and formal visits). Hours can change on festival days."
   - question: "Can I get a goshuin at Shizuoka Sengen Shrine?"
-    answer: "Yes, goshuin are available. However, the fee and hours are not stated on the official site. A regional info site lists ¥300, and ¥1,500 for the original goshuin book (information as of December 2023). Since prayer services are accepted from 9:00 AM to 4:00 PM on the official site, it is best to visit before 4:00 PM."
+    answer: "Whether goshuin are offered, and their fee and hours, are not stated on the official site, so please confirm by phone (054-245-1820)."
   - question: "How do I get there, and is there parking?"
     answer: "From bus stop 9 at JR Shizuoka Station, take a Shizutetsu Justline bus on the Abe Line or Miwa-Otani Line for about 8 minutes and get off at \"Akatorii Sengen Jinja Iriguchi\" (official site). The Sunpu Roman Bus takes about 30 minutes at a flat fare. The first parking lot has 80 spaces (30-minute limit, not for non-worship purposes), and because the area is very crowded at New Year's, during the Hatsukae Festival and during Shichi-Go-San, the shrine recommends nearby paid parking."
   - question: "What kind of shrine is Shizuoka Sengen Shrine? I heard it is a group of three shrines."
@@ -76,7 +76,7 @@ The grounds also hold a Cultural Properties Museum that displays items such as f
 
 ## Visiting Tips
 
-The official site does not list visiting hours for the grounds; a regional info site gives 7:00 AM–6:00 PM. Prayer services are accepted from 9:00 AM, with the last service at 4:00 PM, and no reservation is needed. The offering starts from ¥5,000 for individuals and ¥10,000 for groups and companies. A major renovation (the "Heisei Great Renovation") is under way, and according to the official site, prayer services are currently held in the worship hall of Otoshimioya Shrine. The fee and hours for goshuin are not given on the official site (a regional info site lists ¥300).
+The official site does not list visiting hours for the grounds; please call 054-245-1820 before visiting. Prayer services are accepted from 9:00 AM, with the last service at 4:00 PM, and no reservation is needed. The offering starts from ¥5,000 for individuals and ¥10,000 for groups and companies. A major renovation (the "Heisei Great Renovation") is under way, and according to the official site, prayer services are currently held in the worship hall of Otoshimioya Shrine. Whether goshuin are offered, and their fee and hours, are not stated on the official site, so please confirm by phone.
 
 The stone torii stands in front of Kanbe and Asama shrines (Hase-dori side) and the red torii in front of Otoshimioya Shrine (Sengen-dori side). The official site says both are main approaches, and that it is best to visit both main shrines.
 

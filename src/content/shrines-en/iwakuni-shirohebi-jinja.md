@@ -22,7 +22,7 @@ parking: "About 20 parking spaces near the shrine (per the official site). Tempo
 goshuin:
   available: true
   hours: "Shrine office hours, 9:00 AM–5:00 PM (open year-round)"
-  fee: "¥300 (per a Yamaguchi Prefecture tourism article, information as of December 2023; please confirm the current fee at the shrine office)"
+  fee: "¥300 (per a Yamaguchi Prefecture tourism article with information as of December 2023, re-checked unchanged in December 2026; the official site does not state the fee, so please confirm the current fee at the shrine office)"
 officialUrl: "https://www.shirohebijinja.com/"
 themeColor: "gold"
 featured: false
@@ -48,7 +48,7 @@ faq:
   - question: "What are the visiting hours and is there an admission fee?"
     answer: "The grounds are open for worship 24 hours a day, and the shrine office is open 9:00 AM–5:00 PM year-round. Several guides mention a voluntary donation of ¥100 for the neighboring white snake viewing house, but its opening hours could not be confirmed on the official site, so please ask the shrine office (0827-30-3333) before you go."
   - question: "Can I get a goshuin?"
-    answer: "Yes, at the shrine office. A Yamaguchi Prefecture tourism article (information as of December 2023) gives the fee as ¥300, but please check the shrine office for the current fee and available designs."
+    answer: "Yes, at the shrine office. The official site does not state the goshuin fee. A Yamaguchi Prefecture tourism article (information as of December 2023; re-checked unchanged in December 2026) gives the fee as ¥300, but please check the shrine office for the current fee and available designs."
   - question: "Is there parking?"
     answer: "The official site says there is parking for about 20 cars near the shrine. Temporary parking arrangements may be announced for the New Year visit period, so check the official site for the latest information at that time."
   - question: "Can I see the white snakes all year round?"
@@ -77,7 +77,7 @@ In the grounds, Imazu Tenmangu, enshrining Sugawara no Michizane, stands opposit
 
 The grounds are open for worship 24 hours a day, but the shrine office, which handles goshuin, amulets, and prayer requests, is open 9:00 AM–5:00 PM (year-round). Several guides mention a voluntary donation of ¥100 for the white snake viewing house, but its hours and fee could not be confirmed on the official site, so it is safest to ask the shrine office (0827-30-3333) before you visit. One guide notes that flash photography is not allowed, so please follow the instructions on site.
 
-Goshuin are issued at the shrine office; a Yamaguchi Prefecture tourism article (information as of December 2023) gives the fee as ¥300. The monthly festival is held twice a month on Snake Days (mi-no-hi) at 9:30 AM, and according to the official site, general visitors can attend in the worship hall.
+Goshuin are issued at the shrine office; the official site does not state the fee, but a Yamaguchi Prefecture tourism article (information as of December 2023; re-checked unchanged in December 2026) gives it as ¥300. The monthly festival is held twice a month on Snake Days (mi-no-hi) at 9:30 AM, and according to the official site, general visitors can attend in the worship hall.
 
 The official site lists financial luck, good fortune, business prosperity, and traffic safety as the shrine's benefits, and tourism guides also mention health and longevity. These are matters of belief as presented by the shrine and guides, and no results are guaranteed.
 

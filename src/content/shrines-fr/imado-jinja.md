@@ -20,7 +20,7 @@ parking: "Ni parking ni toilettes (les deux mentionnés sur le site officiel) ; 
 goshuin:
   available: true
   hours: "9h00–16h00 (heures du bureau du sanctuaire)"
-  fee: "Uniquement des feuilles pré-écrites (kakioki). Annoncé à ¥500 (d'après un article de guide de mars 2026 ; les montants peuvent changer, veuillez donc confirmer au bureau du sanctuaire)"
+  fee: "Uniquement des feuilles pré-écrites (kakioki). Annoncé à ¥500 (d'après un article de guide à la date de décembre 2026 ; les montants peuvent changer, veuillez donc confirmer au bureau du sanctuaire)"
 officialUrl: "https://imadojinja1063.crayonsite.net/"
 themeColor: "vermillion"
 featured: false

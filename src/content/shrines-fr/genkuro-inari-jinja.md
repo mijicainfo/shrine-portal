@@ -12,12 +12,12 @@ benefits:
   - "商売繁盛"
   - "開運招福"
 founded: "On dit qu'il fut fondé par Toyotomi Hidenaga comme sanctuaire protecteur du château de Koriyama (selon le site officiel, lors de la construction du château à l'ère Tensho, le sanctuaire fut déplacé des rives de la rivière Yoshino jusqu'ici et y fut vénéré)"
-hours: "L'enceinte se visite librement (selon les guides touristiques). Une page du guide touristique de Keihan Electric Railway indique que le bureau du sanctuaire est ouvert de 10h00 à 16h00, fermé le mercredi (sauf jours fériés), mais le site officiel ne le précise pas"
+hours: "L'enceinte se visite librement (selon les guides touristiques). Une page du guide touristique de Keihan Electric Railway indique que le bureau du sanctuaire est ouvert de 10h00 à 16h00, fermé le mercredi (sauf jours fériés), mais le site officiel ne le précise pas ; les horaires varient selon les sources, mieux vaut téléphoner"
 access: "Environ 10 min à pied depuis la gare de Koriyama (ligne Kintetsu Kashihara) (site officiel) ; environ 10 min à pied depuis la gare de Koriyama (ligne JR Yamatoji / ligne principale Kansai) (site officiel)"
 parking: "Le site officiel ne mentionne pas de parking, et un article de guide de voyage n'en indique aucun. Les transports en commun sont le choix le plus sûr"
 goshuin:
   available: true
-  hours: "Le site officiel n'indique pas d'horaires pour les goshuin. Une page de guide de Keihan indique que le bureau du sanctuaire est ouvert de 10h00 à 16h00, fermé le mercredi (sauf jours fériés) ; mieux vaut donc viser le début de l'après-midi. Les commandes par courrier ne sont acceptées que lorsqu'il est difficile de se déplacer, et uniquement par mandat en espèces recommandé (genkin kakitome)"
+  hours: "Le site officiel n'indique pas d'horaires pour les goshuin. Une page de guide de Keihan indique que le bureau du sanctuaire est ouvert de 10h00 à 16h00, fermé le mercredi (sauf jours fériés) ; mais les horaires varient selon les sources : mieux vaut appeler avant (0743-55-3830). Les commandes par courrier ne sont acceptées que lorsqu'il est difficile de se déplacer, et uniquement par mandat en espèces recommandé (genkin kakitome)"
   fee: "Variable selon le type d'après le site officiel : « Genkuro Inari Daimyojin » 500 en, le goshuin en édition limitée 2026 « Hidenaga-san » (émis pour marquer le drame Taiga de la NHK) 1,000 en, et le goshuin « papier découpé » 1,300 en, entre autres (« en » s'écrit avec le caractère 縁, « lien », sur le site officiel ; une page touristique indique le goshuin Hidenaga à 1,000 yens)"
 officialUrl: "https://gennkurouinari.jimdofree.com/"
 themeColor: "gold"
@@ -42,7 +42,7 @@ gallery:
       sourceUrl: "https://commons.wikimedia.org/wiki/File:Genkurouinari_shurine02.jpg"
 faq:
   - question: "Quels sont les horaires de visite et ceux du bureau du sanctuaire ?"
-    answer: "Le site officiel n'indique ni horaires de visite ni horaires du bureau du sanctuaire. Une page du guide de Keihan Electric Railway (informations de juin 2026) indique que l'enceinte se visite librement et que le bureau du sanctuaire est ouvert de 10h00 à 16h00, fermé le mercredi (sauf jours fériés). Si vous souhaitez une amulette ou un goshuin, le début de l'après-midi est un bon moment pour s'y rendre. Le numéro de contact indiqué sur le site officiel est le 0743-55-3830."
+    answer: "Le site officiel n'indique ni horaires de visite ni horaires du bureau du sanctuaire. Une page du guide de Keihan Electric Railway (informations de juin 2026 ; elles n'ont pas pu être revérifiées en décembre) indique que l'enceinte se visite librement et que le bureau du sanctuaire est ouvert de 10h00 à 16h00, fermé le mercredi (sauf jours fériés). Toutefois, l'heure de fermeture varie selon les sources : le blog du prêtre indique à la fois 16h00 et 17h00, et un site tenu par le personnel du sanctuaire dit que les gardiens sont au bureau d'environ 9h00 à 15h00, sauf le mercredi (toutes s'accordent sur l'absence le mercredi). Si vous souhaitez une amulette ou un goshuin, mieux vaut téléphoner avant et prévoir largement le temps nécessaire. Le numéro de contact indiqué sur le site officiel est le 0743-55-3830."
   - question: "Peut-on obtenir un goshuin, et à quel prix ?"
     answer: "Oui. Le site officiel présente plusieurs goshuin : « Genkuro Inari Daimyojin » à 500 en, un goshuin « papier découpé » à 1,300 en, et le goshuin en édition limitée « Hidenaga-san » pour 2026 à 1,000 en (« en » s'écrit avec le caractère 縁 sur le site officiel). Les commandes par courrier ne sont acceptées que lorsqu'il est difficile de se déplacer, uniquement par mandat en espèces recommandé, et le site précise qu'elles ne valent pas preuve d'une visite. Les horaires ne figurent pas sur le site officiel ; il est donc judicieux de téléphoner au préalable."
   - question: "Comment s'y rendre, et y a-t-il un parking ?"
@@ -73,7 +73,7 @@ Le site officiel mentionne aussi une croyance populaire selon laquelle toucher l
 
 ## Conseils de Visite
 
-L'enceinte se visite librement, et une page du guide de Keihan Electric Railway indique que le bureau du sanctuaire est ouvert de 10h00 à 16h00, fermé le mercredi (sauf jours fériés) (le site officiel ne le précise pas). Si vous souhaitez des amulettes ou un goshuin, le plus sûr est de prévoir largement le temps nécessaire.
+L'enceinte se visite librement, et une page du guide de Keihan Electric Railway indique que le bureau du sanctuaire est ouvert de 10h00 à 16h00, fermé le mercredi (sauf jours fériés) (le site officiel ne le précise pas ; les horaires varient selon les sources, mieux vaut appeler avant). Si vous souhaitez des amulettes ou un goshuin, le plus sûr est de prévoir largement le temps nécessaire.
 
 D'après le site officiel, les goshuin comprennent « Genkuro Inari Daimyojin » à 500 en, un goshuin « papier découpé » à 1,300 en, et le goshuin en édition limitée 2026 « Hidenaga-san » à 1,000 en (« en » s'écrit avec le caractère 縁 sur le site officiel). Les commandes par courrier ne sont acceptées que lorsqu'il est difficile de se déplacer, et uniquement par mandat en espèces recommandé. Le site officiel demande aussi de renoncer à acheter des objets du sanctuaire revendus en ligne à prix élevé.
 
