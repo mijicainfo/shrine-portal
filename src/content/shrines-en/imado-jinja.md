@@ -14,13 +14,13 @@ benefits:
   - "Good Fortune"
   - "Victory in Battle"
 founded: "Traced to 1063 (Kohei 6), when Minamoto no Yoriyoshi and Yoshiie invited Iwashimizu Hachimangu to the site as \"Imado Hachiman\" (merged with Hakusan Shrine and renamed Imado Shrine in 1937)"
-hours: "Shrine office (amulets and goshuin) open 9:00 AM–4:00 PM, every day of the year; prayer services by reservation"
+hours: "Shrine office services 9:00 AM–4:00 PM, every day of the year; prayer services by reservation"
 access: "About 15 min on foot from Asakusa Station (any line); about 1 min on foot from the \"Riverside Sports Center-mae\" stop (Toei Bus \"Otsu\" route or Taito \"Kita-Meguri\" loop bus), or about 5 min from \"Asakusa 7-chome\" (Toei Bus \"Ko\" route)"
 parking: "No parking and no restrooms (both stated on the official website); use nearby paid parking if driving"
 goshuin:
   available: true
-  hours: "9:00 AM–4:00 PM (shrine office hours)"
-  fee: "Pre-written (kakioki) only. Reported at ¥500 (per a guide article as of December 2026; fees can change, so confirm at the shrine office)"
+  hours: "Shrine office services 9:00 AM–4:00 PM (goshuin-only hours are not stated on the official website)"
+  fee: "Pre-written (kakioki) only (except the Asakusa Seven Lucky Gods shikishi and fuku-e). The offering is not stated on the official website. A guide article reports ¥500 (as of December 2026; this is not from the official website, and fees can change, so confirm at the shrine office)"
 officialUrl: "https://imadojinja1063.crayonsite.net/"
 themeColor: "vermillion"
 featured: false
@@ -46,7 +46,7 @@ faq:
   - question: "What are the shrine office hours?"
     answer: "According to the official website, the shrine office is open from 9:00 AM to 4:00 PM, every day of the year. Prayer services are by reservation, made in person or by phone (03-3872-2703)."
   - question: "Can I get a goshuin?"
-    answer: "The official website says goshuin are offered as pre-written sheets only (except for the Asakusa Seven Lucky Gods shikishi and fuku-e). A recent guide article reports a fee of ¥500, but fees can change, so please confirm at the shrine office."
+    answer: "The official website says goshuin are offered as pre-written sheets only (except for the Asakusa Seven Lucky Gods shikishi and fuku-e). The official website does not state the offering; a guide article (as of December 2026) reports ¥500, but that is not from the official website and fees can change, so please confirm at the shrine office. The official website does not mention limited-edition or special goshuin."
   - question: "Is there parking or a restroom?"
     answer: "The official website states that there is no parking and no restroom. Arriving by train or bus is recommended, and it is wise to use a restroom beforehand."
   - question: "Why is it called a birthplace of the maneki-neko?"
@@ -59,7 +59,7 @@ faq:
 
 Imado Shrine stands in the Imado district of Taito Ward, close to the Sumida River. According to the official website, it began in 1063 (Kohei 6, during the reign of Emperor Go-Reizei), when the father and son Minamoto no Yoriyoshi and Yoshiie, who were campaigning against Abe no Sadato and Munetō in the north, invited Iwashimizu Hachimangu of Kyoto to the site and founded Imado Hachiman. In 1081, Yoshiie prayed here for victory before setting out against Kiyohara no Takehira and Iehira, and after winning he repaired the shrine buildings in gratitude.
 
-In the Edo period, the buildings were rebuilt in 1636 (Kan'ei 13) on the orders of Tokugawa Iemitsu. The shrine was destroyed again in the Great Kanto Earthquake of 1923 and the Tokyo air raids of 1945, and was rebuilt each time. In July 1937 it merged with the neighboring Hakusan Shrine and took the name Imado Shrine. The present buildings date from November 1971. It enshrines Emperor Ojin, Izanagi no Mikoto, Izanami no Mikoto, and Fukurokuju, one of the Seven Lucky Gods. The official website explains that Izanagi and Izanami, the divine couple of the creation myths, have long been revered as deities who bind relationships together.
+In the Edo period, the buildings were rebuilt in 1636 (Kan'ei 13) on the orders of Tokugawa Iemitsu. The shrine was destroyed again in the Great Kanto Earthquake of 1923 and the Tokyo air raids of 1945, and was rebuilt each time. In July 1937 it merged with the neighboring Hakusan Shrine and took the name Imado Shrine. The present buildings date from November 1971. It enshrines Emperor Ojin, Izanagi no Mikoto, Izanami no Mikoto, and Fukurokuju, one of the Seven Lucky Gods. The official website explains that Izanagi and Izanami, the divine couple of the creation myths, have long been revered as deities who bind relationships together and strengthen the foundations of production.
 
 ## Highlights
 
@@ -71,7 +71,7 @@ The grounds also hold a monument marking the "last place of Okita Soji," the Shi
 
 ## Visiting Tips
 
-The shrine office (amulets and goshuin) is open 9:00 AM–4:00 PM every day of the year. The official website states there is no parking and no restroom, so it is best to come by train or bus and use a restroom beforehand. Goshuin are offered as pre-written sheets only, and a recent guide article reports a fee of ¥500, but fees can change, so please confirm at the office. Besides the main goshuin, which includes a maneki-neko and Fukurokuju stamp, there is also reported to be a Fukurokuju goshuin for the Asakusa Seven Lucky Gods pilgrimage.
+The shrine office is open for services 9:00 AM–4:00 PM every day of the year. The official website states there is no parking and no restroom, so it is best to come by train or bus and use a restroom beforehand. Goshuin are offered as pre-written sheets only (except the Asakusa Seven Lucky Gods shikishi and fuku-e). The official website does not state the goshuin offering or goshuin-only hours; a guide article (as of December 2026) reports ¥500, but that is not from the official website and fees can change, so please confirm at the office. The official website does not mention limited-edition or special goshuin, nor any guidance on year-end and New Year hours or crowds (on December 31 the Oharae purification rite and Joya-sai are held, and on January 1 the Tansai-sai). Besides the main goshuin, which includes a maneki-neko and Fukurokuju stamp, there is also reported to be a Fukurokuju goshuin for the Asakusa Seven Lucky Gods pilgrimage.
 
 Prayer services are by reservation, covering matchmaking prayers, household safety, business prosperity, Shichi-Go-San, traffic safety, and more, as well as company and group prayers. The guideline offering is around ¥10,000 (per the official website). The shrine is also one of the stops on the Asakusa Seven Lucky Gods pilgrimage (Fukurokuju) and the "Tokyo Shitamachi Hassha-mairi" circuit of eight shrines. It is about a 15-minute walk from Asakusa Station, so the bus (get off at "Riverside Sports Center-mae," including the Kita-Meguri loop bus, then walk about 1 minute) can be handy.
 

@@ -14,13 +14,13 @@ benefits:
   - "開運"
   - "武運長久"
 founded: "Remonte à 1063 (6e année de Kohei), lorsque Minamoto no Yoriyoshi et Yoshiie invitèrent Iwashimizu Hachimangu sur le site sous le nom d'« Imado Hachiman » (fusionné avec Hakusan Shrine et rebaptisé Imado Shrine en 1937)"
-hours: "Bureau du sanctuaire (amulettes et goshuin) ouvert de 9h00 à 16h00, tous les jours de l'année ; services de prière sur réservation"
+hours: "Services du bureau du sanctuaire de 9h00 à 16h00, tous les jours de l'année ; services de prière sur réservation"
 access: "Environ 15 minutes à pied depuis la gare d'Asakusa (toutes lignes) ; environ 1 minute à pied depuis l'arrêt « Riverside Sports Center-mae » (bus Toei, ligne « Otsu », ou bus circulaire « Kita-Meguri » de Taito), ou environ 5 minutes depuis « Asakusa 7-chome » (bus Toei, ligne « Ko »)"
 parking: "Ni parking ni toilettes (les deux mentionnés sur le site officiel) ; utilisez un parking payant des environs si vous venez en voiture"
 goshuin:
   available: true
-  hours: "9h00–16h00 (heures du bureau du sanctuaire)"
-  fee: "Uniquement des feuilles pré-écrites (kakioki). Annoncé à ¥500 (d'après un article de guide à la date de décembre 2026 ; les montants peuvent changer, veuillez donc confirmer au bureau du sanctuaire)"
+  hours: "Services du bureau du sanctuaire 9h00–16h00 (le site officiel n'indique pas d'horaires propres aux goshuin)"
+  fee: "Uniquement des feuilles pré-écrites (kakioki), sauf les shikishi et fuku-e des Sept Dieux du Bonheur d'Asakusa. Le site officiel n'indique pas le montant de l'offrande. Un article de guide mentionne ¥500 (à la date de décembre 2026 ; cette information ne provient pas du site officiel et les montants peuvent changer, veuillez donc confirmer au bureau du sanctuaire)"
 officialUrl: "https://imadojinja1063.crayonsite.net/"
 themeColor: "vermillion"
 featured: false
@@ -46,7 +46,7 @@ faq:
   - question: "Quels sont les horaires du bureau du sanctuaire ?"
     answer: "D'après le site officiel, le bureau du sanctuaire est ouvert de 9h00 à 16h00, tous les jours de l'année. Les services de prière se font sur réservation, en personne ou par téléphone (03-3872-2703)."
   - question: "Peut-on obtenir un goshuin ?"
-    answer: "Le site officiel indique que les goshuin sont remis uniquement sous forme de feuilles pré-écrites (à l'exception des shikishi et des fuku-e des Sept Dieux du Bonheur d'Asakusa). Un article de guide récent mentionne un montant de ¥500, mais les montants peuvent changer ; veuillez donc le confirmer au bureau du sanctuaire."
+    answer: "Le site officiel indique que les goshuin sont remis uniquement sous forme de feuilles pré-écrites (à l'exception des shikishi et des fuku-e des Sept Dieux du Bonheur d'Asakusa). Le site officiel n'indique pas le montant de l'offrande ; un article de guide (à la date de décembre 2026) mentionne ¥500, mais cette information ne provient pas du site officiel et les montants peuvent changer ; veuillez donc le confirmer au bureau du sanctuaire. Le site officiel ne mentionne pas non plus de goshuin en édition limitée ou spéciaux."
   - question: "Y a-t-il un parking ou des toilettes ?"
     answer: "Le site officiel indique qu'il n'y a ni parking ni toilettes. Il est recommandé de venir en train ou en bus, et il est prudent d'aller aux toilettes avant de venir."
   - question: "Pourquoi l'appelle-t-on un lieu d'origine du maneki-neko ?"
@@ -59,7 +59,7 @@ faq:
 
 Imado Shrine se dresse dans le quartier d'Imado, dans l'arrondissement de Taito, près de la rivière Sumida. Selon le site officiel, il débuta en 1063 (6e année de Kohei, sous le règne de l'empereur Go-Reizei), lorsque le père et le fils Minamoto no Yoriyoshi et Yoshiie, qui menaient campagne contre Abe no Sadato et Munetō dans le nord, invitèrent Iwashimizu Hachimangu de Kyoto sur le site et fondèrent Imado Hachiman. En 1081, Yoshiie y pria pour la victoire avant de partir contre Kiyohara no Takehira et Iehira, et après avoir vaincu, il restaura les bâtiments du sanctuaire en signe de gratitude.
 
-À l'époque d'Edo, les bâtiments furent reconstruits en 1636 (13e année de Kan'ei) sur ordre de Tokugawa Iemitsu. Le sanctuaire fut de nouveau détruit lors du grand séisme du Kanto de 1923 et des raids aériens de Tokyo de 1945, et fut reconstruit à chaque fois. En juillet 1937, il fusionna avec le Hakusan Shrine voisin et prit le nom d'Imado Shrine. Les bâtiments actuels datent de novembre 1971. Il vénère l'empereur Ojin, Izanagi no Mikoto, Izanami no Mikoto et Fukurokuju, l'un des Sept Dieux du Bonheur. Le site officiel explique qu'Izanagi et Izanami, le couple divin des mythes de la création, sont depuis longtemps vénérés comme des divinités qui nouent les liens.
+À l'époque d'Edo, les bâtiments furent reconstruits en 1636 (13e année de Kan'ei) sur ordre de Tokugawa Iemitsu. Le sanctuaire fut de nouveau détruit lors du grand séisme du Kanto de 1923 et des raids aériens de Tokyo de 1945, et fut reconstruit à chaque fois. En juillet 1937, il fusionna avec le Hakusan Shrine voisin et prit le nom d'Imado Shrine. Les bâtiments actuels datent de novembre 1971. Il vénère l'empereur Ojin, Izanagi no Mikoto, Izanami no Mikoto et Fukurokuju, l'un des Sept Dieux du Bonheur. Le site officiel explique qu'Izanagi et Izanami, le couple divin des mythes de la création, sont depuis longtemps vénérés comme des divinités qui nouent les liens et consolident les fondements de la production.
 
 ## Points Forts
 
@@ -71,7 +71,7 @@ L'enceinte abrite aussi un monument marquant le « dernier lieu d'Okita Soji »,
 
 ## Conseils de Visite
 
-Le bureau du sanctuaire (amulettes et goshuin) est ouvert de 9h00 à 16h00 tous les jours de l'année. Le site officiel indique qu'il n'y a ni parking ni toilettes ; il est donc préférable de venir en train ou en bus et d'aller aux toilettes avant de venir. Les goshuin sont remis uniquement sous forme de feuilles pré-écrites, et un article de guide récent mentionne un montant de ¥500, mais les montants peuvent changer ; veuillez donc le confirmer au bureau. Outre le goshuin principal, qui comporte un cachet de maneki-neko et de Fukurokuju, il existerait aussi un goshuin de Fukurokuju pour le pèlerinage des Sept Dieux du Bonheur d'Asakusa.
+Le bureau du sanctuaire assure ses services de 9h00 à 16h00 tous les jours de l'année. Le site officiel indique qu'il n'y a ni parking ni toilettes ; il est donc préférable de venir en train ou en bus et d'aller aux toilettes avant de venir. Les goshuin sont remis uniquement sous forme de feuilles pré-écrites (à l'exception des shikishi et des fuku-e des Sept Dieux du Bonheur d'Asakusa). Le site officiel n'indique ni le montant de l'offrande pour le goshuin ni d'horaires propres aux goshuin ; un article de guide (à la date de décembre 2026) mentionne ¥500, mais cette information ne provient pas du site officiel et les montants peuvent changer ; veuillez donc le confirmer au bureau. Le site officiel ne mentionne pas non plus de goshuin en édition limitée ou spéciaux, ni d'indications sur les horaires ou l'affluence en fin d'année et au Nouvel An (le 31 décembre ont lieu l'Oharae et le Joya-sai, et le 1er janvier le Tansai-sai). Outre le goshuin principal, qui comporte un cachet de maneki-neko et de Fukurokuju, il existerait aussi un goshuin de Fukurokuju pour le pèlerinage des Sept Dieux du Bonheur d'Asakusa.
 
 Les services de prière se font sur réservation et couvrent les prières pour les bons mariages, la sécurité du foyer, la prospérité des affaires, le Shichi-Go-San, la sécurité routière et plus encore, ainsi que les prières d'entreprises et de groupes. L'offrande indicative est d'environ ¥10 000 (d'après le site officiel). Le sanctuaire figure aussi parmi les étapes du pèlerinage des Sept Dieux du Bonheur d'Asakusa (Fukurokuju) et du circuit « Tokyo Shitamachi Hassha-mairi » de huit sanctuaires. Il est à environ 15 minutes à pied de la gare d'Asakusa ; le bus (descendre à « Riverside Sports Center-mae », y compris le bus circulaire Kita-Meguri, puis marcher environ 1 minute) peut donc être pratique.
 

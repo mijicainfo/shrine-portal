@@ -17,7 +17,7 @@ access: "Unos 7 minutos a pie desde la estación de Asakusa (línea Ginza del me
 parking: "No hay aparcamiento para los visitantes en general (plazas limitadas únicamente para quienes reciben servicios de oración y para invitados a bodas, con permiso de la oficina); utilice aparcamientos de pago cercanos"
 goshuin:
   available: true
-  hours: "9:00–16:00 los días laborables, 9:00–16:30 los fines de semana y festivos"
+  hours: "9:00–16:00 los días laborables, 9:00–16:30 los fines de semana y festivos (el horario y la atención pueden cambiar en momentos de aglomeración)"
   fee: "¥500 cada uno (tres tipos: Asakusa Shrine, Ebisu de los Siete Dioses de la Fortuna de Asakusa, santuario Hikan Inari)"
 officialUrl: "https://www.asakusajinja.jp/"
 themeColor: "vermillion"
@@ -44,7 +44,7 @@ faq:
   - question: "¿Cuál es el horario de visita y hay que pagar entrada?"
     answer: "No hay que pagar entrada para acceder al recinto. La oficina del santuario (amuletos y goshuin) está abierta de 9:00 a 16:00 los días laborables y de 9:00 a 16:30 los fines de semana y festivos."
   - question: "¿Cuándo puedo obtener un goshuin en Asakusa Shrine?"
-    answer: "Durante el horario de la oficina (de 9:00 a 16:00 los días laborables, de 9:00 a 16:30 los fines de semana y festivos). Hay tres tipos —Asakusa Shrine, Ebisu de los Siete Dioses de la Fortuna de Asakusa y santuario Hikan Inari— a ¥500 cada uno. Es posible que se ofrezcan goshuin de edición limitada en torno al Sanja Matsuri y en Año Nuevo."
+    answer: "Se entregan en la ventanilla de la oficina del santuario después de rezar (de 9:00 a 16:00 los días laborables, de 9:00 a 16:30 los fines de semana y festivos; con mucha afluencia, el horario y la atención pueden cambiar). Hay tres tipos —Asakusa Shrine, «Ebisu» de los Siete Dioses de la Fortuna de Asakusa y santuario Hikan Inari— a ¥500 cada uno. Se deja el goshuincho en la ventanilla para que lo escriban en él. Se admite un goshuincho por persona y un ejemplar de cada goshuin por tipo. Conviene quitar antes la funda con botón y el marcapáginas, y aflojar el cordón de encuadernación. No se envían por correo. Los goshuincho solo se entregan junto con la inscripción del goshuin (no se venden cuadernos en blanco): diseño Edo komon a ¥1.000 cada uno y goshuincho especial Reiwa a ¥1.500 cada uno. Según el sitio web oficial, también hay goshuin especiales que se entregan solo en fechas determinadas, ligadas a eventos como Año Nuevo, el Sanja Matsuri o el Natsumode; los de fin de año y Año Nuevo 2026-27 se publicarán cuando se decidan y por ahora no figuran."
   - question: "¿Hay aparcamiento?"
     answer: "No hay aparcamiento para los visitantes en general. Las pocas plazas existentes están limitadas a quienes reciben servicios de oración y a los invitados a bodas, con permiso de la oficina, así que utilice aparcamientos de pago cercanos."
   - question: "¿Cuál es la diferencia entre Asakusa Shrine y el Sensoji?"
@@ -67,14 +67,14 @@ Dentro del recinto se encuentran también los santuarios subsidiarios Hikan Inar
 
 ## Consejos para la Visita
 
-La entrada al recinto es gratuita, pero la oficina del santuario (amuletos y goshuin) cierra relativamente temprano —a las 16:00 los días laborables y a las 16:30 los fines de semana y festivos—, así que evite llegar tarde. Se ofrecen tres goshuin: Asakusa Shrine, el Ebisu de los Siete Dioses de la Fortuna de Asakusa y el santuario Hikan Inari, cada uno por ¥500. Se ofrecen goshuin de edición limitada en Año Nuevo y en torno al Sanja Matsuri. Los goshuin del Sensoji se emiten por separado, algo que conviene tener en cuenta si desea ambos.
+La entrada al recinto es gratuita, pero la oficina del santuario (amuletos y goshuin) cierra relativamente temprano —a las 16:00 los días laborables y a las 16:30 los fines de semana y festivos—, así que evite llegar tarde. Se ofrecen tres goshuin: Asakusa Shrine, el Ebisu de los Siete Dioses de la Fortuna de Asakusa y el santuario Hikan Inari, cada uno por ¥500. Tras rezar, se deja el goshuincho en la ventanilla de la oficina del santuario para que lo escriban; con mucha afluencia, el horario y la atención pueden cambiar. También hay goshuin especiales que se entregan solo en fechas determinadas, ligadas a eventos como Año Nuevo, el Sanja Matsuri o el Natsumode, pero los de fin de año y Año Nuevo 2026-27 aún no figuran en el sitio web oficial (se publicarán cuando se decidan). Los goshuin del Sensoji se emiten por separado, algo que conviene tener en cuenta si desea ambos.
 
 No hay aparcamiento para los visitantes en general, por lo que lo mejor es llegar en tren. Está a unos 7 minutos a pie de la estación de Asakusa (línea Ginza del metro de Tokio, línea Toei Asakusa, línea Tobu); atraviese la Nakamise-dori y diríjase a la derecha del salón principal del Sensoji.
 
 ## Festivales Anuales
 
 - **Sanja Matsuri (mayo; de viernes a domingo, tomando como referencia el tercer sábado; del 15 al 17 de mayo en 2026)**: El gran festival anual del santuario, considerado uno de los tres grandes festivales de Tokio, que atrae a unos 1,8 millones de visitantes a lo largo de tres días. El primer día tienen lugar el Gran Desfile (Daigyoretsu) y la danza Binzasara Mai, designada Bien Cultural Folclórico Inmaterial de Tokio. El segundo día, unos 100 mikoshi de barrio de las 44 parroquias del santuario desfilan juntos en el Machinai Mikoshi Rengo Togyo. El último día, los tres mikoshi principales del santuario (Ichinomiya, Ninomiya, Sannomiya) salen del recinto temprano por la mañana, recorren los barrios y regresan por la tarde.
-- **Primera visita del año (enero)**: Se ofrece un goshuin de Año Nuevo de edición limitada.
+- **Ritos de fin de año y Año Nuevo**: el 31 de diciembre, a las 15:00, el Toshikoshi no Oharae (purificación de fin de año; se puede asistir) y, a las 22:00, el Joya-sai; el 1 de enero, a las 11:00, el Saitan-sai; el 3 de enero, a las 10:00, el Genshi-sai. Los goshuin especiales de fin de año y Año Nuevo se publicarán en el sitio web oficial cuando se decidan.
 
 ## Comida y Turismo Cercano
 

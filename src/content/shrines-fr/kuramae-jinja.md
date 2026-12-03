@@ -24,8 +24,8 @@ access: "Environ 2 min à pied depuis la sortie A6 de la gare de Kuramae (ligne 
 parking: "Pas de parking dédié ; le site officiel demande aux visiteurs d'utiliser le parking payant voisin (aucun tarif ni capacité indiqués)"
 goshuin:
   available: true
-  hours: "Écrit à la main de 9h30 à 13h30 ; pré-écrit à partir de 9h30 jusqu'à épuisement (selon le site officiel). Seuls les goshuin pré-écrits sont proposés au Nouvel An et, d'après le site, « à partir du 1er mai et pour le moment »"
-  fee: "¥500 (selon le site officiel)"
+  hours: "Pour le moment, uniquement des goshuin pré-écrits (kakioki) ; aucun goshuin écrit à la main n'est mentionné. À partir de 9h30 jusqu'à « environ 14h » ou « jusqu'à épuisement » (le site officiel le formule des deux façons). Remis au bureau du sanctuaire, parfois sans personnel"
+  fee: "¥500 pour le goshuin ordinaire (selon le site officiel)"
 officialUrl: "https://kuramaejinja.tokyo/"
 themeColor: "gold"
 featured: false
@@ -51,7 +51,7 @@ faq:
   - question: "Quels sont les horaires de visite du sanctuaire Kuramae ?"
     answer: "Le site officiel indique de 9h00 à 16h00 (normalement) pour les prières rituelles et pour l'accueil du bureau du sanctuaire. Les horaires d'ouverture de l'enceinte elle-même ne sont pas indiqués sur le site officiel ; une visite en journée, pendant que le bureau du sanctuaire est ouvert, est donc le choix le plus sûr."
   - question: "Peut-on obtenir un goshuin, et à quel prix ?"
-    answer: "Oui. La page officielle des goshuin indique une offrande de ¥500. Les goshuin écrits à la main sont disponibles de 9h30 à 13h30, et les goshuin pré-écrits à partir de 9h30 jusqu'à épuisement. Le site indique que seuls les goshuin pré-écrits sont proposés au Nouvel An et « à partir du 1er mai et pour le moment », et que le bureau peut parfois être sans personnel ; le mieux est donc de consulter la page d'actualités du site officiel avant d'y aller."
+    answer: "Oui. Les goshuin sont remis au bureau du sanctuaire. Selon le site officiel, seuls des goshuin pré-écrits (kakioki) sont proposés pour le moment (les goshuin écrits à la main ne sont pas mentionnés) et le goshuin ordinaire coûte ¥500. Ils sont remis à partir de 9h30 jusqu'à « environ 14h » ou « jusqu'à épuisement » (le site le formule des deux façons), et le bureau est parfois sans personnel ; le mieux est donc de consulter le site officiel avant d'y aller. Le site officiel n'indique rien sur les goshuin au Nouvel An."
   - question: "Comment se rendre au sanctuaire Kuramae, et y a-t-il un parking ?"
     answer: "Il faut compter environ 2 minutes à pied depuis la sortie A6 de la gare de Kuramae sur la ligne Toei Oedo ou la sortie A4 de la gare de Kuramae sur la ligne Toei Asakusa (site officiel). Depuis l'arrêt de bus Toei « Kuramae-eki-mae », il faut compter environ 1 minute à pied. Il n'y a pas de parking dédié ; le sanctuaire demande aux visiteurs d'utiliser le parking payant voisin."
   - question: "Le sanctuaire est-il lié au rakugo « Motoinu » ?"
@@ -80,7 +80,7 @@ Le site officiel raconte aussi des anecdotes de l'histoire du sanctuaire. Au pri
 
 Selon le site officiel, les prières rituelles ont lieu de 9h00 à 16h00 (normalement) et le bureau du sanctuaire accueille les visiteurs de 9h00 à 16h00. Les horaires d'ouverture de l'enceinte ne sont pas indiqués ; la journée est donc le meilleur moment. Il n'y a pas de parking dédié et le sanctuaire demande aux visiteurs d'utiliser le parking payant voisin ; venir à pied ou en train est donc pratique.
 
-Le goshuin coûte ¥500. Les goshuin écrits à la main sont disponibles de 9h30 à 13h30 et les goshuin pré-écrits à partir de 9h30 jusqu'à épuisement ; seuls les goshuin pré-écrits sont proposés au Nouvel An et, d'après le site, « à partir du 1er mai et pour le moment ». La page d'actualités officielle publie aussi des avis sur un goshuin saisonnier en papier découpé (printemps 2026) et sur la fin de la distribution du goshuin en papier découpé à motif de fleurs ; ce qui est proposé peut donc changer. Les amulettes (omamori) coûtent ¥500 pièce selon le site officiel, et des ofuda en bois et en papier sont également proposés.
+Les goshuin sont remis au bureau du sanctuaire et, d'après le site officiel, seuls des goshuin pré-écrits (kakioki) sont proposés pour le moment. Le goshuin ordinaire coûte ¥500 et est remis à partir de 9h30 jusqu'à « environ 14h » ou « jusqu'à épuisement ». Le goshuin en papier découpé à motif de fleurs du printemps 2026 (¥1 200) a cessé d'être distribué le 9 mars 2026, plus tôt que prévu, et ce qui est proposé peut changer. Les amulettes (omamori) coûtent ¥500 pièce selon le site officiel, et des ofuda en bois et en papier sont également proposés.
 
 Il faut compter environ 2 minutes à pied depuis la sortie A6 de la gare de Kuramae sur la ligne Toei Oedo ou la sortie A4 de la gare de Kuramae sur la ligne Toei Asakusa.
 

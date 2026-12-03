@@ -17,7 +17,7 @@ access: "About 7 min on foot from Asakusa Station (Tokyo Metro Ginza Line, Toei 
 parking: "No parking for general visitors (limited spaces for people receiving prayer services and wedding guests only, with permission from the office); use nearby paid parking"
 goshuin:
   available: true
-  hours: "9:00 AM–4:00 PM on weekdays, 9:00 AM–4:30 PM on weekends and holidays"
+  hours: "9:00 AM–4:00 PM on weekdays, 9:00 AM–4:30 PM on weekends and holidays (hours and handling may change when crowded)"
   fee: "¥500 each (three types: Asakusa Shrine, Asakusa Seven Lucky Gods Ebisu, Hikan Inari Shrine)"
 officialUrl: "https://www.asakusajinja.jp/"
 themeColor: "vermillion"
@@ -44,7 +44,7 @@ faq:
   - question: "What are the visiting hours and is there an admission fee?"
     answer: "There is no admission fee for the grounds. The shrine office (amulets and goshuin) is open 9:00 AM–4:00 PM on weekdays and 9:00 AM–4:30 PM on weekends and holidays."
   - question: "When can I get a goshuin at Asakusa Shrine?"
-    answer: "During office hours (9:00 AM–4:00 PM on weekdays, 9:00 AM–4:30 PM on weekends and holidays). There are three types — Asakusa Shrine, Asakusa Seven Lucky Gods Ebisu, and Hikan Inari Shrine — at ¥500 each. Limited-edition goshuin may be offered around Sanja Matsuri and the New Year."
+    answer: "Goshuin are given out at the shrine office window after you have paid your respects (9:00 AM–4:00 PM on weekdays, 9:00 AM–4:30 PM on weekends and holidays; hours and handling may change when it is crowded). There are three types — Asakusa Shrine, Asakusa Seven Lucky Gods \"Ebisu,\" and Hikan Inari Shrine — at ¥500 each. You leave your goshuincho at the window and the entry is written in for you. Limit of one goshuincho per person and one copy of each goshuin per type. Please remove any button-fastened cover and bookmark ribbon and loosen the binding cord beforehand. Mail orders are not accepted. Goshuincho are sold only together with a goshuin entry (no blank books alone): Edo komon patterns at ¥1,000 each and Reiwa special goshuincho at ¥1,500 each. According to the official website, special goshuin are also issued on limited dates tied to events such as the New Year, Sanja Matsuri, and Natsumode; the 2026–27 year-end/New Year ones are to be posted once decided, and are not yet listed."
   - question: "Is there parking?"
     answer: "There is no parking for general visitors. The few spaces are limited to people receiving prayer services and wedding guests, with permission from the office, so please use nearby paid parking."
   - question: "What is the difference between Asakusa Shrine and Sensoji?"
@@ -67,14 +67,14 @@ Within the grounds are also the subsidiary Hikan Inari Shrine and Asakusa Fuji S
 
 ## Visiting Tips
 
-The grounds are free to enter, but the shrine office (amulets and goshuin) closes relatively early — 4:00 PM on weekdays and 4:30 PM on weekends and holidays — so avoid arriving late in the day. Three goshuin are offered: Asakusa Shrine, the Ebisu of the Asakusa Seven Lucky Gods, and Hikan Inari Shrine, each for ¥500. Limited-edition goshuin are offered at the New Year and around Sanja Matsuri. Sensoji's goshuin are issued separately, so keep that in mind if you want both.
+The grounds are free to enter, but the shrine office (amulets and goshuin) closes relatively early — 4:00 PM on weekdays and 4:30 PM on weekends and holidays — so avoid arriving late in the day. Three goshuin are offered: Asakusa Shrine, the Ebisu of the Asakusa Seven Lucky Gods, and Hikan Inari Shrine, each for ¥500. After paying your respects, you leave your goshuincho at the shrine office window to have it written in; hours and handling may change when it is crowded. Special goshuin are also issued on limited dates tied to events such as the New Year, Sanja Matsuri, and Natsumode, but the 2026–27 year-end/New Year ones are not yet listed on the official website (they are to be posted once decided). Sensoji's goshuin are issued separately, so keep that in mind if you want both.
 
 There is no parking for general visitors, so arriving by train is best. It is about a 7-minute walk from Asakusa Station (Tokyo Metro Ginza Line, Toei Asakusa Line, Tobu Line); walk through Nakamise-dori and head to the right of Sensoji's main hall.
 
 ## Annual Festivals
 
 - **Sanja Matsuri (May; Friday–Sunday based on the third Saturday; May 15–17 in 2026)**: The shrine's grand annual festival, counted among Tokyo's three major festivals, which draws about 1.8 million visitors over three days. Day one features the Grand Procession (Daigyoretsu) and the Binzasara Mai dance, a designated Tokyo Intangible Folk Cultural Property. On day two, about 100 neighborhood mikoshi from the shrine's 44 parishes parade together in the Machinai Mikoshi Rengo Togyo. On the final day, the shrine's three main mikoshi (Ichinomiya, Ninomiya, Sannomiya) leave the shrine in the early morning, tour the neighborhoods, and return in the evening.
-- **New Year's visit (January)**: A limited-edition New Year goshuin is offered.
+- **Year-end and New Year rites**: Dec. 31 at 3:00 PM the Toshikoshi no Oharae year-end purification (visitors may attend) and at 10:00 PM the Joya-sai; Jan. 1 at 11:00 AM the Saitan-sai; Jan. 3 at 10:00 AM the Genshi-sai. The special year-end/New Year goshuin are to be posted on the official website once decided.
 
 ## Nearby Food & Sightseeing
 

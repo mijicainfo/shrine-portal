@@ -19,8 +19,8 @@ access: "Unos 15 min a pie desde la estación Minowa (línea Hibiya de Tokyo Met
 parking: "El sitio oficial no indica si hay aparcamiento para visitantes, por lo que no está confirmado. Si va en coche, use un aparcamiento de pago cercano y no aparque en la calle"
 goshuin:
   available: true
-  hours: "El sitio oficial indica que los goshuin se entregan en la oficina del santuario (horario de la oficina: de 10:00 a 16:00). El número de contacto que figura pertenece al Senzoku Inari Shrine, por lo que es más seguro consultar antes"
-  fee: "El sitio oficial no indica la ofrenda. Los sitios de guías dicen que los goshuin habituales, como «Yoshiwara Jinja» y «Yoshiwara Benzaiten», cuestan 500 yenes cada uno (antes 300 yenes), pero no está confirmado. Algunas ediciones limitadas tienen un precio aparte"
+  hours: "El sitio oficial indica que los goshuin se entregan en la oficina del santuario (horario de la oficina: de 10:00 a 16:00, hasta las 18:00 del 1 al 7 de enero). El sitio oficial no indica un horario solo para los goshuin. El número de contacto que figura pertenece al Senzoku Inari Shrine, por lo que es más seguro consultar antes"
+  fee: "El sitio oficial no indica la ofrenda ni si los goshuin son escritos a mano o preescritos, ni si existen ediciones limitadas. Los sitios de guías dicen que los goshuin habituales, como «Yoshiwara Jinja» y «Yoshiwara Benzaiten», cuestan 500 yenes cada uno (antes 300 yenes), pero no está confirmado"
 officialUrl: "http://yoshiwarajinja.tokyo-jinjacho.or.jp/"
 themeColor: "vermillion"
 featured: false
@@ -48,7 +48,7 @@ faq:
   - question: "¿Qué deidades se veneran aquí?"
     answer: "El sitio oficial indica seis: los cinco santuarios Inari del antiguo Shin-Yoshiwara (Kurosuke Inari, Yoshitoku Inari, Enomoto Inari, Akashi Inari y Kaiun Inari) y la vecina Yoshiwara Benzaiten. Describe sus bendiciones, por ejemplo las buenas relaciones en el caso de Kurosuke Inari, la prevención de incendios y la seguridad del barrio en el de Akashi Inari, y la buena fortuna, la riqueza y la habilidad en las artes escénicas en el de Benzaiten. En cuanto a los nombres de las deidades, el Tokyo Jinjacho cita a Ukanomitama no Mikoto, y las entradas de enciclopedia añaden a Ichikishimahime no Mikoto."
   - question: "¿Puedo conseguir un goshuin?"
-    answer: "El sitio oficial dice que se entregan goshuin de «Yoshiwara Jinja» y «Yoshiwara Benzaiten». No indica la ofrenda; los sitios de guías informan de 500 yenes cada uno, pero no está confirmado, y se dice que a veces aparecen ediciones limitadas. El horario oficial de la oficina del santuario es de 10:00 a 16:00 (hasta las 18:00 del 1 al 7 de enero), así que consulte antes con el santuario."
+    answer: "El sitio oficial dice que se entregan goshuin de «Yoshiwara Jinja» y «Yoshiwara Benzaiten». No indica la ofrenda, ni un horario solo para los goshuin, ni si son escritos a mano o preescritos, ni si hay ediciones limitadas; los sitios de guías informan de 500 yenes cada uno, pero no está confirmado. El horario oficial de la oficina del santuario es de 10:00 a 16:00 (hasta las 18:00 del 1 al 7 de enero), así que consulte antes con el santuario."
   - question: "¿Cuándo es el festival anual?"
     answer: "Según el sitio oficial, el festival anual (reisai) dura tres días a partir del tercer viernes de mayo. El sábado por la mañana se celebra el rito del festival y el sábado por la tarde el santuario portátil (mikoshi) del santuario principal recorre el barrio. El sitio oficial indica además que cada 1 de septiembre se celebra una ceremonia en memoria de las víctimas del Gran Terremoto de Kanto ante la estatua de Yoshiwara Kannon, en el recinto del Honmiya."
   - question: "¿Ha aparecido el santuario en televisión?"
@@ -89,7 +89,7 @@ En cuanto a las deidades, el sitio oficial no da nombres, pero dice que se vener
 
 **Oraciones**: El sitio oficial dice que las oraciones son con reserva, con ofrendas desde 5.000 yenes. Incluyen la primera visita al santuario de los bebés, el Shichi-Go-San, la protección contra la mala suerte, la eliminación de calamidades, la seguridad del hogar y la prosperidad en los negocios, y se puede consultar al santuario sobre bodas sintoístas y ceremonias externas, como los ritos de inicio de obra.
 
-**Goshuin**: El sitio oficial dice que entrega talismanes, amuletos y goshuin de «Yoshiwara Jinja» y «Yoshiwara Benzaiten» y que, como Benzaiten es la de los Siete Dioses de la Fortuna de Asakusa (Asakusa Meisho), ofrece artículos de los Siete Dioses de la Fortuna durante todo el año. No indica ninguna ofrenda. Los sitios de guías dicen que los goshuin habituales cuestan 500 yenes cada uno (antes 300 yenes), y mencionan otros, como el de Kurosuke Inari, goshuin de los cinco santuarios Inari (iniciados en 2025) y hojas escritas de antemano de edición limitada, algunos con precio aparte, pero no está confirmado. La disponibilidad y el contenido pueden cambiar, así que consulte con el santuario.
+**Goshuin**: El sitio oficial dice que entrega talismanes, amuletos y goshuin de «Yoshiwara Jinja» y «Yoshiwara Benzaiten» y que, como Benzaiten es la de los Siete Dioses de la Fortuna de Asakusa (Asakusa Meisho), ofrece artículos de los Siete Dioses de la Fortuna durante todo el año. No indica ninguna ofrenda, ni un horario solo para los goshuin, ni si son escritos a mano o preescritos, ni si hay ediciones limitadas. Los sitios de guías dicen que los goshuin habituales cuestan 500 yenes cada uno (antes 300 yenes), y mencionan otros, como el de Kurosuke Inari, goshuin de los cinco santuarios Inari (iniciados en 2025) y hojas escritas de antemano de edición limitada, algunos con precio aparte, pero no está confirmado. La disponibilidad y el contenido pueden cambiar, así que consulte con el santuario.
 
 **Acceso y aparcamiento**: El sitio oficial indica unos 15 minutos a pie desde la estación Minowa de la línea Hibiya. El sitio de turismo del distrito de Taito también indica unos 15 minutos desde la estación Minowa, o unos 4 minutos desde la parada Senzoku 3-chome del autobús circular «Meguri-n» Kita. Para la estación Iriya, una entrada de enciclopedia indica unos 12 minutos y un sitio de guías unos 15. El Tokyo Jinjacho indica unos 5 minutos desde las paradas de autobús de Toei «Senzoku» o «Yoshiwara Daimon». El sitio oficial no menciona aparcamiento para visitantes, por lo que se recomienda el transporte público.
 
@@ -99,7 +99,7 @@ En cuanto a las deidades, el sitio oficial no da nombres, pero dice que se vener
 - **Ceremonia en memoria de Yoshiwara Kannon (1 de septiembre de cada año)**: El sitio oficial dice que cada 1 de septiembre se celebra una ceremonia en memoria de las víctimas del Gran Terremoto de Kanto ante la estatua de Yoshiwara Kannon, en el recinto del Honmiya.
 - **Siete Dioses de la Fortuna de Asakusa (Asakusa Meisho) (Año Nuevo)**: Yoshiwara Benzaiten participa como Benzaiten. La oficina del santuario permanece abierta hasta las 18:00 solo del 1 al 7 de enero.
 
-No pudimos confirmar otros eventos anuales en el sitio oficial.
+No pudimos confirmar en el sitio oficial otros eventos anuales, ninguna indicación específica para Año Nuevo ni avisos con fecha para 2026–27.
 
 ## Comida y Turismo Cercano
 

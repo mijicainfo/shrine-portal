@@ -19,8 +19,8 @@ access: "About 15 min on foot from Minowa Station (Tokyo Metro Hibiya Line) (off
 parking: "The official site does not say whether visitor parking is available, so this is unconfirmed. If you drive, use a nearby paid lot and do not park on the street"
 goshuin:
   available: true
-  hours: "The official site says goshuin are available at the shrine office (office hours 10:00 AM–4:00 PM). The listed contact number belongs to Senzoku Inari Shrine, so checking beforehand is safer"
-  fee: "The official site gives no fee. Guide sites say the regular goshuin, such as \"Yoshiwara Jinja\" and \"Yoshiwara Benzaiten,\" are ¥500 each (previously ¥300), but this is unconfirmed. Some limited editions are priced separately"
+  hours: "The official site says goshuin are available at the shrine office (office hours 10:00 AM–4:00 PM, until 6:00 PM from January 1 to 7). The official site gives no hours for goshuin alone. The listed contact number belongs to Senzoku Inari Shrine, so checking beforehand is safer"
+  fee: "The official site gives no fee and does not say whether goshuin are handwritten or pre-written, or whether limited editions exist. Guide sites say the regular goshuin, such as \"Yoshiwara Jinja\" and \"Yoshiwara Benzaiten,\" are ¥500 each (previously ¥300), but this is unconfirmed"
 officialUrl: "http://yoshiwarajinja.tokyo-jinjacho.or.jp/"
 themeColor: "vermillion"
 featured: false
@@ -48,7 +48,7 @@ faq:
   - question: "Which deities are enshrined here?"
     answer: "The official site says six: the five Inari shrines of the former Shin-Yoshiwara (Kurosuke Inari, Yoshitoku Inari, Enomoto Inari, Akashi Inari and Kaiun Inari) and the neighboring Yoshiwara Benzaiten. It describes their blessings, for example matchmaking for Kurosuke Inari, fire prevention and neighborhood safety for Akashi Inari, and good fortune, wealth and skill in the performing arts for Benzaiten. As for deity names, the Tokyo Jinjacho lists Ukanomitama no Mikoto, and encyclopedia entries add Ichikishimahime no Mikoto."
   - question: "Can I get a goshuin?"
-    answer: "The official site says goshuin for \"Yoshiwara Jinja\" and \"Yoshiwara Benzaiten\" are available. It gives no fee; guide sites report ¥500 each, but this is unconfirmed, and limited editions are said to appear at times. The official shrine-office hours are 10:00 AM–4:00 PM (until 6:00 PM from January 1 to 7), so please check with the shrine beforehand."
+    answer: "The official site says goshuin for \"Yoshiwara Jinja\" and \"Yoshiwara Benzaiten\" are available. It gives no fee, no hours for goshuin alone, and nothing on handwritten versus pre-written goshuin or on limited editions; guide sites report ¥500 each, but this is unconfirmed. The official shrine-office hours are 10:00 AM–4:00 PM (until 6:00 PM from January 1 to 7), so please check with the shrine beforehand."
   - question: "When is the annual festival?"
     answer: "According to the official site, the annual festival (reisai) runs for three days from the third Friday of May. The festival rite is held on Saturday morning, and the main shrine's portable shrine (mikoshi) is carried through the neighborhood on Saturday evening. The official site also says a memorial service for victims of the Great Kanto Earthquake is held every September 1 at the Yoshiwara Kannon statue in the Honmiya grounds."
   - question: "Has the shrine been on TV?"
@@ -89,7 +89,7 @@ On the deities, the official site does not give names but says that six shrines 
 
 **Prayers**: The official site says prayers are by reservation, with offerings starting at ¥5,000. They include first shrine visits for infants, Shichi-Go-San, protection from misfortune, removal of calamity, household safety and business prosperity, and the shrine can be consulted about Shinto weddings and off-site ceremonies such as ground-breaking rites.
 
-**Goshuin**: The official site says it issues talismans and amulets and goshuin for "Yoshiwara Jinja" and "Yoshiwara Benzaiten," and, because Benzaiten is the Asakusa Meisho Seven Lucky Gods' Benzaiten, offers Seven Lucky Gods items throughout the year. It gives no fee. Guide sites say the regular goshuin are ¥500 each (previously ¥300), and mention others such as Kurosuke Inari, goshuin for the five Inari shrines (begun in 2025) and limited pre-written sheets, some priced separately, but this is unconfirmed. Availability and content can change, so please check with the shrine.
+**Goshuin**: The official site says it issues talismans and amulets and goshuin for "Yoshiwara Jinja" and "Yoshiwara Benzaiten," and, because Benzaiten is the Asakusa Meisho Seven Lucky Gods' Benzaiten, offers Seven Lucky Gods items throughout the year. It gives no fee, no hours for goshuin alone, and nothing on handwritten versus pre-written goshuin or on limited editions. Guide sites say the regular goshuin are ¥500 each (previously ¥300), and mention others such as Kurosuke Inari, goshuin for the five Inari shrines (begun in 2025) and limited pre-written sheets, some priced separately, but this is unconfirmed. Availability and content can change, so please check with the shrine.
 
 **Access and parking**: The official site gives about 15 minutes on foot from Minowa Station on the Hibiya Line. Taito Ward's tourism site also says about 15 minutes from Minowa Station, or about 4 minutes from the Senzoku 3-chome stop of the "Meguri-n" Kita loop bus. For Iriya Station, an encyclopedia entry says about 12 minutes and a guide site about 15. The Tokyo Jinjacho gives about 5 minutes from the "Senzoku" or "Yoshiwara Daimon" Toei bus stops. The official site does not mention visitor parking, so public transport is recommended.
 
@@ -99,7 +99,7 @@ On the deities, the official site does not give names but says that six shrines 
 - **Yoshiwara Kannon memorial service (September 1 each year)**: The official site says a memorial service is held every September 1 for the victims of the Great Kanto Earthquake at the Yoshiwara Kannon statue, in the Honmiya grounds.
 - **Asakusa Meisho Seven Lucky Gods (New Year)**: Yoshiwara Benzaiten takes part as Benzaiten. The shrine office stays open until 6:00 PM from January 1 to 7 only.
 
-We could not confirm other annual events from the official site.
+We could not confirm other annual events, any specific New Year guidance, or dated notices for 2026–27 from the official site.
 
 ## Nearby Food & Sightseeing
 

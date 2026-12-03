@@ -24,8 +24,8 @@ access: "About 2 min on foot from Exit A6 of Kuramae Station (Toei Oedo Line) or
 parking: "No dedicated parking; the official site asks visitors to use the adjacent coin parking (no fee or capacity information given)"
 goshuin:
   available: true
-  hours: "Hand-written 9:30 AM–1:30 PM; pre-written from 9:30 AM until they run out (per the official site). Only pre-written goshuin are offered at New Year and, per the site, \"from May 1 for the time being\""
-  fee: "¥500 (per the official site)"
+  hours: "Pre-written (kakioki) only for the time being; no hand-written goshuin are mentioned. From 9:30 AM until \"around 2:00 PM\" or \"until they run out\" (the official site words it both ways). Given out at the shrine office, which is sometimes unstaffed"
+  fee: "¥500 for the regular goshuin (per the official site)"
 officialUrl: "https://kuramaejinja.tokyo/"
 themeColor: "gold"
 featured: false
@@ -51,7 +51,7 @@ faq:
   - question: "What are the visiting hours of Kuramae Shrine?"
     answer: "The official site gives 9:00 AM–4:00 PM (normally) for prayer services and for shrine office reception. Opening hours for the grounds themselves are not stated on the official site, so visiting during the day, while the shrine office is open, is the safe choice."
   - question: "Can I get a goshuin, and how much is it?"
-    answer: "Yes. The official goshuin page lists the offering at ¥500. Hand-written goshuin are available 9:30 AM–1:30 PM, and pre-written ones from 9:30 AM until they run out. The site says only pre-written goshuin are offered at New Year and \"from May 1 for the time being,\" and the office may be unstaffed at times, so it is best to check the news page on the official site before you go."
+    answer: "Yes. Goshuin are given out at the shrine office. According to the official site, only pre-written (kakioki) goshuin are offered for the time being (hand-written ones are not mentioned), and the regular goshuin costs ¥500. They are available from 9:30 AM until \"around 2:00 PM\" or \"until they run out\" (the site words it both ways), and the office is sometimes unstaffed, so it is best to check the official site before you go. The official site does not say anything about goshuin at New Year."
   - question: "How do I get to Kuramae Shrine, and is there parking?"
     answer: "It is about a 2-minute walk from Exit A6 of Kuramae Station on the Toei Oedo Line or Exit A4 of Kuramae Station on the Toei Asakusa Line (official site). From the \"Kuramae-eki-mae\" Toei Bus stop it is about 1 minute on foot. There is no dedicated parking; the shrine asks visitors to use the adjacent coin parking."
   - question: "Is the shrine connected to the rakugo story \"Motoinu\"?"
@@ -80,7 +80,7 @@ The official site also tells stories from the shrine's history. In the spring of
 
 Per the official site, prayer services run 9:00 AM–4:00 PM (normally) and the shrine office receives visitors 9:00 AM–4:00 PM. Opening hours for the grounds are not stated, so daytime is best. There is no dedicated parking and the shrine asks visitors to use the adjacent coin parking, so going on foot or by train is convenient.
 
-The goshuin costs ¥500. Hand-written ones are available 9:30 AM–1:30 PM and pre-written ones from 9:30 AM until they run out; only pre-written goshuin are offered at New Year and, per the site, "from May 1 for the time being." The official news page also carries notices of a seasonal paper-cut goshuin (spring 2026) and of the end of distribution of the flower paper-cut goshuin, so what is available can change. Amulets (omamori) are ¥500 each per the official site, and wooden and paper ofuda are also available.
+Goshuin are given out at the shrine office and, per the official site, only pre-written (kakioki) ones are offered for the time being. The regular goshuin costs ¥500 and is available from 9:30 AM until "around 2:00 PM" or "until they run out." The spring 2026 flower paper-cut goshuin (¥1,200) ended distribution on March 9, 2026, earlier than planned, and what is available can change. Amulets (omamori) are ¥500 each per the official site, and wooden and paper ofuda are also available.
 
 It is about a 2-minute walk from Exit A6 of Kuramae Station on the Toei Oedo Line or Exit A4 of Kuramae Station on the Toei Asakusa Line.
 
