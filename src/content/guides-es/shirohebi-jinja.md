@@ -19,13 +19,24 @@ entries:
     note: "Benten Jinja es un pequeño santuario en Bentenjima, una isla del lago Shikaribetsu, en Hokkaido. Se presenta la isla como lugar donde se venera a Benzaiten, y cada julio se celebra a orillas del lago el \"Hakujahime Matsuri\" (festival de la Princesa Serpiente Blanca), con una danza inspirada en el \"Hakujahime Monogatari\" (relato de la Princesa Serpiente Blanca) propio del lago. Según la información turística, la danza se basa en una leyenda en la que una serpiente blanca guio a unos aldeanos ainu hasta el lago y los salvó de una mala cosecha; su mayor atractivo es la danza de la serpiente, con una serpiente madre de 13 m y una cría de 8 m. Normalmente no se puede desembarcar en la isla, por lo que lo habitual es contemplar el torii desde la orilla o desde un barco turístico."
 ---
 
-## Consejos para recorrer santuarios de la serpiente blanca
+## ¿Qué son los santuarios de la serpiente blanca? Consejos para recorrerlos
 
 En Japón, desde hace mucho se asocia a las serpientes con el agua y las buenas cosechas. En especial, según la creencia popular, las serpientes blancas son mensajeras o manifestaciones de Benzaiten y traen suerte financiera. Sin embargo, se trata de tradiciones de la fe popular, y la forma de venerar a la serpiente y su origen varían de un santuario a otro.
 
 Los santuarios de esta lista son de lo más variado: algunos consagran a la propia serpiente blanca, otros están vinculados a Benzaiten o a Ugajin, otros se solapan con la veneración de las deidades dragón y uno es un santuario Inari cuyos santuarios secundarios conservan tradiciones sobre serpientes. La mayoría de estos relatos son tradiciones transmitidas por los propios santuarios y no se han verificado como hechos históricos. Del mismo modo, las bendiciones mencionadas son simplemente las creencias que cada santuario transmite.
 
 En muchos santuarios vinculados a las serpientes, los Días de la Serpiente (mi-no-hi, que se repiten cada 12 días y toman su nombre de la "serpiente" del zodiaco chino) y los días Tsuchinoto-mi (uno cada 60 días) se consideran jornadas de festividad especial, y es posible que se preparen amuletos y goshuin de edición limitada.
+
+## Elegir por región
+
+- **Kanto**: [Hebikubo Jinja](/es/shrines/hebikubo-jinja/) (Shinagawa, Tokio), [Ikejiri Inari Shrine](/es/shrines/ikejiri-inari-jinja/) (Setagaya, Tokio), [Zeniarai Benzaiten Ugafuku Shrine](/es/shrines/zeniarai-benzaiten-jinja/) (Kamakura), [Enoshima Jinja](/es/shrines/enoshima-jinja/) (Enoshima)
+- **Hokuriku**: [Kanazawa Jinja](/es/shrines/kanazawa-jinja/) (Ishikawa)
+- **Chugoku**: [Iwakuni Shirohebi Shrine](/es/shrines/iwakuni-shirohebi-jinja/) (Iwakuni, Yamaguchi)
+- **Hokkaido**: [Benten Jinja](/es/shrines/benten-jinja-shikaribetsu/) (lago Shikaribetsu)
+
+## ¿Se puede ver una serpiente blanca viva?
+
+De los siete santuarios de esta guía, el único cuyo sitio web oficial indica que se pueden ver serpientes blancas vivas es el [Iwakuni Shirohebi Shrine](/es/shrines/iwakuni-shirohebi-jinja/), en Iwakuni (en la instalación de observación contigua al santuario). En cuanto a los demás santuarios, esta guía no ha podido confirmar que se puedan ver serpientes blancas. Conviene consultar de antemano el sitio web oficial para saber si se puede visitar y en qué horario.
 
 ## Qué tener presente al visitar
 

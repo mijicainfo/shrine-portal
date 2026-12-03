@@ -19,13 +19,24 @@ entries:
     note: "Le Benten Jinja est un petit sanctuaire situé sur Bentenjima, un îlot du lac Shikaribetsu, à Hokkaido. L'îlot est présenté comme abritant une Benzaiten vénérée, et chaque année en juillet, la « Hakujahime Matsuri » (fête de la Princesse Serpent blanc) se tient sur la rive du lac, avec une danse inspirée du « Hakujahime Monogatari » (histoire de la Princesse Serpent blanc), récit propre au lac. D'après les informations touristiques, la danse s'inspire d'une légende selon laquelle un serpent blanc aurait conduit des villageois aïnous jusqu'au lac et les aurait sauvés d'une mauvaise récolte ; le temps fort est une danse du serpent avec un serpent parent de 13 m et un jeune serpent de 8 m. L'accès à l'îlot est normalement impossible : on se recueille en général en contemplant le torii depuis la rive ou depuis un bateau d'excursion."
 ---
 
-## Conseils pour visiter les sanctuaires du serpent blanc
+## Qu'est-ce qu'un sanctuaire du serpent blanc ? Conseils pour les visiter
 
 Au Japon, le serpent est depuis longtemps associé à l'eau et aux récoltes abondantes. Selon la croyance populaire, le serpent blanc en particulier serait un messager ou une manifestation de Benzaiten et apporterait la chance financière. Il s'agit toutefois de traditions de foi populaire, et la manière dont le serpent est vénéré, comme son origine, varie d'un sanctuaire à l'autre.
 
 Les sanctuaires présentés ici forment un ensemble varié : certains vénèrent le serpent blanc lui-même, d'autres sont liés à Benzaiten ou à Ugajin, d'autres encore rejoignent la vénération des divinités-dragons, et l'un d'eux est un sanctuaire Inari dont les sanctuaires annexes conservent des traditions autour du serpent. La plupart de ces récits sont des traditions transmises par les sanctuaires eux-mêmes et n'ont pas été vérifiés comme des faits historiques. De même, les bienfaits évoqués ici relèvent simplement des croyances que chaque sanctuaire transmet.
 
 Dans beaucoup de sanctuaires liés au serpent, les jours du Serpent (mi-no-hi, un jour sur douze, d'après le « serpent » des douze signes du zodiaque japonais) et les jours Tsuchinoto-mi (un jour sur soixante) sont considérés comme des jours de fête particuliers, et des amulettes et des goshuin en édition limitée peuvent être proposés.
+
+## Choisir selon la région
+
+- **Kanto** : [Hebikubo Jinja](/fr/shrines/hebikubo-jinja/) (Shinagawa, Tokyo), [Ikejiri Inari Shrine](/fr/shrines/ikejiri-inari-jinja/) (Setagaya, Tokyo), [Zeniarai Benzaiten Ugafuku Shrine](/fr/shrines/zeniarai-benzaiten-jinja/) (Kamakura), [Enoshima Jinja](/fr/shrines/enoshima-jinja/) (Enoshima)
+- **Hokuriku** : [Kanazawa Jinja](/fr/shrines/kanazawa-jinja/) (Ishikawa)
+- **Chugoku** : [Iwakuni Shirohebi Shrine](/fr/shrines/iwakuni-shirohebi-jinja/) (Iwakuni, Yamaguchi)
+- **Hokkaido** : [Benten Jinja](/fr/shrines/benten-jinja-shikaribetsu/) (lac Shikaribetsu)
+
+## Peut-on voir un serpent blanc vivant ?
+
+Parmi les sept sanctuaires de ce guide, le seul dont le site officiel indique que l'on peut voir des serpents blancs vivants est l'[Iwakuni Shirohebi Shrine](/fr/shrines/iwakuni-shirohebi-jinja/), à Iwakuni (dans l'installation d'observation voisine du sanctuaire). Pour les autres sanctuaires, ce guide n'a pas pu confirmer que l'on puisse voir des serpents blancs. Renseignez-vous au préalable sur le site officiel pour savoir si la visite est possible et connaître les horaires.
 
 ## Ce qu'il est utile de savoir avant la visite
 
