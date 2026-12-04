@@ -1,0 +1,73 @@
+---
+// 神社ページの本文の中ほど（「周辺のグルメ・観光」にあたる見出しの直前）に置く宿泊リンク。6言語。
+// 日本語は楽天トラベルと Trip.com の2つ、他言語は1つ（Trip.com。市の番号がない市は Booking.com）。
+// 本文は Markdown なので、いったん非表示で出力し、該当の見出しの前に移してから表示する。
+// 見出しが見つからないページでは表示しない（本文の直後は広告枠と隣り合うため）。
+import { accommodationPartnerName, buildAccommodationBookingUrl, buildAccommodationRakutenUrl } from '../lib/accommodation';
+import type { TripHotelTarget } from '../data/tripcom';
+
+interface Props {
+  shrineName: string;
+  city: string;
+  prefecture: string;
+  bookingCity?: string;
+  bookingPrefecture?: string;
+  trip?: TripHotelTarget;
+}
+
+type Lang = 'ja' | 'en' | 'zh' | 'es' | 'fr' | 'ko';
+const supportedLangs: Lang[] = ['en', 'zh', 'es', 'fr', 'ko'];
+const lang: Lang = supportedLangs.includes(Astro.currentLocale as Lang) ? (Astro.currentLocale as Lang) : 'ja';
+const { shrineName, city, prefecture, bookingCity, bookingPrefecture, trip } = Astro.props;
+const cleanCity = city.replace(/[（(].*?[）)]/g, '').trim() || city;
+const input = { city, prefecture, bookingCity, bookingPrefecture, trip };
+const partner = accommodationPartnerName(lang, input);
+
+// headings: 本文にある「周辺のグルメ・観光」の見出し。言い回しが違う記事があるので、あるものを並べる
+const text: Record<Lang, { title: string; button: (p: string) => string; headings: string[] }> = {
+  ja: { title: `${cleanCity}周辺の宿を探す`, button: (p) => `${p}で探す`, headings: ['周辺のグルメ・観光'] },
+  en: { title: `Places to stay near ${cleanCity}`, button: (p) => `Search on ${p}`, headings: ['Nearby Food & Sightseeing', 'Nearby Food and Sightseeing', 'Nearby Food and Sights'] },
+  zh: { title: `查找${cleanCity}周邊的住宿`, button: (p) => `在 ${p} 搜尋`, headings: ['周邊美食景點', '周辺のグルメ・観光'] },
+  es: { title: `Alojamiento cerca de ${cleanCity}`, button: (p) => `Buscar en ${p}`, headings: ['Comida y Turismo Cercano', 'Gastronomía y turismo cercanos'] },
+  fr: { title: `Hébergements près de ${cleanCity}`, button: (p) => `Rechercher sur ${p}`, headings: ['Restauration et Visites à Proximité'] },
+  ko: { title: `${cleanCity} 주변 숙소 찾기`, button: (p) => `${p}에서 찾기`, headings: ['주변 맛집 & 볼거리'] },
+};
+const t = text[lang];
+
+const links = [
+  ...(lang === 'ja' ? [{ label: t.button('楽天トラベル'), href: buildAccommodationRakutenUrl(shrineName, input) }] : []),
+  { label: t.button(partner), href: buildAccommodationBookingUrl(lang, input) },
+];
+---
+
+<aside hidden data-mid-hotel data-before={t.headings.join('|')} data-aff-placement="midbody" class="not-prose my-8 rounded-2xl border border-shrine-vermillion/30 bg-shrine-vermillion-light/50 p-4">
+  <p class="text-sm font-bold text-shrine-ink">
+    <span class="mr-1.5 rounded bg-shrine-ink-soft/15 px-1.5 py-0.5 text-[10px] text-shrine-ink-soft">PR</span>{t.title}
+  </p>
+  <div class:list={['mt-3 grid gap-2', { 'sm:grid-cols-2': links.length > 1 }]}>
+    {links.map((l) => (
+      <a
+        href={l.href}
+        target="_blank"
+        rel="noopener noreferrer sponsored"
+        class="flex items-center gap-2 rounded-xl border border-shrine-vermillion/40 bg-white px-3 py-2.5 text-sm font-bold text-shrine-vermillion-dark transition hover:bg-shrine-vermillion-light hover:shadow-sm"
+      >
+        <span class="text-lg" aria-hidden="true">🏨</span>
+        <span class="min-w-0 leading-tight">{l.label}</span>
+        <span class="ml-auto shrink-0" aria-hidden="true">↗</span>
+      </a>
+    ))}
+  </div>
+</aside>
+<script is:inline>
+  (() => {
+    const block = document.querySelector('[data-mid-hotel]');
+    if (!block) return;
+    const names = block.dataset.before.split('|');
+    const heading = [...block.parentElement.querySelectorAll(':scope > h2')].find((h) => names.includes(h.textContent.trim()));
+    if (heading) {
+      heading.before(block);
+      block.hidden = false;
+    }
+  })();
+</script>
