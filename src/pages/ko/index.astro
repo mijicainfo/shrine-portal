@@ -9,6 +9,7 @@ import { benefitTranslationsKo } from '../../data/benefitTranslationsKo';
 import { updates } from '../../data/updates';
 import { getPublished } from '../../lib/content';
 import AmazonPicks from '../../components/AmazonPicks.astro';
+import VisitChecklist from '../../components/VisitChecklist.astro';
 
 const shrines = await getPublished('shrinesKo');
 const newest = [...shrines].sort((a, b) => a.data.order - b.data.order).slice(0, 6);
@@ -401,6 +402,8 @@ const benefitCategories = benefitCategoriesJa.map((b) => benefitTranslationsKo[b
           </p>
         </div>
       </div>
+
+      <VisitChecklist />
 
       <div class="mt-10 rounded-2xl border border-shrine-gold/30 bg-white/5 p-6 text-center">
         <p class="text-sm text-shrine-paper/80">도리이를 지나는 방법, 데미즈야에서의 정화, 배례 작법을 사진과 일러스트로 자세히 설명합니다.</p>

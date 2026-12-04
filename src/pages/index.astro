@@ -8,6 +8,7 @@ import { getImage } from 'astro:assets';
 import { updates } from '../data/updates';
 import { getPublished } from '../lib/content';
 import AmazonPicks from '../components/AmazonPicks.astro';
+import VisitChecklist from '../components/VisitChecklist.astro';
 
 const shrines = await getPublished('shrines');
 const newest = [...shrines].sort((a, b) => a.data.order - b.data.order).slice(0, 6);
@@ -412,6 +413,8 @@ const benefitCategories = [
           </p>
         </div>
       </div>
+
+      <VisitChecklist />
 
       <div class="mt-10 rounded-2xl border border-shrine-gold/30 bg-white/5 p-6 text-center">
         <p class="text-sm text-shrine-paper/80">鳥居のくぐり方、手水、拝礼の作法を、写真とイラストでくわしく解説しています。</p>

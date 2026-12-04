@@ -9,6 +9,7 @@ import { benefitTranslations } from '../../data/benefitTranslations';
 import { updates } from '../../data/updates';
 import { getPublished } from '../../lib/content';
 import AmazonPicks from '../../components/AmazonPicks.astro';
+import VisitChecklist from '../../components/VisitChecklist.astro';
 
 const shrines = await getPublished('shrinesEn');
 const newest = [...shrines].sort((a, b) => a.data.order - b.data.order).slice(0, 6);
@@ -400,6 +401,8 @@ const benefitCategories = benefitCategoriesJa.map((b) => benefitTranslations[b] 
           </p>
         </div>
       </div>
+
+      <VisitChecklist />
 
       <div class="mt-10 rounded-2xl border border-shrine-gold/30 bg-white/5 p-6 text-center">
         <p class="text-sm text-shrine-paper/80">How to pass through a torii, purify at the temizuya, and worship at the haiden — explained in detail with photos and illustrations.</p>

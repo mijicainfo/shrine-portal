@@ -9,7 +9,7 @@
  *   → 全言語で同じ神社が同じ日に並ぶ。
  * - 並びは「点数順の上位プール」を日ごとにずらして使う（同じ神社ばかりにならない／ビルドごとに変わらない）。
  */
-import { getPublished } from './content';
+import { getPublished, getPublishedEntry } from './content';
 import type { Lang } from './content';
 import { calendarDays } from '../data/calendar2027';
 
@@ -125,4 +125,28 @@ export async function getDayShrines(date: string, lang: Lang) {
   const byId = new Map(entries.map((e: any) => [e.id, e]));
   // 公開前の言語版がある神社は、その言語では出さない（リンク切れ防止）
   return ids.map((id) => byId.get(id)).filter(Boolean) as any[];
+}
+
+/**
+ * 願いごと別フィルター用：ご利益タグが合う神社を選ぶ（全言語で同じ神社が並ぶ）。
+ * 並びは「指定の特集記事に載っている神社」→「最初のご利益タグが一致」→ 掲載順（order）。
+ */
+export async function getWishShrines(benefits: string[], guideId: string | undefined, lang: Lang, limit = 6) {
+  const shrines = await getPublished('shrines');
+  const guide = guideId ? await getPublishedEntry('guides', guideId) : undefined;
+  const featured: string[] = (guide?.data.entries ?? []).map((e: any) => e.shrineId);
+  const ids = shrines
+    .map((s: any) => {
+      const tags: string[] = s.data.benefits ?? [];
+      const hits = tags.filter((b) => benefits.includes(b)).length;
+      const rank = featured.indexOf(s.id);
+      const score = (rank >= 0 ? 100 : 0) + (benefits.includes(tags[0]) ? 10 : 0);
+      return { id: s.id as string, hits, rank, score, order: s.data.order as number };
+    })
+    .filter((s) => s.hits > 0)
+    .sort((a, b) => b.score - a.score || (a.rank >= 0 && b.rank >= 0 ? a.rank - b.rank : a.order - b.order) || a.id.localeCompare(b.id))
+    .map((s) => s.id);
+  const entries = await getPublished(collectionByLang[lang]);
+  const byId = new Map(entries.map((e: any) => [e.id, e]));
+  return ids.map((id) => byId.get(id)).filter(Boolean).slice(0, limit) as any[];
 }

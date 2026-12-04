@@ -10,8 +10,10 @@ import { benefitTranslationsKo } from '../data/benefitTranslationsKo';
 interface Props {
   shrines: any[];
   lang: 'ja' | 'en' | 'zh' | 'es' | 'fr' | 'ko';
+  /** GA4 の内部リンク計測に使うブロック名 */
+  linkBlock?: string;
 }
-const { shrines, lang } = Astro.props;
+const { shrines, lang, linkBlock = 'calendar-shrines' } = Astro.props;
 const base = lang === 'ja' ? '' : `/${lang}`;
 const maps: Partial<Record<typeof lang, Record<string, string>>> = {
   en: benefitTranslations,
@@ -24,7 +26,7 @@ const tr = (tag: string) => maps[lang]?.[tag] ?? tag;
 const sep: Record<typeof lang, string> = { ja: '・', en: ', ', zh: '、', es: ', ', fr: ', ', ko: '・' };
 ---
 
-<ul class="grid gap-2 sm:grid-cols-3" data-link-block="calendar-shrines">
+<ul class="grid gap-2 sm:grid-cols-3" data-link-block={linkBlock}>
   {shrines.map((s) => (
     <li>
       <a

@@ -9,6 +9,7 @@ import { benefitTranslationsZh } from '../../data/benefitTranslationsZh';
 import { updates } from '../../data/updates';
 import { getPublished } from '../../lib/content';
 import AmazonPicks from '../../components/AmazonPicks.astro';
+import VisitChecklist from '../../components/VisitChecklist.astro';
 
 const shrines = await getPublished('shrinesZh');
 const newest = [...shrines].sort((a, b) => a.data.order - b.data.order).slice(0, 6);
@@ -401,6 +402,8 @@ const benefitCategories = benefitCategoriesJa.map((b) => benefitTranslationsZh[b
           </p>
         </div>
       </div>
+
+      <VisitChecklist />
 
       <div class="mt-10 rounded-2xl border border-shrine-gold/30 bg-white/5 p-6 text-center">
         <p class="text-sm text-shrine-paper/80">鳥居的走法、手水與拜禮的禮儀，我們用照片與插圖做了詳細的解說。</p>

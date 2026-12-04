@@ -5,6 +5,7 @@ import CalendarGrid from './CalendarGrid.astro';
 import CalendarLegend from './CalendarLegend.astro';
 import CalendarNotice from './CalendarNotice.astro';
 import CalendarLegendBar from './CalendarLegendBar.astro';
+import CalendarWishFilter from './CalendarWishFilter.astro';
 import TripWideBanner from './TripWideBanner.astro';
 import { showTripBanners } from '../data/tripcom';
 import { calendarText } from '../data/calendarText';
@@ -70,9 +71,11 @@ const guideLinks = [
       </p>
     </section>
 
+    <CalendarWishFilter lang={lang} />
+
     <CalendarLegend lang={lang} />
 
-    <section aria-labelledby="calendar-months">
+    <section aria-labelledby="calendar-months" class="scroll-mt-24" id="calendar-months-section">
       <h2 id="calendar-months" class="font-serif-jp text-xl font-bold text-shrine-ink">{ui.year.monthsHeading}</h2>
       <div class="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {MONTHS.map((m, i) => (

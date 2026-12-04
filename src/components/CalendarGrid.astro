@@ -73,6 +73,7 @@ const monthLabel = `${calendarYear}/${String(month).padStart(2, '0')}`;
                 <div
                   class={`flex ${compact ? 'min-h-[2.6rem]' : 'min-h-[3.4rem]'} flex-col items-center justify-start rounded-lg px-0.5 py-1 ${isTensha && mode === 'koyomi' ? 'bg-shrine-vermillion-light ring-1 ring-shrine-vermillion-dark/50' : 'bg-shrine-paper/60'}`}
                   title={mode === 'koyomi' ? labelParts.join(' / ') : undefined}
+                  data-tags={mode === 'koyomi' ? [...koyomi, ...(info?.zassetsu ?? [])].join(' ') : undefined}
                 >
                   <span class={`text-xs font-bold leading-none ${numClass}`}>{cell.day}</span>
                   {mode === 'koyomi' ? (
