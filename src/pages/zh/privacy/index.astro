@@ -1,7 +1,11 @@
 ---
 import Layout from '../../../layouts/Layout.astro';
+import { showAdsensePrivacy, adsensePrivacyDateLabel } from '../../../data/adsense';
 
 const proseClass = 'prose prose-neutral max-w-none prose-headings:font-serif-jp prose-headings:text-shrine-ink prose-a:text-shrine-vermillion';
+// 広告の項を出すとき（showAdsensePrivacy = true）は、以降の番号を1つ繰り下げる
+const shift = showAdsensePrivacy ? 1 : 0;
+const revised = adsensePrivacyDateLabel('zh-TW');
 ---
 
 <Layout title="隱私權政策" description="本網站如何處理個人資訊與資料。">
@@ -47,32 +51,50 @@ const proseClass = 'prose prose-neutral max-w-none prose-headings:font-serif-jp 
         本站參與 Amazon.co.jp 的「Amazon 聯盟計畫」。身為 Amazon 聯盟會員，本站會透過符合資格的購買獲得收入。首頁、授與品指南、神棚供奉指南與部分特輯文章中，設有連往 Amazon 搜尋結果頁的廣告連結；若您經由連結購買，本站可能會收到推薦費用。
       </p>
 
-      <h2>5. 聯絡表單</h2>
+      {showAdsensePrivacy && (
+        <>
+          <h2>5. 廣告（Google AdSense）</h2>
+          <p>
+            本站使用 Google AdSense 刊登廣告。
+          </p>
+          <ul>
+            <li>包括 Google 及其合作夥伴在內的第三方廣告業者，可能使用 Cookie，依據您過去瀏覽本站及其他網站的紀錄顯示廣告。</li>
+            <li>您可以在<a href="https://myadcenter.google.com/?hl=zh-TW" target="_blank" rel="noopener noreferrer">Google 廣告設定</a>中停用此類廣告。Google 以外業者的部分，可至 <a href="https://www.aboutads.info/" target="_blank" rel="noopener noreferrer">www.aboutads.info</a> 停用。</li>
+            <li>若您從歐洲經濟區、英國或瑞士瀏覽本站，我們會顯示同意確認畫面。您可以透過頁面下方的連結變更選擇。</li>
+          </ul>
+          <p>
+            詳情請參閱<a href="https://policies.google.com/technologies/partner-sites?hl=zh-TW" target="_blank" rel="noopener noreferrer">Google 如何使用資訊</a>。
+          </p>
+        </>
+      )}
+
+      <h2>{5 + shift}. 聯絡表單</h2>
       <p>
         聯絡諮詢是透過 Google 表單處理。您所提供的任何資訊（例如姓名或電子郵件地址）僅用於回覆您的詢問。關於 Google 表單如何處理資料，請參閱 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google 隱私權政策</a>。
       </p>
 
-      <h2>6. 儲存於您瀏覽器中的資料（我的最愛與參拜紀錄）</h2>
+      <h2>{6 + shift}. 儲存於您瀏覽器中的資料（我的最愛與參拜紀錄）</h2>
       <p>
         「我的最愛」與「標記為已參拜」功能僅將資料儲存於您瀏覽器的本機儲存空間中，不會傳送至伺服器。若您更換瀏覽器或裝置，這些資料將不會保留。
       </p>
 
-      <h2>7. 免責聲明</h2>
+      <h2>{7 + shift}. 免責聲明</h2>
       <p>
         我們已盡力確保本網站所刊載的神社資訊（由緒、交通方式、參拜時間、是否提供御朱印等）正確無誤，但無法保證其準確性與完整性。特別是參拜時間與御朱印受理狀況可能隨時變動，請以各神社的官方資訊為準。因使用本網站而產生的任何損害，營運者概不負責。
       </p>
 
-      <h2>8. 政策變更</h2>
+      <h2>{8 + shift}. 政策變更</h2>
       <p>
         在法律允許的範圍內，本網站可能於未事先通知的情況下更新本政策。任何變更自公告於本頁面之時起生效。
       </p>
 
-      <h2>9. 聯絡方式</h2>
+      <h2>{9 + shift}. 聯絡方式</h2>
       <p>
         如對本政策有任何疑問，請透過<a href="/zh/contact/">聯絡頁面</a>與我們聯繫。
       </p>
 
       <p class="text-sm text-shrine-ink-soft">生效日期：2026 年 8 月 17 日</p>
+      {revised && <p class="text-sm text-shrine-ink-soft">修訂日期：{revised}</p>}
     </div>
   </section>
 </Layout>

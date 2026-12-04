@@ -1,7 +1,11 @@
 ---
 import Layout from '../../../layouts/Layout.astro';
+import { showAdsensePrivacy, adsensePrivacyDateLabel } from '../../../data/adsense';
 
 const proseClass = 'prose prose-neutral max-w-none prose-headings:font-serif-jp prose-headings:text-shrine-ink prose-a:text-shrine-vermillion';
+// 広告の項を出すとき（showAdsensePrivacy = true）は、以降の番号を1つ繰り下げる
+const shift = showAdsensePrivacy ? 1 : 0;
+const revised = adsensePrivacyDateLabel('en-US');
 ---
 
 <Layout title="Privacy Policy" description="How this site handles personal information and data.">
@@ -47,32 +51,50 @@ const proseClass = 'prose prose-neutral max-w-none prose-headings:font-serif-jp 
         This site participates in the Amazon Associates Program for Amazon.co.jp. As an Amazon Associate, we earn from qualifying purchases. The home page, the amulets guide, the kamidana guide and some featured articles contain sponsored links to Amazon search results; if you buy through such a link, we may receive a referral fee.
       </p>
 
-      <h2>5. Contact Form</h2>
+      {showAdsensePrivacy && (
+        <>
+          <h2>5. Advertising (Google AdSense)</h2>
+          <p>
+            This site displays ads using Google AdSense.
+          </p>
+          <ul>
+            <li>Third-party advertising vendors, including Google and its partners, may use cookies to show ads based on your past visits to this and other websites.</li>
+            <li>You can turn off this kind of advertising in <a href="https://myadcenter.google.com/?hl=en" target="_blank" rel="noopener noreferrer">Google&rsquo;s ad settings</a>. For vendors other than Google, you can opt out at <a href="https://www.aboutads.info/" target="_blank" rel="noopener noreferrer">www.aboutads.info</a>.</li>
+            <li>If you visit from the European Economic Area, the United Kingdom or Switzerland, we show a consent screen. You can change your choice from a link at the bottom of the page.</li>
+          </ul>
+          <p>
+            For details, see <a href="https://policies.google.com/technologies/partner-sites?hl=en" target="_blank" rel="noopener noreferrer">how Google uses information from sites or apps that use its services</a>.
+          </p>
+        </>
+      )}
+
+      <h2>{5 + shift}. Contact Form</h2>
       <p>
         Contact inquiries are handled through a Google Form. Any information you provide (such as your name or email address) is used only to respond to your inquiry. Please also see <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a> for how Google Forms handles data.
       </p>
 
-      <h2>6. Data Stored in Your Browser (Favorites &amp; Visit History)</h2>
+      <h2>{6 + shift}. Data Stored in Your Browser (Favorites &amp; Visit History)</h2>
       <p>
         The "Favorites" and "Mark as Visited" features store data in your browser's local storage only — nothing is sent to a server. This data will not carry over if you switch browsers or devices.
       </p>
 
-      <h2>7. Disclaimer</h2>
+      <h2>{7 + shift}. Disclaimer</h2>
       <p>
         We make every effort to keep the shrine information on this site (history, access, visiting hours, goshuin availability, etc.) accurate, but we cannot guarantee its accuracy or completeness. Visiting hours and goshuin availability in particular can change, so please check each shrine's official information for the latest details. The operator is not responsible for any damages arising from the use of this site.
       </p>
 
-      <h2>8. Changes to This Policy</h2>
+      <h2>{8 + shift}. Changes to This Policy</h2>
       <p>
         This site may update this policy without prior notice, to the extent permitted by law. Any changes take effect as soon as they are posted on this page.
       </p>
 
-      <h2>9. Contact</h2>
+      <h2>{9 + shift}. Contact</h2>
       <p>
         For questions about this policy, please reach out via the <a href="/en/contact/">contact page</a>.
       </p>
 
       <p class="text-sm text-shrine-ink-soft">Effective date: August 17, 2026</p>
+      {revised && <p class="text-sm text-shrine-ink-soft">Last revised: {revised}</p>}
     </div>
   </section>
 </Layout>

@@ -1,7 +1,11 @@
 ---
 import Layout from '../../../layouts/Layout.astro';
+import { showAdsensePrivacy, adsensePrivacyDateLabel } from '../../../data/adsense';
 
 const proseClass = 'prose prose-neutral max-w-none prose-headings:font-serif-jp prose-headings:text-shrine-ink prose-a:text-shrine-vermillion';
+// 広告の項を出すとき（showAdsensePrivacy = true）は、以降の番号を1つ繰り下げる
+const shift = showAdsensePrivacy ? 1 : 0;
+const revised = adsensePrivacyDateLabel('fr-FR');
 ---
 
 <Layout title="Politique de Confidentialité" description="Comment ce site traite les informations personnelles et les données.">
@@ -47,32 +51,50 @@ const proseClass = 'prose prose-neutral max-w-none prose-headings:font-serif-jp 
         Ce site participe au Programme Partenaires d’Amazon.co.jp. En tant que Partenaire Amazon, nous réalisons un bénéfice sur les achats remplissant les conditions requises. La page d’accueil, le guide des amulettes, le guide du kamidana et certains dossiers contiennent des liens sponsorisés vers des résultats de recherche Amazon ; si vous achetez via l’un de ces liens, nous pouvons percevoir une commission.
       </p>
 
-      <h2>5. Formulaire de Contact</h2>
+      {showAdsensePrivacy && (
+        <>
+          <h2>5. Publicité (Google AdSense)</h2>
+          <p>
+            Ce site affiche des annonces via Google AdSense.
+          </p>
+          <ul>
+            <li>Des fournisseurs publicitaires tiers, dont Google et ses partenaires, peuvent utiliser des cookies pour afficher des annonces fondées sur vos visites précédentes sur ce site et sur d’autres sites.</li>
+            <li>Vous pouvez désactiver ce type de publicité dans les <a href="https://myadcenter.google.com/?hl=fr" target="_blank" rel="noopener noreferrer">paramètres des annonces Google</a>. Pour les fournisseurs autres que Google, rendez-vous sur <a href="https://www.aboutads.info/" target="_blank" rel="noopener noreferrer">www.aboutads.info</a>.</li>
+            <li>Si vous consultez le site depuis l’Espace économique européen, le Royaume-Uni ou la Suisse, nous affichons un écran de consentement. Vous pouvez modifier votre choix à partir d’un lien en bas de page.</li>
+          </ul>
+          <p>
+            Pour en savoir plus, consultez <a href="https://policies.google.com/technologies/partner-sites?hl=fr" target="_blank" rel="noopener noreferrer">la façon dont Google utilise les informations</a>.
+          </p>
+        </>
+      )}
+
+      <h2>{5 + shift}. Formulaire de Contact</h2>
       <p>
         Les demandes de contact sont traitées via un formulaire Google. Toute information que vous fournissez (comme votre nom ou votre adresse e-mail) n'est utilisée que pour répondre à votre demande. Veuillez également consulter la <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">politique de confidentialité de Google</a> pour savoir comment Google Forms traite les données.
       </p>
 
-      <h2>6. Données Stockées dans Votre Navigateur (Favoris &amp; Historique des Visites)</h2>
+      <h2>{6 + shift}. Données Stockées dans Votre Navigateur (Favoris &amp; Historique des Visites)</h2>
       <p>
         Les fonctionnalités « Favoris » et « Marquer comme Visité » stockent des données uniquement dans le stockage local de votre navigateur — rien n'est envoyé à un serveur. Ces données ne seront pas conservées si vous changez de navigateur ou d'appareil.
       </p>
 
-      <h2>7. Avertissement</h2>
+      <h2>{7 + shift}. Avertissement</h2>
       <p>
         Nous mettons tout en œuvre pour maintenir l'exactitude des informations sur les sanctuaires présentées sur ce site (histoire, accès, horaires de visite, disponibilité du goshuin, etc.), mais nous ne pouvons garantir leur exactitude ni leur exhaustivité. Les horaires de visite et la disponibilité du goshuin en particulier peuvent changer, aussi veuillez vérifier les informations officielles de chaque sanctuaire pour les détails les plus récents. L'exploitant ne saurait être tenu responsable de tout dommage résultant de l'utilisation de ce site.
       </p>
 
-      <h2>8. Modifications de Cette Politique</h2>
+      <h2>{8 + shift}. Modifications de Cette Politique</h2>
       <p>
         Ce site peut mettre à jour cette politique sans préavis, dans la mesure permise par la loi. Toute modification prend effet dès sa publication sur cette page.
       </p>
 
-      <h2>9. Contact</h2>
+      <h2>{9 + shift}. Contact</h2>
       <p>
         Pour toute question concernant cette politique, veuillez nous contacter via la <a href="/fr/contact/">page de contact</a>.
       </p>
 
       <p class="text-sm text-shrine-ink-soft">Date d'entrée en vigueur : 17 août 2026</p>
+      {revised && <p class="text-sm text-shrine-ink-soft">Dernière modification : {revised}</p>}
     </div>
   </section>
 </Layout>

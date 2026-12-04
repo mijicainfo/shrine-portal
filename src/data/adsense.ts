@@ -7,10 +7,21 @@
  *  2. AdSense の「広告」→ サイト → 自動広告はオフ（またはアンカー・サイドレール・全画面広告を外す）。
  *     広告は下の枠だけに絞る（1ページ最大2枠、ファーストビューには出さない、提携リンクの直近には置かない）。
  *  3. adsenseEnabled を true にする。
- *  4. プライバシーポリシー（6言語）に AdSense の記載を入れ、EEA/UK 向けの同意メッセージ（AdSense「プライバシーとメッセージ」）を公開する。
+ *  4. EEA/UK/スイス向けの同意メッセージ（AdSense「プライバシーとメッセージ」）を公開する。
+ *  ※ プライバシーポリシー（6言語）の AdSense の項は 2026-12-04 に公開済み（下の showAdsensePrivacy）。
  */
 export const adsenseClient = 'ca-pub-2667686450318613';
 export const adsenseEnabled = false;
+
+/** プライバシーポリシー（6言語）の AdSense の項を表示するか。広告の表示（adsenseEnabled）より先に公開している。 */
+export const showAdsensePrivacy = true;
+/** プライバシーポリシーの改定日（YYYY-MM-DD） */
+export const adsensePrivacyDate: string = '2026-12-04';
+
+export function adsensePrivacyDateLabel(locale: string): string {
+  if (!showAdsensePrivacy || !adsensePrivacyDate) return '';
+  return new Date(`${adsensePrivacyDate}T00:00:00Z`).toLocaleDateString(locale, { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
+}
 
 export type AdPlacement = 'shrine-mid' | 'shrine-end' | 'guide-end';
 

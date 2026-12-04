@@ -1,7 +1,11 @@
 ---
 import Layout from '../../../layouts/Layout.astro';
+import { showAdsensePrivacy, adsensePrivacyDateLabel } from '../../../data/adsense';
 
 const proseClass = 'prose prose-neutral max-w-none prose-headings:font-serif-jp prose-headings:text-shrine-ink prose-a:text-shrine-vermillion';
+// 広告の項を出すとき（showAdsensePrivacy = true）は、以降の番号を1つ繰り下げる
+const shift = showAdsensePrivacy ? 1 : 0;
+const revised = adsensePrivacyDateLabel('ko-KR');
 ---
 
 <Layout title="개인정보처리방침" description="이 사이트가 개인정보와 데이터를 다루는 방식에 대해 안내합니다.">
@@ -47,32 +51,50 @@ const proseClass = 'prose prose-neutral max-w-none prose-headings:font-serif-jp 
         본 사이트는 Amazon.co.jp의 「Amazon 어소시에이트 프로그램」에 참여하고 있습니다. Amazon 어소시에이트로서, 당사는 적격 구매를 통해 수익을 얻습니다. 홈페이지, 수여품 가이드, 가미다나 가이드, 일부 특집 기사에 Amazon 검색 결과 페이지로 연결되는 광고 링크를 게재하고 있으며, 링크를 통해 구매하시면 당사에 소개 수수료가 지급될 수 있습니다.
       </p>
 
-      <h2>5. 문의 양식</h2>
+      {showAdsensePrivacy && (
+        <>
+          <h2>5. 광고(Google AdSense)</h2>
+          <p>
+            본 사이트는 Google AdSense를 이용해 광고를 게재합니다.
+          </p>
+          <ul>
+            <li>Google 및 그 파트너를 포함한 제3자 광고 사업자는 쿠키를 사용하여, 본 사이트와 다른 사이트의 과거 방문 기록을 바탕으로 광고를 표시할 수 있습니다.</li>
+            <li>이러한 광고는 <a href="https://myadcenter.google.com/?hl=ko" target="_blank" rel="noopener noreferrer">Google 광고 설정</a>에서 끌 수 있습니다. Google 이외 사업자의 광고는 <a href="https://www.aboutads.info/" target="_blank" rel="noopener noreferrer">www.aboutads.info</a>에서 해제할 수 있습니다.</li>
+            <li>유럽경제지역(EEA), 영국, 스위스에서 접속하신 경우 동의 확인 화면을 표시합니다. 선택한 내용은 페이지 하단의 링크에서 변경할 수 있습니다.</li>
+          </ul>
+          <p>
+            자세한 내용은 <a href="https://policies.google.com/technologies/partner-sites?hl=ko" target="_blank" rel="noopener noreferrer">Google의 정보 사용 방식</a>을 참조해 주세요.
+          </p>
+        </>
+      )}
+
+      <h2>{5 + shift}. 문의 양식</h2>
       <p>
         문의 사항은 Google 폼을 통해 접수됩니다. 이름이나 이메일 주소 등 입력하신 정보는 문의에 답변하는 용도로만 사용됩니다. Google 폼의 데이터 처리 방식에 대해서는 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google의 개인정보처리방침</a>도 함께 참고해 주세요.
       </p>
 
-      <h2>6. 브라우저에 저장되는 데이터(즐겨찾기 및 방문 기록)</h2>
+      <h2>{6 + shift}. 브라우저에 저장되는 데이터(즐겨찾기 및 방문 기록)</h2>
       <p>
         "즐겨찾기"와 "방문 표시" 기능은 브라우저의 로컬 스토리지에만 데이터를 저장하며, 서버로 전송되는 정보는 없습니다. 이 데이터는 브라우저나 기기를 변경하면 이어지지 않습니다.
       </p>
 
-      <h2>7. 면책 조항</h2>
+      <h2>{7 + shift}. 면책 조항</h2>
       <p>
         본 사이트에 게재된 신사 정보(유래, 교통편, 참배 시간, 고슈인 가능 여부 등)는 정확하게 유지하기 위해 최선을 다하고 있으나, 그 정확성이나 완전성을 보장할 수는 없습니다. 특히 참배 시간과 고슈인 가능 여부는 변경될 수 있으므로, 최신 정보는 각 신사의 공식 안내를 확인해 주시기 바랍니다. 운영자는 본 사이트 이용으로 인해 발생하는 어떠한 손해에 대해서도 책임을 지지 않습니다.
       </p>
 
-      <h2>8. 방침의 변경</h2>
+      <h2>{8 + shift}. 방침의 변경</h2>
       <p>
         본 사이트는 법령이 허용하는 범위 내에서 사전 예고 없이 본 방침을 변경할 수 있습니다. 변경 사항은 본 페이지에 게시되는 즉시 효력을 발생합니다.
       </p>
 
-      <h2>9. 문의</h2>
+      <h2>{9 + shift}. 문의</h2>
       <p>
         본 방침에 대해 궁금한 점이 있으시면 <a href="/ko/contact/">문의 페이지</a>를 통해 연락해 주세요.
       </p>
 
       <p class="text-sm text-shrine-ink-soft">시행일: 2026년 8월 17일</p>
+      {revised && <p class="text-sm text-shrine-ink-soft">개정일: {revised}</p>}
     </div>
   </section>
 </Layout>

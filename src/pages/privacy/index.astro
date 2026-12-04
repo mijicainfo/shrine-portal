@@ -1,7 +1,11 @@
 ---
 import Layout from '../../layouts/Layout.astro';
+import { showAdsensePrivacy, adsensePrivacyDateLabel } from '../../data/adsense';
 
 const proseClass = 'prose prose-neutral max-w-none prose-headings:font-serif-jp prose-headings:text-shrine-ink prose-a:text-shrine-vermillion';
+// 広告の項を出すとき（showAdsensePrivacy = true）は、以降の番号を1つ繰り下げる
+const shift = showAdsensePrivacy ? 1 : 0;
+const revised = adsensePrivacyDateLabel('ja-JP');
 ---
 
 <Layout title="プライバシーポリシー" description="当サイトにおける個人情報等の取り扱いについてご説明します。">
@@ -47,32 +51,50 @@ const proseClass = 'prose prose-neutral max-w-none prose-headings:font-serif-jp 
         当サイトは、Amazon.co.jpの商品を紹介する「Amazonアソシエイト・プログラム」に参加しています。Amazonのアソシエイトとして、当サイトは適格販売により収入を得ています。トップページ、授与品ガイド、神棚の祀り方、特集記事などに、Amazonの検索結果ページへのリンク（PR）を掲載しており、リンク経由でご購入いただいた場合、当サイトに紹介料が支払われることがあります。
       </p>
 
-      <h2>5. お問い合わせフォームについて</h2>
+      {showAdsensePrivacy && (
+        <>
+          <h2>5. 広告（Google AdSense）について</h2>
+          <p>
+            当サイトは、Google AdSense を利用して広告を掲載しています。
+          </p>
+          <ul>
+            <li>Googleやそのパートナーなどの広告配信事業者は、Cookieを使い、当サイトや他のサイトの閲覧履歴に基づく広告を表示することがあります。</li>
+            <li>こうした広告は、<a href="https://myadcenter.google.com/?hl=ja" target="_blank" rel="noopener noreferrer">Googleの広告設定</a>で無効にできます。Google以外の事業者の分は、<a href="https://www.aboutads.info/" target="_blank" rel="noopener noreferrer">www.aboutads.info</a>で無効にできます。</li>
+            <li>欧州経済領域・英国・スイスから閲覧した場合は、同意の確認画面を表示します。選んだ内容は、ページ下部のリンクから変更できます。</li>
+          </ul>
+          <p>
+            詳しくは、<a href="https://policies.google.com/technologies/partner-sites?hl=ja" target="_blank" rel="noopener noreferrer">Googleによる情報の利用方法</a>をご覧ください。
+          </p>
+        </>
+      )}
+
+      <h2>{5 + shift}. お問い合わせフォームについて</h2>
       <p>
         当サイトのお問い合わせは、Googleフォームを利用して受け付けています。ご入力いただいた情報（お名前、メールアドレス等）は、お問い合わせへの対応の目的以外には利用いたしません。Googleフォームにおける情報の取り扱いについては、<a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Googleのプライバシーポリシー</a>もあわせてご確認ください。
       </p>
 
-      <h2>6. ブラウザに保存される情報（お気に入り・参拝記録）について</h2>
+      <h2>{6 + shift}. ブラウザに保存される情報（お気に入り・参拝記録）について</h2>
       <p>
         当サイトの「お気に入り」「参拝済み」機能は、お使いのブラウザのローカルストレージに情報を保存する仕組みで、サーバーへの送信は行っていません。ブラウザやデバイスを変更した場合、保存された情報は引き継がれませんのであらかじめご了承ください。
       </p>
 
-      <h2>7. 免責事項</h2>
+      <h2>{7 + shift}. 免責事項</h2>
       <p>
         当サイトに掲載している神社の情報（由緒、アクセス、参拝時間、御朱印情報など）は、できる限り正確な内容を心がけておりますが、正確性・完全性を保証するものではありません。参拝時間や御朱印の授与状況などは変更されることがありますので、最新の情報は各神社の公式サイト等でご確認ください。当サイトのご利用により生じたいかなる損害についても、運営者は責任を負いかねますので、あらかじめご了承ください。
       </p>
 
-      <h2>8. プライバシーポリシーの変更について</h2>
+      <h2>{8 + shift}. プライバシーポリシーの変更について</h2>
       <p>
         当サイトは、法令等に反しない範囲において、本ポリシーの内容を予告なく変更する場合があります。変更後のプライバシーポリシーは、当サイトに掲載した時点から効力を生じるものとします。
       </p>
 
-      <h2>9. お問い合わせ</h2>
+      <h2>{9 + shift}. お問い合わせ</h2>
       <p>
         本ポリシーに関するお問い合わせは、<a href="/contact/">お問い合わせページ</a>よりご連絡ください。
       </p>
 
       <p class="text-sm text-shrine-ink-soft">制定日：2026年8月17日</p>
+      {revised && <p class="text-sm text-shrine-ink-soft">改定日：{revised}</p>}
     </div>
   </section>
 </Layout>
