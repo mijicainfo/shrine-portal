@@ -15,7 +15,7 @@ const show = adsenseEnabled && !!slot;
 ---
 
 {show && (
-  <aside class="my-10" aria-label={adLabel[lang]}>
+  <aside class="ad-slot my-10" aria-label={adLabel[lang]}>
     <p class="mb-1 text-center text-[10px] tracking-wide text-shrine-ink-soft">{adLabel[lang]}</p>
     <div class="min-h-[250px]">
       <ins
@@ -32,3 +32,10 @@ const show = adsenseEnabled && !!slot;
     </script>
   </aside>
 )}
+
+<style is:global>
+  /* 広告が配信されなかった枠は、「広告」の見出しと余白ごと隠す */
+  .ad-slot:has(ins.adsbygoogle[data-ad-status='unfilled']) {
+    display: none;
+  }
+</style>

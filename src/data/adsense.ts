@@ -1,17 +1,15 @@
 /**
- * Google AdSense の設定。サイトの審査が承認されるまでは adsenseEnabled = false のままにする
- * （false の間は、広告スクリプトも広告枠も一切出力されない）。
+ * Google AdSense の設定。2026-12-04 に広告を開始。
+ * adsenseEnabled を false にすると、広告スクリプトも広告枠も一切出力されない（止めるときはここを false にする）。
  *
- * 承認後にやること:
- *  1. AdSense で「ディスプレイ広告（レスポンシブ）」の広告ユニットを枠ごとに作り、下の slot ID を入れる。
- *  2. AdSense の「広告」→ サイト → 自動広告はオフ（またはアンカー・サイドレール・全画面広告を外す）。
- *     広告は下の枠だけに絞る（1ページ最大2枠、ファーストビューには出さない、提携リンクの直近には置かない）。
- *  3. adsenseEnabled を true にする。
- *  4. EEA/UK/スイス向けの同意メッセージ（AdSense「プライバシーとメッセージ」）を公開する。
- *  ※ プライバシーポリシー（6言語）の AdSense の項は 2026-12-04 に公開済み（下の showAdsensePrivacy）。
+ * 運用ルール:
+ *  - AdSense の自動広告はオフ（2026-12-04）。広告は下の枠だけに絞る
+ *    （1ページ最大2枠、ファーストビューには出さない、提携リンクの直近には置かない）。
+ *  - EEA/UK/スイス向けの同意メッセージは AdSense「プライバシーとメッセージ」で公開済み。
+ *  - プライバシーポリシー（6言語）の AdSense の項は下の showAdsensePrivacy で表示。
  */
 export const adsenseClient = 'ca-pub-2667686450318613';
-export const adsenseEnabled = false;
+export const adsenseEnabled = true;
 
 /** プライバシーポリシー（6言語）の AdSense の項を表示するか。広告の表示（adsenseEnabled）より先に公開している。 */
 export const showAdsensePrivacy = true;
@@ -27,9 +25,9 @@ export type AdPlacement = 'shrine-mid' | 'shrine-end' | 'guide-end';
 
 /** 枠ごとの広告ユニット（data-ad-slot）。空文字の枠は出力されない。 */
 export const adsenseSlots: Record<AdPlacement, string> = {
-  'shrine-mid': '',
-  'shrine-end': '',
-  'guide-end': '',
+  'shrine-mid': '7463571242',
+  'shrine-end': '8220662875',
+  'guide-end': '9371761319',
 };
 
 export const adLabel: Record<'ja' | 'en' | 'zh' | 'es' | 'fr' | 'ko', string> = {
