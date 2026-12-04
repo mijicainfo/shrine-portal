@@ -54,3 +54,9 @@ faq:
 ## 참배 팁
 
 경내 참배는 15~20분 정도면 충분합니다. 무료 주차장은 약 20대분이지만 정월 초사흘 하쓰모데 기간에는 상당히 붐비므로, 이 시기에 참배할 경우 시간을 여유 있게 잡는 것이 좋습니다. 고슈인은 수기로 작성되며 300엔부터이고, 특히 고양이 테마 디자인이 인기가 많습니다. JR 우와지마역에서 차로 약 15분 거리에 있어, 우와지마성이나 시내 중심가 관광과 함께 둘러보기에도 좋습니다.
+
+## 주변 맛집 & 볼거리
+
+- <a href="https://www.google.com/maps/search/?api=1&query=%E5%AE%87%E5%92%8C%E5%B3%B6%E5%9F%8E%20%E6%84%9B%E5%AA%9B%E7%9C%8C%E5%AE%87%E5%92%8C%E5%B3%B6%E5%B8%82" target="_blank" rel="noopener noreferrer"><strong>우와지마성(宇和島城)</strong></a>: 도도 다카토라가 쌓고 이후 다테 가문의 거성이 된 성으로, 일본에 남아 있는 12개의 현존 천수 가운데 하나입니다. 신사에서 차로 약 15분 거리인 우와지마 시가지에 우뚝 서 있습니다.
+- <a href="https://www.google.com/maps/search/?api=1&query=%E7%94%B0%E4%B8%AD%E8%92%B2%E9%89%BE%E6%9C%AC%E5%BA%97%20%E6%84%9B%E5%AA%9B%E7%9C%8C%E5%AE%87%E5%92%8C%E5%B3%B6%E5%B8%82" target="_blank" rel="noopener noreferrer"><strong>다나카 가마보코 본점(田中蒲鉾本店)</strong></a>: 1888년에 창업한 노포로, 우와지마의 명물인 튀김 어묵 '자코텐'을 전문으로 합니다. 갓 튀긴 것은 걸으며 먹기에도 좋습니다.
+- <a href="https://www.google.com/maps/search/?api=1&query=%E3%81%BB%E3%81%A5%E3%81%BF%E4%BA%AD%20%E6%84%9B%E5%AA%9B%E7%9C%8C%E5%AE%87%E5%92%8C%E5%B3%B6%E5%B8%82" target="_blank" rel="noopener noreferrer"><strong>호즈미테이(ほづみ亭)</strong></a>: 우와지마역 근처의 이름난 향토 요리점으로, 신선한 도미회를 달걀과 양념장에 버무려 밥에 얹어 먹는 명물 '우와지마 도미밥(다이메시)'을 맛볼 수 있습니다.

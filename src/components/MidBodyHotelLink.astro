@@ -27,7 +27,7 @@ const partner = accommodationPartnerName(lang, input);
 const text: Record<Lang, { title: string; button: (p: string) => string; headings: string[] }> = {
   ja: { title: `${cleanCity}周辺の宿を探す`, button: (p) => `${p}で探す`, headings: ['周辺のグルメ・観光'] },
   en: { title: `Places to stay near ${cleanCity}`, button: (p) => `Search on ${p}`, headings: ['Nearby Food & Sightseeing', 'Nearby Food and Sightseeing', 'Nearby Food and Sights'] },
-  zh: { title: `查找${cleanCity}周邊的住宿`, button: (p) => `在 ${p} 搜尋`, headings: ['周邊美食景點', '周辺のグルメ・観光'] },
+  zh: { title: `查找${cleanCity}周邊的住宿`, button: (p) => `在 ${p} 搜尋`, headings: ['周邊美食景點'] },
   es: { title: `Alojamiento cerca de ${cleanCity}`, button: (p) => `Buscar en ${p}`, headings: ['Comida y Turismo Cercano', 'Gastronomía y turismo cercanos'] },
   fr: { title: `Hébergements près de ${cleanCity}`, button: (p) => `Rechercher sur ${p}`, headings: ['Restauration et Visites à Proximité'] },
   ko: { title: `${cleanCity} 주변 숙소 찾기`, button: (p) => `${p}에서 찾기`, headings: ['주변 맛집 & 볼거리'] },

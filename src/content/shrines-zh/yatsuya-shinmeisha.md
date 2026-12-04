@@ -33,7 +33,7 @@ faq:
     answer: "「Aichi Now」寫為從JR東海道本線「共和站」步行約3分鐘（也有觀光介紹文章寫為步行約5分鐘）。無法確認官方對專用停車場的記載，觀光介紹文章寫有沒有停車場、請利用周邊收費停車場。「Aichi Now」記載有廁所，但無障礙相關設施皆列為「無」。"
 ---
 
-## 由緒
+## 歷史沿革
 
 八ツ屋神明社（やつやしんめいしゃ）是鎮座於愛知縣大府市共和町、JR東海道本線「共和站」附近的神社。依愛知縣的觀光網站「Aichi Now」，主祭神為天照大神，是以伊勢神宮內宮為總本社的神明社。介紹寫到創建於江戶時代，大正時代重建而成為現今的拜殿。大府市觀光協會的頁面寫到，於令和4年（2022年）6月重新整修。
 
@@ -41,7 +41,7 @@ faq:
 
 這座神社為人所知的原因，在於與比賽相關的參拜。「Aichi Now」說大府市共和町是以「金牌之鄉」聞名的地區，並介紹這個町有<a href="https://yoshidasaori.jp/" target="_blank" rel="noopener noreferrer">吉田沙保里</a>小姐（<a href="https://x.com/sao_sao53" target="_blank" rel="noopener noreferrer">X</a>・<a href="https://www.instagram.com/saori___yoshida/" target="_blank" rel="noopener noreferrer">Instagram</a>）與伊調馨小姐・千春小姐等人的母校兼練習據點至學館大學，選手們前來祈求必勝也很有名。大府市觀光協會的頁面寫到，除了吉田沙保里小姐之外，川井梨紗子小姐（<a href="https://x.com/risako_kawai" target="_blank" rel="noopener noreferrer">X</a>・<a href="https://www.instagram.com/risako_kawai/" target="_blank" rel="noopener noreferrer">Instagram</a>）・友香子小姐等人也曾來參拜。以上是依據觀光網站的介紹內容，各人的參拜時間等詳細情形並未確認。
 
-## 見どころ
+## 參觀重點
 
 「Aichi Now」將這座神社介紹為「設有溜滑梯與單槓的古早風味小神社」。據說境內掛有數面寫著奧運知名選手名字的奉納旗幟與繪馬（但沒有記載是誰的名字）。
 
@@ -55,7 +55,7 @@ faq:
 
 交通方面，從JR東海道本線「共和站」步行約3分鐘（Aichi Now記載。也有觀光介紹文章寫為步行約5分鐘）。由於無法確認專用停車場的記載，搭乘電車前往較為穩妥。記載有廁所。
 
-## 年中行事・祭典
+## 年度祭典
 
 在已確認的觀光網站（Aichi Now・大府市觀光協會）頁面中，沒有記載這座神社的例祭等年中行事的日程。因此，本頁面不刊載活動。祭禮的有無與日程，請向大府市觀光協會所刊載的洽詢窗口確認。
 
