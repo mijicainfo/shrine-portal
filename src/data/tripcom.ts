@@ -17,11 +17,13 @@ export const tripcomConfig = {
 };
 
 /**
- * Trip.com の画像バナー（TripBanner / TripWideBanner）を出すか。
- * AdSense の審査（「有用性の低いコンテンツ」で不承認）の間は false にして商業色を下げる。承認後に true へ戻せば復活する。
+ * Trip.com の画像バナーを出すか（AdSense の審査中は両方 false にしていた。2026-12 に承認）。
  * 文字リンク（ホテル・体験ツアー）はこの設定とは関係なく残る。
  */
-export const showTripBanners = false;
+/** 開運カレンダー・旅行先ページの横長バナー（TripWideBanner）。これらのページには AdSense の広告枠を置かない。 */
+export const showTripBanners = true;
+/** 神社ページの宿泊欄のバナー（TripBanner）。AdSense の広告枠が2つあるため当面は止め、広告開始の2〜4週間後に見直す。 */
+export const showShrineTripBanners = false;
 
 export type TripLang = 'ja' | 'en' | 'zh' | 'es' | 'fr' | 'ko';
 

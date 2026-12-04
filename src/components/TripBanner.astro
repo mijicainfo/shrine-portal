@@ -1,5 +1,5 @@
 ---
-import { buildTripcomBannerUrl, showTripBanners, type TripLang } from '../data/tripcom';
+import { buildTripcomBannerUrl, showShrineTripBanners, type TripLang } from '../data/tripcom';
 
 interface Props {
   lang: TripLang;
@@ -19,7 +19,7 @@ const t = {
 }[lang];
 ---
 
-{showTripBanners && (
+{showShrineTripBanners && (
 <>
 <!--
   Trip.com 提供の 300×250 バナー（iframe）。サイドバーなど親の幅が 300px 未満のときは、
