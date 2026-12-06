@@ -50,7 +50,7 @@ export const rakutenQueryOverrides: Record<string, string> = {
   "伊勢神宮 三重県伊勢市": "伊勢神宮 三重県伊勢市", // 30件 ise-jingu
   "石室神社 静岡県南伊豆町": "静岡県 南伊豆町", // 24件 ishimuro-jinja
   "厳島神社 広島県廿日市市": "厳島神社 広島県廿日市市", // 30件 itsukushima
-  "石清水八幡宮 京都府八幡市": "八幡 京都", // 17件 iwashimizu-hachimangu
+  "石清水八幡宮 京都府八幡市": "京都府 長岡京", // 30件 iwashimizu-hachimangu (12/6 エリア確認で差し替え)
   "伊弉諾神宮 兵庫県淡路市": "伊弉諾神宮 兵庫県淡路市", // 11件 izanagi-jingu
   "出雲大社 島根県出雲市": "出雲大社 島根県出雲市", // 30件 izumo-taisha
   "金蛇水神社 宮城県岩沼市": "宮城県", // 29件 kanahebisui-jinja
@@ -71,18 +71,18 @@ export const rakutenQueryOverrides: Record<string, string> = {
   "熊野那智大社 和歌山県那智勝浦町": "和歌山県 那智勝浦町", // 25件 kumano-nachi-taisha
   "久能山東照宮 静岡県静岡市": "久能山東照宮 静岡県静岡市", // 14件 kunozan-toshogu
   "九頭龍神社（本宮・新宮） 神奈川県箱根町": "神奈川県 箱根町", // 29件 kuzuryu-jinja-hakone
-  "麻賀多神社（佐倉市鏑木町） 千葉県佐倉市": "千葉県 佐倉市", // 10件 makata-jinja-sakura
+  "麻賀多神社（佐倉市鏑木町） 千葉県佐倉市": "千葉県 佐倉", // 30件 makata-jinja-sakura (12/6 エリア確認で差し替え)
   "宮地嶽神社 福岡県福津市": "福岡県", // 28件 miyajidake-jinja
   "元乃隅神社 山口県長門市": "元乃隅神社 山口県長門市", // 10件 motonosumi-jinja
-  "武蔵野八幡宮 東京都武蔵野市": "武蔵野 東京", // 27件 musashino-hachimangu
-  "妙義神社 群馬県富岡市": "群馬県 富岡市", // 11件 myogi-jinja
+  "武蔵野八幡宮 東京都武蔵野市": "東京都 武蔵野市", // 13件 musashino-hachimangu (12/6 エリア確認で差し替え)
+  "妙義神社 群馬県富岡市": "群馬県 富岡", // 30件 myogi-jinja (12/6 エリア確認で差し替え)
   "長田神社 兵庫県神戸市長田区": "兵庫県 神戸市", // 29件 nagata-jinja-kobe
   "波上宮 沖縄県那覇市": "波上宮 沖縄県那覇市", // 13件 naminoue-jinja
   "南宮大社 岐阜県垂井町": "岐阜県", // 26件 nangu-taisha
   "梨木神社 京都府上京区": "京都府 上京区", // 19件 nashinoki-jinja
   "日光東照宮 栃木県日光市": "日光東照宮 栃木県日光市", // 30件 nikko-toshogu
   "丹生都比売神社 和歌山県かつらぎ町": "和歌山県", // 27件 niutsuhime-jinja
-  "一之宮貫前神社 群馬県富岡市": "群馬県 富岡市", // 11件 nukisaki-jinja
+  "一之宮貫前神社 群馬県富岡市": "群馬県 富岡", // 30件 nukisaki-jinja (12/6 エリア確認で差し替え)
   "大洗磯前神社 茨城県大洗町": "茨城県 大洗町", // 25件 oarai-isosaki-jinja
   "荻窪白山神社 東京都荻窪": "東京都 荻窪", // 29件 ogikubo-hakusan-jinja
   "御釜神社 宮城県塩竈市": "宮城県", // 29件 okama-jinja
