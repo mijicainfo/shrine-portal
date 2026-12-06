@@ -36,7 +36,7 @@ export const rakutenQueryOverrides: Record<string, string> = {
   "箱根神社 神奈川県箱根町": "神奈川県 箱根町", // 29件 hakone-jinja
   "箱根元宮 神奈川県箱根町": "神奈川県 箱根町", // 29件 hakone-mototsumiya
   "平安神宮 京都府京都市左京区": "平安神宮 京都府京都市左京区", // 25件 heian-jingu
-  "東伏見稲荷神社 東京都西東京市": "西東京 東京", // 15件 higashi-fushimi-inari-jinja
+  "東伏見稲荷神社 東京都西東京市": "西東京市", // 4件 higashi-fushimi-inari-jinja (12/7 住所確認で差し替え)
   "英彦山神宮 福岡県添田町": "福岡県", // 28件 hikosan-jingu
   "飛瀧神社 和歌山県那智勝浦町": "和歌山県 那智勝浦町", // 25件 hiro-jinja
   "寳登山神社 埼玉県長瀞町": "埼玉県 長瀞町", // 11件 hodosan-jinja
@@ -107,7 +107,6 @@ export const rakutenQueryOverrides: Record<string, string> = {
   "多賀大社 滋賀県多賀町": "多賀 滋賀", // 13件 taga-taisha
   "田縣神社 愛知県小牧市": "愛知県 小牧市", // 10件 tagata-jinja
   "高千穂神社 宮崎県高千穂町": "宮崎県 高千穂町", // 25件 takachiho-jinja
-  "高山稲荷神社 青森県つがる市": "つがる 青森", // 16件 takayama-inari-jinja
   "武田神社 山梨県甲府市": "武田神社 山梨県甲府市", // 11件 takeda-jinja
   "竹駒神社 宮城県岩沼市": "宮城県", // 29件 takekoma-jinja
   "玉敷神社 埼玉県加須市": "加須 埼玉", // 10件 tamashiki-jinja
