@@ -7,6 +7,7 @@
  * 値は実機（Booking.com）で確認済みのものだけを bookingCity / bookingPrefecture で上書きする運用。
  */
 import { buildBookingSearchUrl, buildRakutenSearchUrl } from '../data/affiliate';
+import { rakutenQueryOverrides } from '../data/rakutenQueries';
 import { buildTripcomHotelUrl, isTripLang, type TripHotelTarget } from '../data/tripcom';
 
 export type Lang = 'ja' | 'en' | 'zh' | 'es' | 'fr' | 'ko';
@@ -48,5 +49,8 @@ export function buildAccommodationRakutenUrl(shrineName: string, { city, prefect
   const isLatinOverride = !!bookingCity && /^[ -~]+$/.test(bookingCity);
   const useCity = isLatinOverride ? city : (bookingCity ?? city);
   const cleanCity = useCity.replace(/[（(].*?[）)]/g, '').trim();
-  return buildRakutenSearchUrl(`${shrineName} ${prefecture}${cleanCity}`);
+  // 既定は「都道府県＋市区町村」。神社名つきの検索は宿が0〜数件になる地域が多いため、
+  // 件数を実機で確認した結果だけ src/data/rakutenQueries.ts で上書きする（確認手順は AGENTS.md）
+  const areaQuery = `${prefecture}${cleanCity}`;
+  return buildRakutenSearchUrl(rakutenQueryOverrides[`${shrineName} ${areaQuery}`] ?? areaQuery);
 }
