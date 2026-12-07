@@ -13,6 +13,7 @@ import TwitterTimeline from '../../../components/TwitterTimeline.astro';
 import FavoriteButton from '../../../components/FavoriteButton.astro';
 import VisitedButton from '../../../components/VisitedButton.astro';
 import RelatedShrines from '../../../components/RelatedShrines.astro';
+import VisitPractical from '../../../components/VisitPractical.astro';
 import FeaturedInGuides from '../../../components/FeaturedInGuides.astro';
 import PrepSection from '../../../components/PrepSection.astro';
 import { Image, getImage } from 'astro:assets';
@@ -199,24 +200,7 @@ const faqStructuredData = data.faq.length > 0 ? buildFaqStructuredData(data.faq)
         </dl>
       </div>
 
-      {data.twitterHandle && (
-        <div class="mt-6">
-          <TwitterTimeline handle={data.twitterHandle} shrineName={data.name} />
-        </div>
-      )}
-
-      <div class="mt-6">
-        <h2 class="mb-3 font-serif-jp text-lg font-bold text-shrine-ink">Carte</h2>
-        <GoogleMap query={`${data.name} ${data.address}`} />
-      </div>
-
-      <div class="mt-6">
-        <AccommodationSection shrineName={data.name} city={data.city} prefecture={data.prefecture} bookingCity={data.bookingCity} bookingPrefecture={data.bookingPrefecture} trip={trip} />
-      </div>
-
-      <div class="mt-6">
-        <ActivitiesSection city={data.city} prefecture={data.prefecture} trip={trip} />
-      </div>
+      <VisitPractical visit={data.visit} />
 
       {data.goshuin && (
         <div class="mt-6 rounded-2xl border border-shrine-gold/30 bg-shrine-vermillion-light p-6">
@@ -241,6 +225,25 @@ const faqStructuredData = data.faq.length > 0 ? buildFaqStructuredData(data.faq)
           </dl>
         </div>
       )}
+
+      {data.twitterHandle && (
+        <div class="mt-6">
+          <TwitterTimeline handle={data.twitterHandle} shrineName={data.name} />
+        </div>
+      )}
+
+      <div class="mt-6">
+        <h2 class="mb-3 font-serif-jp text-lg font-bold text-shrine-ink">Carte</h2>
+        <GoogleMap query={`${data.name} ${data.address}`} />
+      </div>
+
+      <div class="mt-6">
+        <AccommodationSection shrineName={data.name} city={data.city} prefecture={data.prefecture} bookingCity={data.bookingCity} bookingPrefecture={data.bookingPrefecture} trip={trip} />
+      </div>
+
+      <div class="mt-6">
+        <ActivitiesSection city={data.city} prefecture={data.prefecture} trip={trip} />
+      </div>
 
       {data.officialUrl && (
         <a

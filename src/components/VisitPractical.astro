@@ -1,0 +1,62 @@
+---
+// 神社詳細ページ（サイドバー）の「参拝の目安」カード（6言語共通）。
+// frontmatter の `visit:` に書いた項目だけを表示する。1項目も無い神社ではカード自体を出さない。
+// 事実が確認できていない項目は書かない（空欄のままにする）。確認が必要な項目は、値を「[要確認]」とすると
+// その旨が分かるよう表示できる（推測で値を入れない）。
+//
+//   visit:
+//     duration: "境内を一巡して30分〜1時間ほど"        # 参拝にかかる目安の時間
+//     walkFromStation: "○○駅から徒歩約5分"            # 最寄駅からの徒歩
+//     barrierFree: "本殿まで石段あり。迂回のスロープあり" # バリアフリー・階段
+//     crowded: "初詣（1/1〜1/3）、例大祭の日"          # 混雑しやすい時期
+//     cautions: "境内は撮影禁止の場所があります"        # 参拝時の注意
+interface Props {
+  visit?: {
+    duration?: string;
+    walkFromStation?: string;
+    barrierFree?: string;
+    crowded?: string;
+    cautions?: string;
+  };
+}
+type Lang = 'ja' | 'en' | 'zh' | 'es' | 'fr' | 'ko';
+const supportedLangs: Lang[] = ['en', 'zh', 'es', 'fr', 'ko'];
+const lang: Lang = supportedLangs.includes(Astro.currentLocale as Lang) ? (Astro.currentLocale as Lang) : 'ja';
+
+const text = {
+  heading: { ja: '参拝の目安', en: 'Visiting at a glance', zh: '參拜小提示', es: 'Datos prácticos de la visita', fr: 'Infos pratiques pour la visite', ko: '참배 안내' },
+  duration: { ja: '所要時間の目安', en: 'Time needed', zh: '所需時間', es: 'Tiempo necesario', fr: 'Durée de la visite', ko: '소요 시간' },
+  walkFromStation: { ja: '最寄駅から', en: 'From the nearest station', zh: '從最近的車站', es: 'Desde la estación más cercana', fr: 'Depuis la gare la plus proche', ko: '가장 가까운 역에서' },
+  barrierFree: { ja: '階段・バリアフリー', en: 'Stairs & accessibility', zh: '階梯・無障礙', es: 'Escaleras y accesibilidad', fr: 'Escaliers et accessibilité', ko: '계단·배리어프리' },
+  crowded: { ja: '混雑しやすい時期', en: 'Busy times', zh: '人潮較多的時期', es: 'Épocas de mayor afluencia', fr: 'Périodes d’affluence', ko: '붐비는 시기' },
+  cautions: { ja: '参拝時の注意', en: 'Please note', zh: '參拜時的注意事項', es: 'Aviso', fr: 'À noter', ko: '참배 시 유의사항' },
+  verify: { ja: '要確認', en: 'To be confirmed', zh: '待確認', es: 'Por confirmar', fr: 'À confirmer', ko: '확인 필요' },
+};
+
+const keys = ['duration', 'walkFromStation', 'barrierFree', 'crowded', 'cautions'] as const;
+const v = Astro.props.visit ?? {};
+const rows = keys
+  .map((k) => ({ key: k, value: (v[k] ?? '').trim() }))
+  .filter((r) => r.value !== '')
+  .map((r) => ({ ...r, needsCheck: r.value === '[要確認]' }));
+---
+
+{rows.length > 0 && (
+  <div class="mt-6 rounded-2xl border border-shrine-gold/30 bg-white p-6 shadow-sm" data-link-block="visit-practical">
+    <h2 class="font-serif-jp text-lg font-bold text-shrine-ink">{text.heading[lang]}</h2>
+    <dl class="mt-4 space-y-4 text-sm">
+      {rows.map((r) => (
+        <div>
+          <dt class="font-bold text-shrine-vermillion-dark">{text[r.key][lang]}</dt>
+          <dd class="mt-1 text-shrine-ink-soft">
+            {r.needsCheck ? (
+              <span class="rounded bg-shrine-paper-dark px-1.5 py-0.5 text-xs">{text.verify[lang]}</span>
+            ) : (
+              r.value
+            )}
+          </dd>
+        </div>
+      ))}
+    </dl>
+  </div>
+)}

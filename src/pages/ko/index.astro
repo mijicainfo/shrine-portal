@@ -2,10 +2,11 @@
 import TravelDestinations from '../../components/TravelDestinations.astro';
 import Layout from '../../layouts/Layout.astro';
 import CalendarPromo from '../../components/CalendarPromo.astro';
+import HomeQuickNav from '../../components/HomeQuickNav.astro';
+import { benefitCategories } from '../../data/benefitCategories';
 import ShrineCard from '../../components/ShrineCard.astro';
 import SeigaihaWave from '../../components/SeigaihaWave.astro';
 import { getImage } from 'astro:assets';
-import { benefitTranslationsKo } from '../../data/benefitTranslationsKo';
 import { updates } from '../../data/updates';
 import { getPublished } from '../../lib/content';
 import AmazonPicks from '../../components/AmazonPicks.astro';
@@ -73,12 +74,6 @@ const featuredPrefectures = [
   'Okinawa',
 ];
 
-const benefitCategoriesJa = [
-  '縁結び', '商売繁盛', '学業成就', '合格祈願', '厄除け', '家内安全',
-  '開運', '安産', '子授け', '交通安全', '金運', '無病息災',
-  '必勝祈願', '夫婦円満', '五穀豊穣', '海上安全', '武運長久', '芸能上達',
-];
-const benefitCategories = benefitCategoriesJa.map((b) => benefitTranslationsKo[b] ?? b);
 ---
 
 <Layout title="神社 The Pantheon | 일본 신사 가이드: 유래·고슈인·교통편·주변 숙박">
@@ -188,81 +183,28 @@ const benefitCategories = benefitCategoriesJa.map((b) => benefitTranslationsKo[b
     <a href="/fr/" class="font-medium text-shrine-vermillion hover:underline">Français</a>
   </div>
 
-  <CalendarPromo />
+  <HomeQuickNav />
 
-  <!-- About Shrines & Kami -->
-  <section id="shinto" class="bg-white py-16">
-    <div class="mx-auto max-w-6xl px-4 sm:px-6">
-      <div class="text-center">
-        <p class="font-script text-xl text-shrine-vermillion">Shinto &amp; Kami</p>
-        <h2 class="mt-2 font-serif-jp text-xl font-bold text-shrine-ink sm:text-2xl">신사와 신(카미)에 대하여</h2>
-        <p class="mx-auto mt-3 max-w-2xl text-sm leading-relaxed text-shrine-ink-soft">
-          "신사란 정확히 무엇인가요?" "카미란 무엇인가요?" — 처음 방문하는 분들을 위해 일본 신사와 신에 대한 기본을 부드럽게 소개합니다.
-        </p>
-        <a href="/ko/deities/" class="mt-3 inline-block text-sm text-shrine-vermillion underline hover:text-shrine-vermillion-dark">
-          각 신사에 모셔진 신들 살펴보기 →
+  <!-- Search by Blessing -->
+  <section id="benefits" class="mx-auto max-w-6xl px-4 py-16 sm:px-6">
+    <h2 class="font-serif-jp text-xl font-bold text-shrine-ink sm:text-2xl">기원 내용으로 찾아보기</h2>
+    <div class="mt-6 flex flex-wrap gap-2.5">
+      {benefitCategories.map((cat) => (
+        <a
+          href={`/ko/shrines/?benefit=${cat.id}`}
+          class="rounded-full bg-shrine-vermillion-light px-4 py-2 text-sm text-shrine-vermillion-dark transition hover:bg-shrine-vermillion hover:text-white"
+        >
+          {cat.label.ko}
         </a>
-      </div>
-
-      <div class="mt-10 grid grid-cols-1 gap-8 md:grid-cols-3">
-        <div class="rounded-2xl border border-shrine-gold/20 p-6">
-          <div class="flex h-12 w-12 items-center justify-center rounded-full bg-shrine-vermillion-light text-2xl">⛩</div>
-          <h3 class="mt-4 font-serif-jp text-lg font-bold text-shrine-ink">신사란 무엇인가요?</h3>
-          <p class="mt-2 text-sm leading-relaxed text-shrine-ink-soft">
-            신사(진자)는 일본 고유의 신앙인 신도(神道)에 뿌리를 두고 신을 모시는 곳입니다. 도리이에서 본전에 이르는 참배로는 일상 세계에서 신의 신성한 공간으로 들어서는 길로 여겨집니다. 산, 숲, 폭포, 바위 같은 자연물 자체가 신성한 곳으로 여겨지는 경우도 많으며, 일본 전역에는 수만 개의 신사가 자리하고 있습니다.
-          </p>
-        </div>
-        <div class="rounded-2xl border border-shrine-gold/20 p-6">
-          <div class="flex h-12 w-12 items-center justify-center rounded-full bg-shrine-vermillion-light text-2xl">🌿</div>
-          <h3 class="mt-4 font-serif-jp text-lg font-bold text-shrine-ink">야오요로즈노카미 — 수많은 신들</h3>
-          <p class="mt-2 text-sm leading-relaxed text-shrine-ink-soft">
-            신도는 하나의 신만을 중심으로 하지 않습니다. 태양·산·바다·바람 같은 자연의 힘부터 벼농사·상업·학문을 관장하는 신, 신격화된 역사 속 인물에 이르기까지 — 헤아릴 수 없이 많은 신(야오요로즈노카미, "팔백만의 신")이 일본 역사 속에서 모셔져 왔습니다. 그래서 신사마다 모시는 신과 그 신이 내려 주는 은혜가 저마다 다릅니다.
-          </p>
-        </div>
-        <div class="rounded-2xl border border-shrine-gold/20 p-6">
-          <div class="flex h-12 w-12 items-center justify-center rounded-full bg-shrine-vermillion-light text-2xl">👑</div>
-          <h3 class="mt-4 font-serif-jp text-lg font-bold text-shrine-ink">신들과 황실의 인연</h3>
-          <p class="mt-2 text-sm leading-relaxed text-shrine-ink-soft">
-            일본 신화에 따르면 황실의 기원은 태양의 신이자 신도에서 가장 존귀하게 여겨지는 신 아마테라스 오미카미(天照大御神)로 거슬러 올라간다고 전해집니다. 역대 천황은 지금도 궁중에서 신들을 모시는 제사를 직접 지내고 있으며, 아마테라스 오미카미를 모시는 이세 신궁이 특별한 위치를 차지하는 것도 이러한 깊은 인연 때문입니다. 신도와 황실의 유대는 오늘날 일본에도 면면히 이어지고 있습니다.
-          </p>
-        </div>
-      </div>
+      ))}
+      <a
+        href="/ko/shrines/"
+        class="rounded-full bg-shrine-ink px-4 py-2 text-sm text-white transition hover:bg-shrine-ink/80"
+      >
+        모든 기원 내용 보기 →
+      </a>
     </div>
   </section>
-
-  <!-- Browse by Prefecture -->
-  <!-- 업데이트 정보 -->
-  {updateItems.length > 0 && (
-    <section id="updates" class="mx-auto max-w-6xl px-4 pt-4 sm:px-6">
-      <div class="rounded-2xl border border-shrine-gold/25 bg-white px-5 py-6 sm:px-8">
-        <h2 class="font-serif-jp text-lg font-bold text-shrine-ink sm:text-xl">업데이트 정보</h2>
-        <ul class="mt-4 divide-y divide-shrine-gold/15">
-          {updateItems.map((item) => (
-            <li class="flex flex-col gap-1 py-3 text-sm sm:flex-row sm:items-baseline sm:gap-3">
-              <span class="shrink-0 font-mono text-xs text-shrine-ink-soft sm:w-24">{item.date}</span>
-              <span class="text-shrine-ink-soft">
-                {item.kind === 'shrines' ? (
-                  <>
-                    {item.shrines.map((s, i) => (
-                      <>
-                        {i > 0 && ', '}
-                        <a href={s.href} class="text-shrine-vermillion hover:underline">{s.name}</a>
-                      </>
-                    ))}
-                    {' '}신사를 추가했습니다
-                  </>
-                ) : item.href ? (
-                  <a href={item.href} class="text-shrine-vermillion hover:underline">{item.text}</a>
-                ) : (
-                  item.text
-                )}
-              </span>
-            </li>
-          ))}
-        </ul>
-      </div>
-    </section>
-  )}
 
   <TravelDestinations />
 
@@ -288,6 +230,8 @@ const benefitCategories = benefitCategoriesJa.map((b) => benefitTranslationsKo[b
     </div>
   </section>
 
+  <CalendarPromo />
+
   <!-- Shrines of Japan -->
   <section class="bg-shrine-paper-dark py-16">
     <div class="mx-auto max-w-6xl px-4 sm:px-6">
@@ -300,33 +244,12 @@ const benefitCategories = benefitCategoriesJa.map((b) => benefitTranslationsKo[b
       </div>
       <div class="mt-8 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
         {newest.map((shrine) => (
-          <ShrineCard shrine={shrine} />
+          <ShrineCard shrine={shrine} showAffiliate={false} />
         ))}
       </div>
       <div class="mt-8 text-center">
         <a href="/ko/shrines/" class="text-sm text-shrine-vermillion hover:underline">전체 보기 →</a>
       </div>
-    </div>
-  </section>
-
-  <!-- Search by Blessing -->
-  <section id="benefits" class="mx-auto max-w-6xl px-4 py-16 sm:px-6">
-    <h2 class="font-serif-jp text-xl font-bold text-shrine-ink sm:text-2xl">기원 내용으로 찾아보기</h2>
-    <div class="mt-6 flex flex-wrap gap-2.5">
-      {benefitCategories.map((benefit) => (
-        <a
-          href={`/ko/shrines/?q=${encodeURIComponent(benefit)}`}
-          class="rounded-full bg-shrine-vermillion-light px-4 py-2 text-sm text-shrine-vermillion-dark transition hover:bg-shrine-vermillion hover:text-white"
-        >
-          {benefit}
-        </a>
-      ))}
-      <a
-        href="/ko/shrines/"
-        class="rounded-full bg-shrine-ink px-4 py-2 text-sm text-white transition hover:bg-shrine-ink/80"
-      >
-        모든 기원 내용 보기 →
-      </a>
     </div>
   </section>
 
@@ -417,4 +340,77 @@ const benefitCategories = benefitCategoriesJa.map((b) => benefitTranslationsKo[b
       </div>
     </div>
   </section>
+
+  <!-- About Shrines & Kami -->
+  <section id="shinto" class="bg-white py-16">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6">
+      <div class="text-center">
+        <p class="font-script text-xl text-shrine-vermillion">Shinto &amp; Kami</p>
+        <h2 class="mt-2 font-serif-jp text-xl font-bold text-shrine-ink sm:text-2xl">신사와 신(카미)에 대하여</h2>
+        <p class="mx-auto mt-3 max-w-2xl text-sm leading-relaxed text-shrine-ink-soft">
+          "신사란 정확히 무엇인가요?" "카미란 무엇인가요?" — 처음 방문하는 분들을 위해 일본 신사와 신에 대한 기본을 부드럽게 소개합니다.
+        </p>
+        <a href="/ko/deities/" class="mt-3 inline-block text-sm text-shrine-vermillion underline hover:text-shrine-vermillion-dark">
+          각 신사에 모셔진 신들 살펴보기 →
+        </a>
+      </div>
+
+      <div class="mt-10 grid grid-cols-1 gap-8 md:grid-cols-3">
+        <div class="rounded-2xl border border-shrine-gold/20 p-6">
+          <div class="flex h-12 w-12 items-center justify-center rounded-full bg-shrine-vermillion-light text-2xl">⛩</div>
+          <h3 class="mt-4 font-serif-jp text-lg font-bold text-shrine-ink">신사란 무엇인가요?</h3>
+          <p class="mt-2 text-sm leading-relaxed text-shrine-ink-soft">
+            신사(진자)는 일본 고유의 신앙인 신도(神道)에 뿌리를 두고 신을 모시는 곳입니다. 도리이에서 본전에 이르는 참배로는 일상 세계에서 신의 신성한 공간으로 들어서는 길로 여겨집니다. 산, 숲, 폭포, 바위 같은 자연물 자체가 신성한 곳으로 여겨지는 경우도 많으며, 일본 전역에는 수만 개의 신사가 자리하고 있습니다.
+          </p>
+        </div>
+        <div class="rounded-2xl border border-shrine-gold/20 p-6">
+          <div class="flex h-12 w-12 items-center justify-center rounded-full bg-shrine-vermillion-light text-2xl">🌿</div>
+          <h3 class="mt-4 font-serif-jp text-lg font-bold text-shrine-ink">야오요로즈노카미 — 수많은 신들</h3>
+          <p class="mt-2 text-sm leading-relaxed text-shrine-ink-soft">
+            신도는 하나의 신만을 중심으로 하지 않습니다. 태양·산·바다·바람 같은 자연의 힘부터 벼농사·상업·학문을 관장하는 신, 신격화된 역사 속 인물에 이르기까지 — 헤아릴 수 없이 많은 신(야오요로즈노카미, "팔백만의 신")이 일본 역사 속에서 모셔져 왔습니다. 그래서 신사마다 모시는 신과 그 신이 내려 주는 은혜가 저마다 다릅니다.
+          </p>
+        </div>
+        <div class="rounded-2xl border border-shrine-gold/20 p-6">
+          <div class="flex h-12 w-12 items-center justify-center rounded-full bg-shrine-vermillion-light text-2xl">👑</div>
+          <h3 class="mt-4 font-serif-jp text-lg font-bold text-shrine-ink">신들과 황실의 인연</h3>
+          <p class="mt-2 text-sm leading-relaxed text-shrine-ink-soft">
+            일본 신화에 따르면 황실의 기원은 태양의 신이자 신도에서 가장 존귀하게 여겨지는 신 아마테라스 오미카미(天照大御神)로 거슬러 올라간다고 전해집니다. 역대 천황은 지금도 궁중에서 신들을 모시는 제사를 직접 지내고 있으며, 아마테라스 오미카미를 모시는 이세 신궁이 특별한 위치를 차지하는 것도 이러한 깊은 인연 때문입니다. 신도와 황실의 유대는 오늘날 일본에도 면면히 이어지고 있습니다.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 업데이트 정보 -->
+  {updateItems.length > 0 && (
+    <section id="updates" class="mx-auto max-w-6xl px-4 pt-4 sm:px-6">
+      <div class="rounded-2xl border border-shrine-gold/25 bg-white px-5 py-6 sm:px-8">
+        <h2 class="font-serif-jp text-lg font-bold text-shrine-ink sm:text-xl">업데이트 정보</h2>
+        <ul class="mt-4 divide-y divide-shrine-gold/15">
+          {updateItems.map((item) => (
+            <li class="flex flex-col gap-1 py-3 text-sm sm:flex-row sm:items-baseline sm:gap-3">
+              <span class="shrink-0 font-mono text-xs text-shrine-ink-soft sm:w-24">{item.date}</span>
+              <span class="text-shrine-ink-soft">
+                {item.kind === 'shrines' ? (
+                  <>
+                    {item.shrines.map((s, i) => (
+                      <>
+                        {i > 0 && ', '}
+                        <a href={s.href} class="text-shrine-vermillion hover:underline">{s.name}</a>
+                      </>
+                    ))}
+                    {' '}신사를 추가했습니다
+                  </>
+                ) : item.href ? (
+                  <a href={item.href} class="text-shrine-vermillion hover:underline">{item.text}</a>
+                ) : (
+                  item.text
+                )}
+              </span>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  )}
 </Layout>

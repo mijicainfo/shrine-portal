@@ -1,0 +1,92 @@
+---
+// トップページの「目的から探す」ナビ（6言語共通）。検索ボックスの直下に置き、主要な入口へ1タップで行けるようにする。
+// ページ内リンク（#benefits / #prefectures / #travel / #guide / #shinto）は src/pages/**/index.astro の各セクションのidを指す。
+type Lang = 'ja' | 'en' | 'zh' | 'es' | 'fr' | 'ko';
+const supportedLangs: Lang[] = ['en', 'zh', 'es', 'fr', 'ko'];
+const lang: Lang = supportedLangs.includes(Astro.currentLocale as Lang) ? (Astro.currentLocale as Lang) : 'ja';
+const base = lang === 'ja' ? '' : `/${lang}`;
+
+const text = {
+  heading: { ja: '目的から探す', en: 'Find a shrine by purpose', zh: '依目的尋找神社', es: 'Busca un santuario según tu objetivo', fr: 'Trouver un sanctuaire selon votre envie', ko: '목적으로 신사 찾기' },
+  items: {
+    ja: [
+      ['🙏', 'ご利益から', 'お願いごとで選ぶ', '#benefits'],
+      ['🗾', '地域から', '都道府県で選ぶ', '#prefectures'],
+      ['✈️', '旅行先から', '宿・観光とあわせて', '#travel'],
+      ['📅', '開運カレンダー', '吉日・参拝日の目安', `${base}/calendar/2027/`],
+      ['🖋', '御朱印から', '御朱印がいただける神社', `${base}/shrines/?goshuin=1`],
+      ['🔰', 'はじめての参拝', '作法と流れをやさしく', '#guide'],
+    ],
+    en: [
+      ['🙏', 'By blessing', 'Choose by your wish', '#benefits'],
+      ['🗾', 'By region', 'Choose by prefecture', '#prefectures'],
+      ['✈️', 'By destination', 'Plan with stays & sights', '#travel'],
+      ['📅', 'Lucky calendar', 'Auspicious days to visit', `${base}/calendar/2027/`],
+      ['🖋', 'Goshuin shrines', 'Where you can get a goshuin', `${base}/shrines/?goshuin=1`],
+      ['🔰', 'First-time visit', 'Etiquette, step by step', '#guide'],
+    ],
+    zh: [
+      ['🙏', '依御利益', '依願望選擇', '#benefits'],
+      ['🗾', '依地區', '依都道府縣選擇', '#prefectures'],
+      ['✈️', '依旅遊地', '搭配住宿與景點', '#travel'],
+      ['📅', '開運日曆', '吉日與參拜日參考', `${base}/calendar/2027/`],
+      ['🖋', '御朱印神社', '可請領御朱印的神社', `${base}/shrines/?goshuin=1`],
+      ['🔰', '初次參拜', '禮儀與流程簡明說明', '#guide'],
+    ],
+    es: [
+      ['🙏', 'Por bendición', 'Elige según tu deseo', '#benefits'],
+      ['🗾', 'Por región', 'Elige por prefectura', '#prefectures'],
+      ['✈️', 'Por destino', 'Con alojamiento y visitas', '#travel'],
+      ['📅', 'Calendario de la suerte', 'Días propicios para visitar', `${base}/calendar/2027/`],
+      ['🖋', 'Santuarios con goshuin', 'Donde conseguir un goshuin', `${base}/shrines/?goshuin=1`],
+      ['🔰', 'Primera visita', 'Etiqueta paso a paso', '#guide'],
+    ],
+    fr: [
+      ['🙏', 'Par bénédiction', 'Selon votre souhait', '#benefits'],
+      ['🗾', 'Par région', 'Selon la préfecture', '#prefectures'],
+      ['✈️', 'Par destination', 'Avec hébergement et visites', '#travel'],
+      ['📅', 'Calendrier porte-bonheur', 'Jours propices pour visiter', `${base}/calendar/2027/`],
+      ['🖋', 'Sanctuaires à goshuin', 'Où obtenir un goshuin', `${base}/shrines/?goshuin=1`],
+      ['🔰', 'Première visite', 'L’étiquette pas à pas', '#guide'],
+    ],
+    ko: [
+      ['🙏', '기원 내용으로', '소원에 맞게 고르기', '#benefits'],
+      ['🗾', '지역으로', '도도부현별로 고르기', '#prefectures'],
+      ['✈️', '여행지로', '숙소·관광과 함께', '#travel'],
+      ['📅', '개운 달력', '길일·참배일 참고', `${base}/calendar/2027/`],
+      ['🖋', '고슈인 신사', '고슈인을 받을 수 있는 신사', `${base}/shrines/?goshuin=1`],
+      ['🔰', '처음 참배', '예절과 순서를 쉽게', '#guide'],
+    ],
+  },
+  basics: {
+    ja: '神社と神様の基本を知る →',
+    en: 'Learn the basics of shrines & kami →',
+    zh: '了解神社與神明的基本知識 →',
+    es: 'Conoce lo básico de los santuarios y los kami →',
+    fr: 'Découvrir les bases des sanctuaires et des kami →',
+    ko: '신사와 신(가미)의 기본 알아보기 →',
+  },
+};
+const items = text.items[lang];
+---
+
+<section class="mx-auto max-w-6xl px-4 pt-8 sm:px-6" aria-labelledby="home-quick-nav-title" data-link-block="home-quick-nav">
+  <h2 id="home-quick-nav-title" class="font-serif-jp text-lg font-bold text-shrine-ink sm:text-xl">{text.heading[lang]}</h2>
+  <ul class="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
+    {items.map(([icon, title, sub, href]) => (
+      <li>
+        <a
+          href={href}
+          class="flex h-full flex-col items-center rounded-2xl border border-shrine-gold/30 bg-white px-3 py-4 text-center transition hover:-translate-y-0.5 hover:border-shrine-vermillion hover:shadow-md"
+        >
+          <span class="text-2xl" aria-hidden="true">{icon}</span>
+          <span class="mt-1.5 break-words text-[13px] font-bold sm:text-sm text-shrine-ink">{title}</span>
+          <span class="mt-0.5 break-words text-[11px] leading-snug text-shrine-ink-soft">{sub}</span>
+        </a>
+      </li>
+    ))}
+  </ul>
+  <p class="mt-3 text-center text-xs">
+    <a href="#shinto" class="text-shrine-vermillion underline hover:text-shrine-vermillion-dark">{text.basics[lang]}</a>
+  </p>
+</section>

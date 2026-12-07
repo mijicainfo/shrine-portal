@@ -163,6 +163,23 @@ for (const dirName of ['shrines', 'guides']) {
 }
 if (stale.length) warns.push(`情報が古くなっているかもしれない（${STALE_DAYS}日超）: ${stale.length}件\n      ` + stale.slice(0, 15).join('\n      ') + (stale.length > 15 ? `\n      ほか${stale.length - 15}件` : ''));
 
+// ============ 4. ご利益タグがまとめカテゴリに入っているか ============
+// 神社の benefits タグが src/data/benefitCategories.ts のどの aliases にも無いと、トップ／一覧のカテゴリ入口から見つからない。
+{
+  const catFile = path.resolve('src/data/benefitCategories.ts');
+  if (fs.existsSync(catFile)) {
+    const mapped = new Set([...fs.readFileSync(catFile, 'utf8').matchAll(/aliases:\s*\[([^\]]*)\]/g)].flatMap((m) => [...m[1].matchAll(/'([^']+)'/g)].map((x) => x[1])));
+    const used = new Map();
+    for (const e of readAll('shrines')) {
+      const list = e.fm.match(/^benefits:\s*\n((?:[ \t]*-.*\n?)+)/m)?.[1];
+      const tags = list ? list.split('\n').map((l) => l.replace(/^\s*-\s*/, '').replace(/^["']|["']$/g, '').trim()).filter(Boolean) : [];
+      for (const t of tags) used.set(t, (used.get(t) ?? 0) + 1);
+    }
+    const missing = [...used].filter(([t]) => !mapped.has(t));
+    if (missing.length) warns.push(`ご利益タグがまとめカテゴリに入っていない（src/data/benefitCategories.ts の aliases に追加）: ${missing.map(([t, n]) => `${t}(${n})`).join('、')}`);
+  }
+}
+
 // ============ 結果 ============
 console.log(`[check-content] ページ ${pages.length} / サイト内リンク ${linkCount} 本を確認`);
 for (const w of warns.slice(0, 40)) console.log(`  ⚠ ${w}`);

@@ -2,10 +2,11 @@
 import TravelDestinations from '../../components/TravelDestinations.astro';
 import Layout from '../../layouts/Layout.astro';
 import CalendarPromo from '../../components/CalendarPromo.astro';
+import HomeQuickNav from '../../components/HomeQuickNav.astro';
+import { benefitCategories } from '../../data/benefitCategories';
 import ShrineCard from '../../components/ShrineCard.astro';
 import SeigaihaWave from '../../components/SeigaihaWave.astro';
 import { getImage } from 'astro:assets';
-import { benefitTranslationsEs } from '../../data/benefitTranslationsEs';
 import { updates } from '../../data/updates';
 import { getPublished } from '../../lib/content';
 import AmazonPicks from '../../components/AmazonPicks.astro';
@@ -73,12 +74,6 @@ const featuredPrefectures = [
   'Okinawa',
 ];
 
-const benefitCategoriesJa = [
-  '縁結び', '商売繁盛', '学業成就', '合格祈願', '厄除け', '家内安全',
-  '開運', '安産', '子授け', '交通安全', '金運', '無病息災',
-  '必勝祈願', '夫婦円満', '五穀豊穣', '海上安全', '武運長久', '芸能上達',
-];
-const benefitCategories = benefitCategoriesJa.map((b) => benefitTranslationsEs[b] ?? b);
 ---
 
 <Layout title="Shrine The Pantheon | Guía de santuarios de Japón: historia, goshuin, acceso y alojamiento">
@@ -188,81 +183,28 @@ const benefitCategories = benefitCategoriesJa.map((b) => benefitTranslationsEs[b
     <a href="/ko/" class="font-medium text-shrine-vermillion hover:underline">한국어</a>
   </div>
 
-  <CalendarPromo />
+  <HomeQuickNav />
 
-  <!-- About Shrines & Kami -->
-  <section id="shinto" class="bg-white py-16">
-    <div class="mx-auto max-w-6xl px-4 sm:px-6">
-      <div class="text-center">
-        <p class="font-script text-xl text-shrine-vermillion">Sintoísmo y Kami</p>
-        <h2 class="mt-2 font-serif-jp text-xl font-bold text-shrine-ink sm:text-2xl">Sobre los Santuarios y los Kami</h2>
-        <p class="mx-auto mt-3 max-w-2xl text-sm leading-relaxed text-shrine-ink-soft">
-          «¿Qué es exactamente un santuario?» «¿Qué son los kami?» — una introducción sencilla a los conceptos básicos de los santuarios y las deidades de Japón para quien los visita por primera vez.
-        </p>
-        <a href="/es/deities/" class="mt-3 inline-block text-sm text-shrine-vermillion underline hover:text-shrine-vermillion-dark">
-          Descubre los kami venerados en cada santuario del listado →
+  <!-- Search by Blessing -->
+  <section id="benefits" class="mx-auto max-w-6xl px-4 py-16 sm:px-6">
+    <h2 class="font-serif-jp text-xl font-bold text-shrine-ink sm:text-2xl">Buscar por Bendición</h2>
+    <div class="mt-6 flex flex-wrap gap-2.5">
+      {benefitCategories.map((cat) => (
+        <a
+          href={`/es/shrines/?benefit=${cat.id}`}
+          class="rounded-full bg-shrine-vermillion-light px-4 py-2 text-sm text-shrine-vermillion-dark transition hover:bg-shrine-vermillion hover:text-white"
+        >
+          {cat.label.es}
         </a>
-      </div>
-
-      <div class="mt-10 grid grid-cols-1 gap-8 md:grid-cols-3">
-        <div class="rounded-2xl border border-shrine-gold/20 p-6">
-          <div class="flex h-12 w-12 items-center justify-center rounded-full bg-shrine-vermillion-light text-2xl">⛩</div>
-          <h3 class="mt-4 font-serif-jp text-lg font-bold text-shrine-ink">¿Qué es un Santuario?</h3>
-          <p class="mt-2 text-sm leading-relaxed text-shrine-ink-soft">
-            Un santuario (jinja) es un lugar donde se consagra a los kami, arraigado en el sintoísmo, la fe autóctona de Japón. El camino desde la puerta torii hasta el pabellón principal se considera un tránsito del mundo cotidiano hacia el espacio sagrado del kami. Elementos naturales como montañas, bosques, cascadas y grandes rocas suelen tratarse en sí mismos como suelo sagrado, y Japón alberga decenas de miles de santuarios en todo el país.
-          </p>
-        </div>
-        <div class="rounded-2xl border border-shrine-gold/20 p-6">
-          <div class="flex h-12 w-12 items-center justify-center rounded-full bg-shrine-vermillion-light text-2xl">🌿</div>
-          <h3 class="mt-4 font-serif-jp text-lg font-bold text-shrine-ink">Yaoyorozu no Kami — Los Ocho Millones de Dioses</h3>
-          <p class="mt-2 text-sm leading-relaxed text-shrine-ink-soft">
-            El sintoísmo no gira en torno a una única deidad. Desde fuerzas naturales como el sol, las montañas, el mar y el viento, hasta dioses que velan por el cultivo del arroz, el comercio y los estudios, pasando por figuras históricas deificadas — innumerables kami (yaoyorozu no kami, «los ocho millones de dioses») han sido venerados a lo largo de la historia de Japón. Por eso las deidades y las bendiciones asociadas a cada santuario son diferentes.
-          </p>
-        </div>
-        <div class="rounded-2xl border border-shrine-gold/20 p-6">
-          <div class="flex h-12 w-12 items-center justify-center rounded-full bg-shrine-vermillion-light text-2xl">👑</div>
-          <h3 class="mt-4 font-serif-jp text-lg font-bold text-shrine-ink">Los Kami y la Familia Imperial</h3>
-          <p class="mt-2 text-sm leading-relaxed text-shrine-ink-soft">
-            En la mitología japonesa, se dice tradicionalmente que el origen de la línea imperial se remonta a Amaterasu Omikami, la diosa del sol y la deidad más venerada del sintoísmo. Aún hoy, el Emperador oficia ritos en honor a los kami en el Palacio Imperial, y es este profundo vínculo el que otorga a Ise Jingu — dedicado a Amaterasu — su estatus tan especial. El lazo entre el sintoísmo y la Casa Imperial perdura hasta el Japón actual.
-          </p>
-        </div>
-      </div>
+      ))}
+      <a
+        href="/es/shrines/"
+        class="rounded-full bg-shrine-ink px-4 py-2 text-sm text-white transition hover:bg-shrine-ink/80"
+      >
+        Ver todas las bendiciones →
+      </a>
     </div>
   </section>
-
-  <!-- Browse by Prefecture -->
-  <!-- Actualizaciones -->
-  {updateItems.length > 0 && (
-    <section id="updates" class="mx-auto max-w-6xl px-4 pt-4 sm:px-6">
-      <div class="rounded-2xl border border-shrine-gold/25 bg-white px-5 py-6 sm:px-8">
-        <h2 class="font-serif-jp text-lg font-bold text-shrine-ink sm:text-xl">Últimas Actualizaciones</h2>
-        <ul class="mt-4 divide-y divide-shrine-gold/15">
-          {updateItems.map((item) => (
-            <li class="flex flex-col gap-1 py-3 text-sm sm:flex-row sm:items-baseline sm:gap-3">
-              <span class="shrink-0 font-mono text-xs text-shrine-ink-soft sm:w-24">{item.date}</span>
-              <span class="text-shrine-ink-soft">
-                {item.kind === 'shrines' ? (
-                  <>
-                    Se añadieron{' '}
-                    {item.shrines.map((s, i) => (
-                      <>
-                        {i > 0 && ', '}
-                        <a href={s.href} class="text-shrine-vermillion hover:underline">{s.name}</a>
-                      </>
-                    ))}
-                  </>
-                ) : item.href ? (
-                  <a href={item.href} class="text-shrine-vermillion hover:underline">{item.text}</a>
-                ) : (
-                  item.text
-                )}
-              </span>
-            </li>
-          ))}
-        </ul>
-      </div>
-    </section>
-  )}
 
   <TravelDestinations />
 
@@ -288,6 +230,8 @@ const benefitCategories = benefitCategoriesJa.map((b) => benefitTranslationsEs[b
     </div>
   </section>
 
+  <CalendarPromo />
+
   <!-- Shrines of Japan -->
   <section class="bg-shrine-paper-dark py-16">
     <div class="mx-auto max-w-6xl px-4 sm:px-6">
@@ -300,33 +244,12 @@ const benefitCategories = benefitCategoriesJa.map((b) => benefitTranslationsEs[b
       </div>
       <div class="mt-8 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
         {newest.map((shrine) => (
-          <ShrineCard shrine={shrine} />
+          <ShrineCard shrine={shrine} showAffiliate={false} />
         ))}
       </div>
       <div class="mt-8 text-center">
         <a href="/es/shrines/" class="text-sm text-shrine-vermillion hover:underline">Ver todos →</a>
       </div>
-    </div>
-  </section>
-
-  <!-- Search by Blessing -->
-  <section id="benefits" class="mx-auto max-w-6xl px-4 py-16 sm:px-6">
-    <h2 class="font-serif-jp text-xl font-bold text-shrine-ink sm:text-2xl">Buscar por Bendición</h2>
-    <div class="mt-6 flex flex-wrap gap-2.5">
-      {benefitCategories.map((benefit) => (
-        <a
-          href={`/es/shrines/?q=${encodeURIComponent(benefit)}`}
-          class="rounded-full bg-shrine-vermillion-light px-4 py-2 text-sm text-shrine-vermillion-dark transition hover:bg-shrine-vermillion hover:text-white"
-        >
-          {benefit}
-        </a>
-      ))}
-      <a
-        href="/es/shrines/"
-        class="rounded-full bg-shrine-ink px-4 py-2 text-sm text-white transition hover:bg-shrine-ink/80"
-      >
-        Ver todas las bendiciones →
-      </a>
     </div>
   </section>
 
@@ -417,4 +340,77 @@ const benefitCategories = benefitCategoriesJa.map((b) => benefitTranslationsEs[b
       </div>
     </div>
   </section>
+
+  <!-- About Shrines & Kami -->
+  <section id="shinto" class="bg-white py-16">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6">
+      <div class="text-center">
+        <p class="font-script text-xl text-shrine-vermillion">Sintoísmo y Kami</p>
+        <h2 class="mt-2 font-serif-jp text-xl font-bold text-shrine-ink sm:text-2xl">Sobre los Santuarios y los Kami</h2>
+        <p class="mx-auto mt-3 max-w-2xl text-sm leading-relaxed text-shrine-ink-soft">
+          «¿Qué es exactamente un santuario?» «¿Qué son los kami?» — una introducción sencilla a los conceptos básicos de los santuarios y las deidades de Japón para quien los visita por primera vez.
+        </p>
+        <a href="/es/deities/" class="mt-3 inline-block text-sm text-shrine-vermillion underline hover:text-shrine-vermillion-dark">
+          Descubre los kami venerados en cada santuario del listado →
+        </a>
+      </div>
+
+      <div class="mt-10 grid grid-cols-1 gap-8 md:grid-cols-3">
+        <div class="rounded-2xl border border-shrine-gold/20 p-6">
+          <div class="flex h-12 w-12 items-center justify-center rounded-full bg-shrine-vermillion-light text-2xl">⛩</div>
+          <h3 class="mt-4 font-serif-jp text-lg font-bold text-shrine-ink">¿Qué es un Santuario?</h3>
+          <p class="mt-2 text-sm leading-relaxed text-shrine-ink-soft">
+            Un santuario (jinja) es un lugar donde se consagra a los kami, arraigado en el sintoísmo, la fe autóctona de Japón. El camino desde la puerta torii hasta el pabellón principal se considera un tránsito del mundo cotidiano hacia el espacio sagrado del kami. Elementos naturales como montañas, bosques, cascadas y grandes rocas suelen tratarse en sí mismos como suelo sagrado, y Japón alberga decenas de miles de santuarios en todo el país.
+          </p>
+        </div>
+        <div class="rounded-2xl border border-shrine-gold/20 p-6">
+          <div class="flex h-12 w-12 items-center justify-center rounded-full bg-shrine-vermillion-light text-2xl">🌿</div>
+          <h3 class="mt-4 font-serif-jp text-lg font-bold text-shrine-ink">Yaoyorozu no Kami — Los Ocho Millones de Dioses</h3>
+          <p class="mt-2 text-sm leading-relaxed text-shrine-ink-soft">
+            El sintoísmo no gira en torno a una única deidad. Desde fuerzas naturales como el sol, las montañas, el mar y el viento, hasta dioses que velan por el cultivo del arroz, el comercio y los estudios, pasando por figuras históricas deificadas — innumerables kami (yaoyorozu no kami, «los ocho millones de dioses») han sido venerados a lo largo de la historia de Japón. Por eso las deidades y las bendiciones asociadas a cada santuario son diferentes.
+          </p>
+        </div>
+        <div class="rounded-2xl border border-shrine-gold/20 p-6">
+          <div class="flex h-12 w-12 items-center justify-center rounded-full bg-shrine-vermillion-light text-2xl">👑</div>
+          <h3 class="mt-4 font-serif-jp text-lg font-bold text-shrine-ink">Los Kami y la Familia Imperial</h3>
+          <p class="mt-2 text-sm leading-relaxed text-shrine-ink-soft">
+            En la mitología japonesa, se dice tradicionalmente que el origen de la línea imperial se remonta a Amaterasu Omikami, la diosa del sol y la deidad más venerada del sintoísmo. Aún hoy, el Emperador oficia ritos en honor a los kami en el Palacio Imperial, y es este profundo vínculo el que otorga a Ise Jingu — dedicado a Amaterasu — su estatus tan especial. El lazo entre el sintoísmo y la Casa Imperial perdura hasta el Japón actual.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Actualizaciones -->
+  {updateItems.length > 0 && (
+    <section id="updates" class="mx-auto max-w-6xl px-4 pt-4 sm:px-6">
+      <div class="rounded-2xl border border-shrine-gold/25 bg-white px-5 py-6 sm:px-8">
+        <h2 class="font-serif-jp text-lg font-bold text-shrine-ink sm:text-xl">Últimas Actualizaciones</h2>
+        <ul class="mt-4 divide-y divide-shrine-gold/15">
+          {updateItems.map((item) => (
+            <li class="flex flex-col gap-1 py-3 text-sm sm:flex-row sm:items-baseline sm:gap-3">
+              <span class="shrink-0 font-mono text-xs text-shrine-ink-soft sm:w-24">{item.date}</span>
+              <span class="text-shrine-ink-soft">
+                {item.kind === 'shrines' ? (
+                  <>
+                    Se añadieron{' '}
+                    {item.shrines.map((s, i) => (
+                      <>
+                        {i > 0 && ', '}
+                        <a href={s.href} class="text-shrine-vermillion hover:underline">{s.name}</a>
+                      </>
+                    ))}
+                  </>
+                ) : item.href ? (
+                  <a href={item.href} class="text-shrine-vermillion hover:underline">{item.text}</a>
+                ) : (
+                  item.text
+                )}
+              </span>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  )}
 </Layout>

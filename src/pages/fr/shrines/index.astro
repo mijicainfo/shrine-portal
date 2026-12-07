@@ -2,6 +2,7 @@
 import Layout from '../../../layouts/Layout.astro';
 import ShrineCard from '../../../components/ShrineCard.astro';
 import { regions, getRegionId } from '../../../data/regions';
+import { benefitCategories } from '../../../data/benefitCategories';
 import { benefitTranslationsFr } from '../../../data/benefitTranslationsFr';
 import { getPublished } from '../../../lib/content';
 
@@ -61,12 +62,23 @@ const allDeities = [...new Set(shrines.flatMap((s) => s.data.deities ?? []))].so
     <div class="mt-4 rounded-2xl border border-shrine-gold/25 bg-white p-5">
       <div class="flex flex-wrap items-center gap-2">
         <span class="mr-1 text-sm font-bold text-shrine-ink">Filtrer par bénédiction :</span>
-        {allBenefits.map((benefit) => (
+        {benefitCategories.map((cat) => (
           <label class="flex cursor-pointer items-center gap-1.5 rounded-full border border-shrine-gold/30 px-3 py-1.5 text-xs text-shrine-ink-soft transition has-[:checked]:border-shrine-vermillion has-[:checked]:bg-shrine-vermillion-light has-[:checked]:text-shrine-vermillion-dark">
-            <input type="checkbox" name="benefit" value={benefit} class="benefit-checkbox sr-only" />
-            {benefitTranslationsFr[benefit] ?? benefit}
+            <input type="checkbox" name="benefit-category" value={cat.id} data-aliases={cat.aliases.join('|')} class="benefit-checkbox sr-only" />
+            {cat.label.fr}
           </label>
         ))}
+        <details class="mt-1 w-full text-xs text-shrine-ink-soft">
+          <summary class="cursor-pointer select-none py-1 hover:text-shrine-vermillion">Étiquettes détaillées (selon chaque sanctuaire)</summary>
+          <div class="mt-2 flex flex-wrap gap-2">
+            {allBenefits.map((benefit) => (
+              <label class="flex cursor-pointer items-center gap-1.5 rounded-full border border-shrine-gold/30 px-3 py-1.5 text-xs text-shrine-ink-soft transition has-[:checked]:border-shrine-vermillion has-[:checked]:bg-shrine-vermillion-light has-[:checked]:text-shrine-vermillion-dark">
+                <input type="checkbox" name="benefit" value={benefit} class="benefit-checkbox sr-only" />
+                {benefitTranslationsFr[benefit] ?? benefit}
+              </label>
+            ))}
+          </div>
+        </details>
       </div>
 
       <div class="mt-4 flex flex-wrap items-center gap-x-6 gap-y-3 border-t border-shrine-gold/15 pt-4">
@@ -110,7 +122,7 @@ const allDeities = [...new Set(shrines.flatMap((s) => s.data.deities ?? []))].so
           data-deities={(shrine.data.deities ?? []).join('|')}
           data-goshuin={String(shrine.data.goshuin?.available ?? false)}
         >
-          <ShrineCard shrine={shrine} />
+          <ShrineCard shrine={shrine} showAffiliate={false} />
         </div>
       ))}
     </div>
@@ -152,6 +164,9 @@ const allDeities = [...new Set(shrines.flatMap((s) => s.data.deities ?? []))].so
 
   if (params.get('q')) searchInput.value = params.get('q') ?? '';
   if (params.get('pref')) prefSelect.value = params.get('pref') ?? '';
+  const benefitParam = params.get('benefit');
+  if (benefitParam) benefitCheckboxes.filter((cb) => cb.value === benefitParam).forEach((cb) => (cb.checked = true));
+  if (params.get('goshuin') === '1') goshuinOnly.checked = true;
 
   function setRegion(regionId: string) {
     selectedRegion = selectedRegion === regionId ? '' : regionId;
@@ -167,7 +182,8 @@ const allDeities = [...new Set(shrines.flatMap((s) => s.data.deities ?? []))].so
 
     const query = searchInput.value.trim().toLowerCase();
     const pref = prefSelect.value;
-    const selectedBenefits = benefitCheckboxes.filter((cb) => cb.checked).map((cb) => cb.value);
+    // まとめカテゴリは data-aliases（神社側の元のタグ）に展開し、細かいタグはそのまま使う
+    const selectedBenefits = benefitCheckboxes.filter((cb) => cb.checked).flatMap((cb) => (cb.dataset.aliases ? cb.dataset.aliases.split('|') : [cb.value]));
     const requireGoshuin = goshuinOnly.checked;
     const deity = deitySelect.value;
 

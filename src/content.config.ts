@@ -21,6 +21,17 @@ const shrineSchema = ({ image }: { image: () => z.ZodType<any> }) => z.object({
   hours: z.string().optional(),
   access: z.string().optional(),
   parking: z.string().optional(),
+  // 参拝の実用情報（詳細ページの「参拝の目安」カード）。確認できた項目だけ書く。未確認は書かない、
+  // または値を "[要確認]" にする（推測で値を入れない）。何も書かなければカードは出ない。
+  visit: z
+    .object({
+      duration: z.string().optional(), // 参拝にかかる目安の時間
+      walkFromStation: z.string().optional(), // 最寄駅からの徒歩
+      barrierFree: z.string().optional(), // 階段・バリアフリー
+      crowded: z.string().optional(), // 混雑しやすい時期
+      cautions: z.string().optional(), // 参拝時の注意
+    })
+    .optional(),
   goshuin: z
     .object({
       available: z.boolean(),

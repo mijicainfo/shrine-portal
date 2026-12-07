@@ -2,10 +2,11 @@
 import TravelDestinations from '../../components/TravelDestinations.astro';
 import Layout from '../../layouts/Layout.astro';
 import CalendarPromo from '../../components/CalendarPromo.astro';
+import HomeQuickNav from '../../components/HomeQuickNav.astro';
+import { benefitCategories } from '../../data/benefitCategories';
 import ShrineCard from '../../components/ShrineCard.astro';
 import SeigaihaWave from '../../components/SeigaihaWave.astro';
 import { getImage } from 'astro:assets';
-import { benefitTranslationsZh } from '../../data/benefitTranslationsZh';
 import { updates } from '../../data/updates';
 import { getPublished } from '../../lib/content';
 import AmazonPicks from '../../components/AmazonPicks.astro';
@@ -73,12 +74,6 @@ const featuredPrefectures = [
   '沖縄県',
 ];
 
-const benefitCategoriesJa = [
-  '縁結び', '商売繁盛', '学業成就', '合格祈願', '厄除け', '家内安全',
-  '開運', '安産', '子授け', '交通安全', '金運', '無病息災',
-  '必勝祈願', '夫婦円満', '五穀豊穣', '海上安全', '武運長久', '芸能上達',
-];
-const benefitCategories = benefitCategoriesJa.map((b) => benefitTranslationsZh[b] ?? b);
 ---
 
 <Layout title="神社 The Pantheon｜日本神社導覽：由緒、御朱印、交通與周邊住宿">
@@ -188,81 +183,28 @@ const benefitCategories = benefitCategoriesJa.map((b) => benefitTranslationsZh[b
     <a href="/ko/" class="font-medium text-shrine-vermillion hover:underline">한국어</a>
   </div>
 
-  <CalendarPromo />
+  <HomeQuickNav />
 
-  <!-- About Shrines & Kami -->
-  <section id="shinto" class="bg-white py-16">
-    <div class="mx-auto max-w-6xl px-4 sm:px-6">
-      <div class="text-center">
-        <p class="font-script text-xl text-shrine-vermillion">Shinto &amp; Kami</p>
-        <h2 class="mt-2 font-serif-jp text-xl font-bold text-shrine-ink sm:text-2xl">關於神社與神明</h2>
-        <p class="mx-auto mt-3 max-w-2xl text-sm leading-relaxed text-shrine-ink-soft">
-          「神社究竟是什麼？」「神明又是什麼樣的存在？」——為初次造訪的旅人，溫和地介紹日本神社與神祇的基礎知識。
-        </p>
-        <a href="/zh/deities/" class="mt-3 inline-block text-sm text-shrine-vermillion underline hover:text-shrine-vermillion-dark">
-          查看各神社所供奉的神明 →
+  <!-- Search by Blessing -->
+  <section id="benefits" class="mx-auto max-w-6xl px-4 py-16 sm:px-6">
+    <h2 class="font-serif-jp text-xl font-bold text-shrine-ink sm:text-2xl">依御利益搜尋</h2>
+    <div class="mt-6 flex flex-wrap gap-2.5">
+      {benefitCategories.map((cat) => (
+        <a
+          href={`/zh/shrines/?benefit=${cat.id}`}
+          class="rounded-full bg-shrine-vermillion-light px-4 py-2 text-sm text-shrine-vermillion-dark transition hover:bg-shrine-vermillion hover:text-white"
+        >
+          {cat.label.zh}
         </a>
-      </div>
-
-      <div class="mt-10 grid grid-cols-1 gap-8 md:grid-cols-3">
-        <div class="rounded-2xl border border-shrine-gold/20 p-6">
-          <div class="flex h-12 w-12 items-center justify-center rounded-full bg-shrine-vermillion-light text-2xl">⛩</div>
-          <h3 class="mt-4 font-serif-jp text-lg font-bold text-shrine-ink">神社是什麼？</h3>
-          <p class="mt-2 text-sm leading-relaxed text-shrine-ink-soft">
-            神社是根植於日本本土信仰「神道」、供奉神明的場所。從鳥居到本殿的參道，被視為由俗世通往神明神聖空間的一段路程。山岳、森林、瀑布、巨石等自然景觀也常被視為神聖之地，日本全國的神社數以萬計。
-          </p>
-        </div>
-        <div class="rounded-2xl border border-shrine-gold/20 p-6">
-          <div class="flex h-12 w-12 items-center justify-center rounded-full bg-shrine-vermillion-light text-2xl">🌿</div>
-          <h3 class="mt-4 font-serif-jp text-lg font-bold text-shrine-ink">八百萬神明——數不清的眾神</h3>
-          <p class="mt-2 text-sm leading-relaxed text-shrine-ink-soft">
-            神道信仰並非以單一神明為中心。從太陽、山岳、海洋、風等自然力量，到掌管稻作、生意與學問的神明，乃至被奉為神明的歷史人物——日本歷史上信仰著數不清的神明（八百萬神明）。因此每座神社所供奉的神明與所祈求的御利益也各不相同。
-          </p>
-        </div>
-        <div class="rounded-2xl border border-shrine-gold/20 p-6">
-          <div class="flex h-12 w-12 items-center justify-center rounded-full bg-shrine-vermillion-light text-2xl">👑</div>
-          <h3 class="mt-4 font-serif-jp text-lg font-bold text-shrine-ink">神明與皇室的淵源</h3>
-          <p class="mt-2 text-sm leading-relaxed text-shrine-ink-soft">
-            在日本神話中，皇室的起源可追溯至太陽神天照大御神（あまてらすおおみかみ），神道信仰中最崇高的神明。歷代天皇至今仍在宮中親自執行祭祀神明的儀式，而供奉天照大御神的伊勢神宮之所以地位特殊，正是源於這層深厚的淵源。神道與皇室之間的連結，至今仍延續於現代日本社會之中。
-          </p>
-        </div>
-      </div>
+      ))}
+      <a
+        href="/zh/shrines/"
+        class="rounded-full bg-shrine-ink px-4 py-2 text-sm text-white transition hover:bg-shrine-ink/80"
+      >
+        查看所有御利益 →
+      </a>
     </div>
   </section>
-
-  <!-- Browse by Prefecture -->
-  <!-- 更新資訊 -->
-  {updateItems.length > 0 && (
-    <section id="updates" class="mx-auto max-w-6xl px-4 pt-4 sm:px-6">
-      <div class="rounded-2xl border border-shrine-gold/25 bg-white px-5 py-6 sm:px-8">
-        <h2 class="font-serif-jp text-lg font-bold text-shrine-ink sm:text-xl">最新更新</h2>
-        <ul class="mt-4 divide-y divide-shrine-gold/15">
-          {updateItems.map((item) => (
-            <li class="flex flex-col gap-1 py-3 text-sm sm:flex-row sm:items-baseline sm:gap-3">
-              <span class="shrink-0 font-mono text-xs text-shrine-ink-soft sm:w-24">{item.date}</span>
-              <span class="text-shrine-ink-soft">
-                {item.kind === 'shrines' ? (
-                  <>
-                    新增了{' '}
-                    {item.shrines.map((s, i) => (
-                      <>
-                        {i > 0 && '、'}
-                        <a href={s.href} class="text-shrine-vermillion hover:underline">{s.name}</a>
-                      </>
-                    ))}
-                  </>
-                ) : item.href ? (
-                  <a href={item.href} class="text-shrine-vermillion hover:underline">{item.text}</a>
-                ) : (
-                  item.text
-                )}
-              </span>
-            </li>
-          ))}
-        </ul>
-      </div>
-    </section>
-  )}
 
   <TravelDestinations />
 
@@ -288,6 +230,8 @@ const benefitCategories = benefitCategoriesJa.map((b) => benefitTranslationsZh[b
     </div>
   </section>
 
+  <CalendarPromo />
+
   <!-- Shrines of Japan -->
   <section class="bg-shrine-paper-dark py-16">
     <div class="mx-auto max-w-6xl px-4 sm:px-6">
@@ -300,33 +244,12 @@ const benefitCategories = benefitCategoriesJa.map((b) => benefitTranslationsZh[b
       </div>
       <div class="mt-8 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
         {newest.map((shrine) => (
-          <ShrineCard shrine={shrine} />
+          <ShrineCard shrine={shrine} showAffiliate={false} />
         ))}
       </div>
       <div class="mt-8 text-center">
         <a href="/zh/shrines/" class="text-sm text-shrine-vermillion hover:underline">查看全部 →</a>
       </div>
-    </div>
-  </section>
-
-  <!-- Search by Blessing -->
-  <section id="benefits" class="mx-auto max-w-6xl px-4 py-16 sm:px-6">
-    <h2 class="font-serif-jp text-xl font-bold text-shrine-ink sm:text-2xl">依御利益搜尋</h2>
-    <div class="mt-6 flex flex-wrap gap-2.5">
-      {benefitCategories.map((benefit) => (
-        <a
-          href={`/zh/shrines/?q=${encodeURIComponent(benefit)}`}
-          class="rounded-full bg-shrine-vermillion-light px-4 py-2 text-sm text-shrine-vermillion-dark transition hover:bg-shrine-vermillion hover:text-white"
-        >
-          {benefit}
-        </a>
-      ))}
-      <a
-        href="/zh/shrines/"
-        class="rounded-full bg-shrine-ink px-4 py-2 text-sm text-white transition hover:bg-shrine-ink/80"
-      >
-        查看所有御利益 →
-      </a>
     </div>
   </section>
 
@@ -417,4 +340,77 @@ const benefitCategories = benefitCategoriesJa.map((b) => benefitTranslationsZh[b
       </div>
     </div>
   </section>
+
+  <!-- About Shrines & Kami -->
+  <section id="shinto" class="bg-white py-16">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6">
+      <div class="text-center">
+        <p class="font-script text-xl text-shrine-vermillion">Shinto &amp; Kami</p>
+        <h2 class="mt-2 font-serif-jp text-xl font-bold text-shrine-ink sm:text-2xl">關於神社與神明</h2>
+        <p class="mx-auto mt-3 max-w-2xl text-sm leading-relaxed text-shrine-ink-soft">
+          「神社究竟是什麼？」「神明又是什麼樣的存在？」——為初次造訪的旅人，溫和地介紹日本神社與神祇的基礎知識。
+        </p>
+        <a href="/zh/deities/" class="mt-3 inline-block text-sm text-shrine-vermillion underline hover:text-shrine-vermillion-dark">
+          查看各神社所供奉的神明 →
+        </a>
+      </div>
+
+      <div class="mt-10 grid grid-cols-1 gap-8 md:grid-cols-3">
+        <div class="rounded-2xl border border-shrine-gold/20 p-6">
+          <div class="flex h-12 w-12 items-center justify-center rounded-full bg-shrine-vermillion-light text-2xl">⛩</div>
+          <h3 class="mt-4 font-serif-jp text-lg font-bold text-shrine-ink">神社是什麼？</h3>
+          <p class="mt-2 text-sm leading-relaxed text-shrine-ink-soft">
+            神社是根植於日本本土信仰「神道」、供奉神明的場所。從鳥居到本殿的參道，被視為由俗世通往神明神聖空間的一段路程。山岳、森林、瀑布、巨石等自然景觀也常被視為神聖之地，日本全國的神社數以萬計。
+          </p>
+        </div>
+        <div class="rounded-2xl border border-shrine-gold/20 p-6">
+          <div class="flex h-12 w-12 items-center justify-center rounded-full bg-shrine-vermillion-light text-2xl">🌿</div>
+          <h3 class="mt-4 font-serif-jp text-lg font-bold text-shrine-ink">八百萬神明——數不清的眾神</h3>
+          <p class="mt-2 text-sm leading-relaxed text-shrine-ink-soft">
+            神道信仰並非以單一神明為中心。從太陽、山岳、海洋、風等自然力量，到掌管稻作、生意與學問的神明，乃至被奉為神明的歷史人物——日本歷史上信仰著數不清的神明（八百萬神明）。因此每座神社所供奉的神明與所祈求的御利益也各不相同。
+          </p>
+        </div>
+        <div class="rounded-2xl border border-shrine-gold/20 p-6">
+          <div class="flex h-12 w-12 items-center justify-center rounded-full bg-shrine-vermillion-light text-2xl">👑</div>
+          <h3 class="mt-4 font-serif-jp text-lg font-bold text-shrine-ink">神明與皇室的淵源</h3>
+          <p class="mt-2 text-sm leading-relaxed text-shrine-ink-soft">
+            在日本神話中，皇室的起源可追溯至太陽神天照大御神（あまてらすおおみかみ），神道信仰中最崇高的神明。歷代天皇至今仍在宮中親自執行祭祀神明的儀式，而供奉天照大御神的伊勢神宮之所以地位特殊，正是源於這層深厚的淵源。神道與皇室之間的連結，至今仍延續於現代日本社會之中。
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 更新資訊 -->
+  {updateItems.length > 0 && (
+    <section id="updates" class="mx-auto max-w-6xl px-4 pt-4 sm:px-6">
+      <div class="rounded-2xl border border-shrine-gold/25 bg-white px-5 py-6 sm:px-8">
+        <h2 class="font-serif-jp text-lg font-bold text-shrine-ink sm:text-xl">最新更新</h2>
+        <ul class="mt-4 divide-y divide-shrine-gold/15">
+          {updateItems.map((item) => (
+            <li class="flex flex-col gap-1 py-3 text-sm sm:flex-row sm:items-baseline sm:gap-3">
+              <span class="shrink-0 font-mono text-xs text-shrine-ink-soft sm:w-24">{item.date}</span>
+              <span class="text-shrine-ink-soft">
+                {item.kind === 'shrines' ? (
+                  <>
+                    新增了{' '}
+                    {item.shrines.map((s, i) => (
+                      <>
+                        {i > 0 && '、'}
+                        <a href={s.href} class="text-shrine-vermillion hover:underline">{s.name}</a>
+                      </>
+                    ))}
+                  </>
+                ) : item.href ? (
+                  <a href={item.href} class="text-shrine-vermillion hover:underline">{item.text}</a>
+                ) : (
+                  item.text
+                )}
+              </span>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  )}
 </Layout>

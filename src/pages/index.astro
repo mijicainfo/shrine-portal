@@ -2,6 +2,8 @@
 import TravelDestinations from '../components/TravelDestinations.astro';
 import Layout from '../layouts/Layout.astro';
 import CalendarPromo from '../components/CalendarPromo.astro';
+import HomeQuickNav from '../components/HomeQuickNav.astro';
+import { benefitCategories } from '../data/benefitCategories';
 import ShrineCard from '../components/ShrineCard.astro';
 import SeigaihaWave from '../components/SeigaihaWave.astro';
 import { getImage } from 'astro:assets';
@@ -71,26 +73,6 @@ const featuredPrefectures = [
   '沖縄県',
 ];
 
-const benefitCategories = [
-  '縁結び',
-  '商売繁盛',
-  '学業成就',
-  '合格祈願',
-  '厄除け',
-  '家内安全',
-  '開運',
-  '安産',
-  '子授け',
-  '交通安全',
-  '金運',
-  '無病息災',
-  '必勝祈願',
-  '夫婦円満',
-  '五穀豊穣',
-  '海上安全',
-  '武運長久',
-  '芸能上達',
-];
 ---
 
 <Layout title="神社 The Pantheon｜日本の神社ガイド：由緒・御朱印・アクセス・周辺宿泊">
@@ -200,80 +182,28 @@ const benefitCategories = [
     <a href="/ko/" class="font-medium text-shrine-vermillion hover:underline">한국어</a>
   </div>
 
-  <CalendarPromo />
+  <HomeQuickNav />
 
-  <!-- 神社と神様について -->
-  <section id="shinto" class="bg-white py-16">
-    <div class="mx-auto max-w-6xl px-4 sm:px-6">
-      <div class="text-center">
-        <p class="font-script text-xl text-shrine-vermillion">Shinto &amp; Kami</p>
-        <h2 class="mt-2 font-serif-jp text-xl font-bold text-shrine-ink sm:text-2xl">神社と神様について</h2>
-        <p class="mx-auto mt-3 max-w-2xl text-sm leading-relaxed text-shrine-ink-soft">
-          「神社ってそもそも何だろう？」「神様ってどんな存在？」——神社めぐりがはじめての方に向けて、日本の神社と神様の基本をご紹介します。
-        </p>
-        <a href="/deities/" class="mt-3 inline-block text-sm text-shrine-vermillion underline hover:text-shrine-vermillion-dark">
-          掲載神社の御祭神を詳しく見る →
+  <!-- ご利益から探す -->
+  <section id="benefits" class="mx-auto max-w-6xl px-4 py-16 sm:px-6">
+    <h2 class="font-serif-jp text-xl font-bold text-shrine-ink sm:text-2xl">ご利益から探す</h2>
+    <div class="mt-6 flex flex-wrap gap-2.5">
+      {benefitCategories.map((cat) => (
+        <a
+          href={`/shrines/?benefit=${cat.id}`}
+          class="rounded-full bg-shrine-vermillion-light px-4 py-2 text-sm text-shrine-vermillion-dark transition hover:bg-shrine-vermillion hover:text-white"
+        >
+          {cat.label.ja}
         </a>
-      </div>
-
-      <div class="mt-10 grid grid-cols-1 gap-8 md:grid-cols-3">
-        <div class="rounded-2xl border border-shrine-gold/20 p-6">
-          <div class="flex h-12 w-12 items-center justify-center rounded-full bg-shrine-vermillion-light text-2xl">⛩</div>
-          <h3 class="mt-4 font-serif-jp text-lg font-bold text-shrine-ink">神社とは</h3>
-          <p class="mt-2 text-sm leading-relaxed text-shrine-ink-soft">
-            神社は、日本古来の信仰である神道（しんとう）にもとづき、神様をお祀りする場所です。鳥居から社殿へと続く参道は、日常の世界から神様のいらっしゃる神聖な空間へと入っていく道とされています。山や森、滝、巨石など自然そのものが神域とされていることも多く、全国には数万社ともいわれる神社があります。
-          </p>
-        </div>
-        <div class="rounded-2xl border border-shrine-gold/20 p-6">
-          <div class="flex h-12 w-12 items-center justify-center rounded-full bg-shrine-vermillion-light text-2xl">🌿</div>
-          <h3 class="mt-4 font-serif-jp text-lg font-bold text-shrine-ink">八百万の神（やおよろずのかみ）</h3>
-          <p class="mt-2 text-sm leading-relaxed text-shrine-ink-soft">
-            日本の神道では、たったひとつの神様だけを信仰するのではなく、太陽や山、海、風といった自然そのものから、稲作・商売・学問などをつかさどる神様、さらには歴史上の人物まで、数えきれないほど多くの神様（八百万の神）が信仰されてきました。神社によってお祀りされている神様やご利益が異なるのはこのためです。
-          </p>
-        </div>
-        <div class="rounded-2xl border border-shrine-gold/20 p-6">
-          <div class="flex h-12 w-12 items-center justify-center rounded-full bg-shrine-vermillion-light text-2xl">👑</div>
-          <h3 class="mt-4 font-serif-jp text-lg font-bold text-shrine-ink">神様と皇室のつながり</h3>
-          <p class="mt-2 text-sm leading-relaxed text-shrine-ink-soft">
-            日本の神話では、皇室の起源は太陽の神様である天照大御神（あまてらすおおみかみ）に遡るとされています。歴代の天皇は今も宮中で神々を祀る祭祀を執り行っており、天照大御神をお祀りする伊勢神宮が特別な存在とされているのも、この深いつながりゆえのことです。神道と皇室は、現代の日本にも脈々と受け継がれています。
-          </p>
-        </div>
-      </div>
+      ))}
+      <a
+        href="/shrines/"
+        class="rounded-full bg-shrine-ink px-4 py-2 text-sm text-white transition hover:bg-shrine-ink/80"
+      >
+        すべてのご利益を見る →
+      </a>
     </div>
   </section>
-
-  <!-- 更新情報 -->
-  {updateItems.length > 0 && (
-    <section id="updates" class="mx-auto max-w-6xl px-4 pt-4 sm:px-6">
-      <div class="rounded-2xl border border-shrine-gold/25 bg-white px-5 py-6 sm:px-8">
-        <h2 class="font-serif-jp text-lg font-bold text-shrine-ink sm:text-xl">更新情報</h2>
-        <ul class="mt-4 divide-y divide-shrine-gold/15">
-          {updateItems.map((item) => (
-            <li class="flex flex-col gap-1 py-3 text-sm sm:flex-row sm:items-baseline sm:gap-3">
-              <span class="shrink-0 font-mono text-xs text-shrine-ink-soft sm:w-24">{item.date}</span>
-              <span class="text-shrine-ink-soft">
-                {item.kind === 'shrines' ? (
-                  <>
-                    {item.shrines.map((s, i) => (
-                      <>
-                        {i > 0 && '、'}
-                        <a href={s.href} class="text-shrine-vermillion hover:underline">{s.name}</a>
-                      </>
-                    ))}
-                    　を追加しました
-                  </>
-                ) : item.href ? (
-                  <a href={item.href} class="text-shrine-vermillion hover:underline">{item.text}</a>
-                ) : (
-                  item.text
-                )}
-              </span>
-            </li>
-          ))}
-        </ul>
-      </div>
-    </section>
-  )}
 
   <!-- 都道府県から探す -->
   <TravelDestinations />
@@ -299,6 +229,8 @@ const benefitCategories = [
     </div>
   </section>
 
+  <CalendarPromo />
+
   <!-- 新着神社 -->
   <section class="bg-shrine-paper-dark py-16">
     <div class="mx-auto max-w-6xl px-4 sm:px-6">
@@ -311,33 +243,12 @@ const benefitCategories = [
       </div>
       <div class="mt-8 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
         {newest.map((shrine) => (
-          <ShrineCard shrine={shrine} />
+          <ShrineCard shrine={shrine} showAffiliate={false} />
         ))}
       </div>
       <div class="mt-8 text-center">
         <a href="/shrines/" class="text-sm text-shrine-vermillion hover:underline">一覧を見る →</a>
       </div>
-    </div>
-  </section>
-
-  <!-- ご利益から探す -->
-  <section id="benefits" class="mx-auto max-w-6xl px-4 py-16 sm:px-6">
-    <h2 class="font-serif-jp text-xl font-bold text-shrine-ink sm:text-2xl">ご利益から探す</h2>
-    <div class="mt-6 flex flex-wrap gap-2.5">
-      {benefitCategories.map((benefit) => (
-        <a
-          href={`/shrines/?q=${encodeURIComponent(benefit)}`}
-          class="rounded-full bg-shrine-vermillion-light px-4 py-2 text-sm text-shrine-vermillion-dark transition hover:bg-shrine-vermillion hover:text-white"
-        >
-          {benefit}
-        </a>
-      ))}
-      <a
-        href="/shrines/"
-        class="rounded-full bg-shrine-ink px-4 py-2 text-sm text-white transition hover:bg-shrine-ink/80"
-      >
-        すべてのご利益を見る →
-      </a>
     </div>
   </section>
 
@@ -428,4 +339,77 @@ const benefitCategories = [
       </div>
     </div>
   </section>
+
+  <!-- 神社と神様について -->
+  <section id="shinto" class="bg-white py-16">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6">
+      <div class="text-center">
+        <p class="font-script text-xl text-shrine-vermillion">Shinto &amp; Kami</p>
+        <h2 class="mt-2 font-serif-jp text-xl font-bold text-shrine-ink sm:text-2xl">神社と神様について</h2>
+        <p class="mx-auto mt-3 max-w-2xl text-sm leading-relaxed text-shrine-ink-soft">
+          「神社ってそもそも何だろう？」「神様ってどんな存在？」——神社めぐりがはじめての方に向けて、日本の神社と神様の基本をご紹介します。
+        </p>
+        <a href="/deities/" class="mt-3 inline-block text-sm text-shrine-vermillion underline hover:text-shrine-vermillion-dark">
+          掲載神社の御祭神を詳しく見る →
+        </a>
+      </div>
+
+      <div class="mt-10 grid grid-cols-1 gap-8 md:grid-cols-3">
+        <div class="rounded-2xl border border-shrine-gold/20 p-6">
+          <div class="flex h-12 w-12 items-center justify-center rounded-full bg-shrine-vermillion-light text-2xl">⛩</div>
+          <h3 class="mt-4 font-serif-jp text-lg font-bold text-shrine-ink">神社とは</h3>
+          <p class="mt-2 text-sm leading-relaxed text-shrine-ink-soft">
+            神社は、日本古来の信仰である神道（しんとう）にもとづき、神様をお祀りする場所です。鳥居から社殿へと続く参道は、日常の世界から神様のいらっしゃる神聖な空間へと入っていく道とされています。山や森、滝、巨石など自然そのものが神域とされていることも多く、全国には数万社ともいわれる神社があります。
+          </p>
+        </div>
+        <div class="rounded-2xl border border-shrine-gold/20 p-6">
+          <div class="flex h-12 w-12 items-center justify-center rounded-full bg-shrine-vermillion-light text-2xl">🌿</div>
+          <h3 class="mt-4 font-serif-jp text-lg font-bold text-shrine-ink">八百万の神（やおよろずのかみ）</h3>
+          <p class="mt-2 text-sm leading-relaxed text-shrine-ink-soft">
+            日本の神道では、たったひとつの神様だけを信仰するのではなく、太陽や山、海、風といった自然そのものから、稲作・商売・学問などをつかさどる神様、さらには歴史上の人物まで、数えきれないほど多くの神様（八百万の神）が信仰されてきました。神社によってお祀りされている神様やご利益が異なるのはこのためです。
+          </p>
+        </div>
+        <div class="rounded-2xl border border-shrine-gold/20 p-6">
+          <div class="flex h-12 w-12 items-center justify-center rounded-full bg-shrine-vermillion-light text-2xl">👑</div>
+          <h3 class="mt-4 font-serif-jp text-lg font-bold text-shrine-ink">神様と皇室のつながり</h3>
+          <p class="mt-2 text-sm leading-relaxed text-shrine-ink-soft">
+            日本の神話では、皇室の起源は太陽の神様である天照大御神（あまてらすおおみかみ）に遡るとされています。歴代の天皇は今も宮中で神々を祀る祭祀を執り行っており、天照大御神をお祀りする伊勢神宮が特別な存在とされているのも、この深いつながりゆえのことです。神道と皇室は、現代の日本にも脈々と受け継がれています。
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 更新情報 -->
+  {updateItems.length > 0 && (
+    <section id="updates" class="mx-auto max-w-6xl px-4 pt-4 sm:px-6">
+      <div class="rounded-2xl border border-shrine-gold/25 bg-white px-5 py-6 sm:px-8">
+        <h2 class="font-serif-jp text-lg font-bold text-shrine-ink sm:text-xl">更新情報</h2>
+        <ul class="mt-4 divide-y divide-shrine-gold/15">
+          {updateItems.map((item) => (
+            <li class="flex flex-col gap-1 py-3 text-sm sm:flex-row sm:items-baseline sm:gap-3">
+              <span class="shrink-0 font-mono text-xs text-shrine-ink-soft sm:w-24">{item.date}</span>
+              <span class="text-shrine-ink-soft">
+                {item.kind === 'shrines' ? (
+                  <>
+                    {item.shrines.map((s, i) => (
+                      <>
+                        {i > 0 && '、'}
+                        <a href={s.href} class="text-shrine-vermillion hover:underline">{s.name}</a>
+                      </>
+                    ))}
+                    　を追加しました
+                  </>
+                ) : item.href ? (
+                  <a href={item.href} class="text-shrine-vermillion hover:underline">{item.text}</a>
+                ) : (
+                  item.text
+                )}
+              </span>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  )}
 </Layout>

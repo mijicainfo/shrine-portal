@@ -15,9 +15,15 @@ import { cardText, prepKeywords } from '../data/monetization';
 
 interface Props {
   shrine: CollectionEntry<'shrines' | 'shrinesEn' | 'shrinesZh' | 'shrinesEs' | 'shrinesFr' | 'shrinesKo'>;
+  /**
+   * カード下部の宿泊・御朱印帳(PR)リンクを出すか。既定は true（旅行先ページ・特集記事・関連神社などの従来どおり）。
+   * 神社を見比べている段階の一覧（/shrines/ とトップの神社一覧）では false にして、広告を毎枚くり返さない。
+   * 宿泊・物販の導線は、神社の詳細ページ（参拝準備・周辺宿泊）に置く。
+   */
+  showAffiliate?: boolean;
 }
 
-const { shrine } = Astro.props;
+const { shrine, showAffiliate = true } = Astro.props;
 const { id, data } = shrine;
 const tags = [...(data.benefits ?? [])].slice(0, 3);
 
@@ -37,10 +43,10 @@ const translateBenefit = (tag: string) => benefitTranslationsByLang[lang]?.[tag]
 
 const locationSeparator: Record<Lang, string> = { ja: '・', en: ', ', zh: '、', es: ', ', fr: ', ', ko: '・' };
 
-// 一覧から直接、宿泊・御朱印帳へ（日本語版は楽天トラベル、それ以外はBooking.com）
-const trip = await getTripTargetForShrine(id, lang);
+// 一覧から直接、宿泊・御朱印帳へ（日本語版は楽天トラベル、それ以外はBooking.com）。showAffiliate=false のときは不要なので計算しない
+const trip = showAffiliate ? await getTripTargetForShrine(id, lang) : undefined;
 const accommodationInput = { city: data.city, prefecture: data.prefecture, bookingCity: data.bookingCity, bookingPrefecture: data.bookingPrefecture, trip };
-const hotelUrl = lang === 'ja'
+const hotelUrl = !showAffiliate ? '' : lang === 'ja'
   ? buildAccommodationRakutenUrl(data.name, accommodationInput)
   : buildAccommodationBookingUrl(lang, accommodationInput);
 const goshuinUrl = buildAmazonSearchUrl(prepKeywords.goshuincho, lang);
@@ -82,9 +88,11 @@ const goshuinUrl = buildAmazonSearchUrl(prepKeywords.goshuincho, lang);
     )}
   </div>
 </a>
+  {showAffiliate && (
   <div class="relative z-10 flex flex-wrap items-center gap-2 border-t border-shrine-gold/15 px-5 py-3 text-xs">
     <span class="rounded bg-shrine-paper-dark px-1.5 py-0.5 text-[10px] font-bold text-shrine-ink-soft">{cardText.pr}</span>
     <a href={hotelUrl} target="_blank" rel="noopener noreferrer sponsored" class="text-shrine-vermillion hover:underline">🏨 {cardText.hotel[lang]}</a>
     <a href={goshuinUrl} target="_blank" rel="nofollow sponsored noopener" class="text-shrine-vermillion hover:underline">📕 {cardText.goshuincho[lang]}</a>
   </div>
+  )}
 </div>
