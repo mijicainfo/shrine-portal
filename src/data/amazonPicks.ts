@@ -261,6 +261,8 @@ export const amazonPickSets: Record<string, AmazonPickSet> = {
   'guide:mujin-jinja-9sen': guideSetFor([pick.guidebook, pick.goshuincho, pick.goshuinFile]),
   'guide:rekishijinbutsu-10sen': guideSetFor([pick.historybook, pick.guidebook, pick.goshuincho]),
   'guide:goshuin-course-asakusa': guideSetFor([pick.goshuincho, pick.goshuinFile, pick.guidebook]),
+  'guide:goshuin-course-ueno-nezu': guideSetFor([pick.goshuincho, pick.goshuinFile, pick.guidebook]),
+  'guide:goshuin-course-minato': guideSetFor([pick.goshuincho, pick.goshuinFile, pick.guidebook]),
   'guide:goukaku-kigan-jinja': guideSetFor([pick.omamoriCase, pick.goshuincho, pick.guidebook]),
   'guide:shirohebi-jinja': guideSetFor([pick.guidebook, pick.goshuincho, pick.omamoriCase]),
   'guide:hitsujidoshi-2027': guideSetFor([pick.guidebook, pick.goshuincho, pick.omamoriCase]),
