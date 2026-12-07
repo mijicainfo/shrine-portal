@@ -42,7 +42,7 @@ const photos = [
   ...data.gallery.map((g, i) => ({ image: g.image, alt: `${data.name} ${i + 2}`, credit: g.credit })),
 ];
 
-const description = buildShrineDescription(data, 'ja');
+const description = data.seoDescription ?? buildShrineDescription(data, 'ja');
 const canonicalUrl = new URL(Astro.url.pathname, Astro.site).toString();
 const resolvedImage = data.image ? await getImage({ src: data.image, width: 1600, height: 800 }) : undefined;
 const imageUrl = resolvedImage ? new URL(resolvedImage.src, Astro.site).toString() : undefined;
@@ -60,7 +60,7 @@ const structuredData = buildShrineStructuredData({
 const faqStructuredData = data.faq.length > 0 ? buildFaqStructuredData(data.faq) : undefined;
 ---
 
-<Layout title={`${data.name}｜御朱印・アクセス・ご利益`} description={description} image={imageUrl}>
+<Layout title={data.seoTitle ?? `${data.name}｜御朱印・アクセス・ご利益`} description={description} image={imageUrl}>
   <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />
   {faqStructuredData && <script type="application/ld+json" set:html={JSON.stringify(faqStructuredData)} />}
   <!-- Hero -->

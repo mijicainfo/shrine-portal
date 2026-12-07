@@ -39,6 +39,9 @@ const shrineSchema = ({ image }: { image: () => z.ZodType<any> }) => z.object({
       fee: z.string().optional(),
     })
     .optional(),
+  // 検索結果に出るタイトル・説明文を、その神社だけ個別に指定したいときに書く（日本語版のみ使用。未指定なら自動生成）。
+  seoTitle: z.string().optional(),
+  seoDescription: z.string().optional(),
   officialUrl: z.string().optional(),
   twitterHandle: z.string().optional(),
   themeColor: z.enum(['vermillion', 'indigo', 'gold']).default('vermillion'),
