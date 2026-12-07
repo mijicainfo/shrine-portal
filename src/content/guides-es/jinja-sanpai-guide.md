@@ -56,8 +56,14 @@ En el "temizuya" (pabellón de purificación), situado a lo largo del sando, se 
 Los pasos que el Santuario de Ise (Jingu) indica oficialmente son estos cinco.
 
 <figure class="not-prose my-8">
-<img src="/images/guides/sanpai-guide/temizu.svg" alt="Ilustración del temizu (purificación) en cinco pictogramas" width="960" height="250" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25" />
-<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">Los cinco pasos del temizu (según la guía de Ise Jingu)</figcaption>
+<div class="grid grid-cols-2 gap-3 sm:grid-cols-3">
+<img src="/images/guides/sanpai-guide/temizu-1.webp" alt="1. Tomar agua con el cazo en la mano derecha y lavar la mano izquierda" width="400" height="692" loading="lazy" decoding="async" class="w-full h-auto rounded-xl" />
+<img src="/images/guides/sanpai-guide/temizu-2.webp" alt="2. Pasar el cazo a la mano izquierda y lavar la mano derecha" width="400" height="692" loading="lazy" decoding="async" class="w-full h-auto rounded-xl" />
+<img src="/images/guides/sanpai-guide/temizu-3.webp" alt="3. Recoger agua en la mano izquierda y enjuagarse la boca (sin acercar el cazo a la boca)" width="400" height="692" loading="lazy" decoding="async" class="w-full h-auto rounded-xl" />
+<img src="/images/guides/sanpai-guide/temizu-4.webp" alt="4. Lavar de nuevo la mano izquierda" width="400" height="692" loading="lazy" decoding="async" class="w-full h-auto rounded-xl" />
+<img src="/images/guides/sanpai-guide/temizu-5.webp" alt="5. Poner el cazo en vertical y enjuagar el mango con el agua restante" width="400" height="692" loading="lazy" decoding="async" class="w-full h-auto rounded-xl" />
+</div>
+<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">Los cinco pasos del temizu (según la guía de Ise Jingu; los números corresponden a los pasos de abajo. La forma de recoger el agua en el paso 3 varía según el santuario)</figcaption>
 </figure>
 
 1. Con la mano derecha, tome con el cucharón (hishaku) abundante agua y purifique la mano izquierda.
@@ -78,8 +84,14 @@ Ante el haiden (pabellón de oración), se hace primero la ofrenda de dinero (sa
 </figure>
 
 <figure class="not-prose my-8">
-<img src="/images/guides/sanpai-guide/bow-clap.svg" alt="Ilustración de dos reverencias, dos palmadas y una reverencia" width="960" height="250" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25" />
-<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">Dos reverencias, dos palmadas, una reverencia: 1-2 reverencia profunda dos veces, 3-4 dos palmadas, 5 reverencia profunda una vez</figcaption>
+<div class="grid grid-cols-2 gap-3 sm:grid-cols-3">
+<img src="/images/guides/sanpai-guide/bow-clap-1.webp" alt="1. Enderezar la postura ante el santuario" width="405" height="680" loading="lazy" decoding="async" class="w-full h-auto rounded-xl" />
+<img src="/images/guides/sanpai-guide/bow-clap-2.webp" alt="2. Hacer dos reverencias profundas" width="405" height="680" loading="lazy" decoding="async" class="w-full h-auto rounded-xl" />
+<img src="/images/guides/sanpai-guide/bow-clap-3.webp" alt="3. Juntar las manos con las yemas de la mano derecha un poco más abajo" width="405" height="680" loading="lazy" decoding="async" class="w-full h-auto rounded-xl" />
+<img src="/images/guides/sanpai-guide/bow-clap-4.webp" alt="4. Separar las manos a la anchura de los hombros y dar dos palmadas" width="405" height="680" loading="lazy" decoding="async" class="w-full h-auto rounded-xl" />
+<img src="/images/guides/sanpai-guide/bow-clap-5.webp" alt="5. Alinear de nuevo las yemas de los dedos y hacer una reverencia profunda" width="405" height="680" loading="lazy" decoding="async" class="w-full h-auto rounded-xl" />
+</div>
+<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">Secuencia de dos reverencias, dos palmadas y una reverencia (forma habitual; los números corresponden a los pasos de abajo)</figcaption>
 </figure>
 
 Los pasos que indica el Santuario de Ise (Jingu) son los siguientes.

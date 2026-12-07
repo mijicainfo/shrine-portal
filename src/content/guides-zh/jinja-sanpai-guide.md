@@ -56,8 +56,14 @@ publishDate: 2026-11-21
 伊勢的神宮官方介紹的步驟，共有以下5個。
 
 <figure class="not-prose my-8">
-<img src="/images/guides/sanpai-guide/temizu.svg" alt="以5個圖示表示手水禮儀的插圖" width="960" height="250" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25" />
-<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">手水的5個步驟（依據伊勢神宮的介紹）</figcaption>
+<div class="grid grid-cols-2 gap-3 sm:grid-cols-3">
+<img src="/images/guides/sanpai-guide/temizu-1.webp" alt="1. 右手拿木杓舀水，清潔左手" width="400" height="692" loading="lazy" decoding="async" class="w-full h-auto rounded-xl" />
+<img src="/images/guides/sanpai-guide/temizu-2.webp" alt="2. 將木杓換到左手，清潔右手" width="400" height="692" loading="lazy" decoding="async" class="w-full h-auto rounded-xl" />
+<img src="/images/guides/sanpai-guide/temizu-3.webp" alt="3. 用左手承水漱口（木杓不可碰嘴）" width="400" height="692" loading="lazy" decoding="async" class="w-full h-auto rounded-xl" />
+<img src="/images/guides/sanpai-guide/temizu-4.webp" alt="4. 再一次清潔左手" width="400" height="692" loading="lazy" decoding="async" class="w-full h-auto rounded-xl" />
+<img src="/images/guides/sanpai-guide/temizu-5.webp" alt="5. 豎起木杓，用剩下的水清洗握柄" width="400" height="692" loading="lazy" decoding="async" class="w-full h-auto rounded-xl" />
+</div>
+<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">手水的5個步驟（依據伊勢神宮的介紹；編號與下方步驟對應。第3步承水的方式因神社而異）</figcaption>
 </figure>
 
 1. 右手拿木杓，舀滿水，清潔左手。
@@ -78,8 +84,14 @@ publishDate: 2026-11-21
 </figure>
 
 <figure class="not-prose my-8">
-<img src="/images/guides/sanpai-guide/bow-clap.svg" alt="表示二拜二拍手一拜的插圖" width="960" height="250" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25" />
-<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">二拜二拍手一拜：①② 深深鞠躬2次、③④ 拍手2次、⑤ 深深鞠躬1次</figcaption>
+<div class="grid grid-cols-2 gap-3 sm:grid-cols-3">
+<img src="/images/guides/sanpai-guide/bow-clap-1.webp" alt="1. 在神前端正姿勢" width="405" height="680" loading="lazy" decoding="async" class="w-full h-auto rounded-xl" />
+<img src="/images/guides/sanpai-guide/bow-clap-2.webp" alt="2. 深深鞠躬2次" width="405" height="680" loading="lazy" decoding="async" class="w-full h-auto rounded-xl" />
+<img src="/images/guides/sanpai-guide/bow-clap-3.webp" alt="3. 雙手合十，右手指尖稍微往下錯開" width="405" height="680" loading="lazy" decoding="async" class="w-full h-auto rounded-xl" />
+<img src="/images/guides/sanpai-guide/bow-clap-4.webp" alt="4. 雙手打開到與肩同寬，拍手2次" width="405" height="680" loading="lazy" decoding="async" class="w-full h-auto rounded-xl" />
+<img src="/images/guides/sanpai-guide/bow-clap-5.webp" alt="5. 指尖移回原位，再深深鞠躬1次" width="405" height="680" loading="lazy" decoding="async" class="w-full h-auto rounded-xl" />
+</div>
+<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">二拜二拍手一拜的流程（一般作法的範例；編號與下方步驟對應）</figcaption>
 </figure>
 
 伊勢的神宮介紹的步驟如下。

@@ -98,4 +98,59 @@ export const benefitLandingText: Record<string, { heading: string; intro: string
       'Some people visit at milestones such as taking delivery of a new car, moving house or a job transfer.',
     ],
   },
+  kaiun: {
+    heading: 'Shrines for Good Fortune & Wishes',
+    intro: [
+      '"Kaiun" (opening up good fortune) is the wish for your luck to open up and for things to move in a good direction, while "shogan jōju" and "taigan jōju" (the fulfilment of wishes) are the benefit of praying for your wishes to come true. Shrines listed with wording such as "kaiun shōfuku" or "engi" are also brought together on this page.',
+      'This is a benefit that many people visit for without narrowing it down to one particular wish. Some people also visit at the new year or at milestones in life.',
+    ],
+    tips: [
+      'If you would like to visit on an auspicious day, the Kaiun Calendar shows days such as Ichiryūmanbai-bi and Tenshabi.',
+      'If you already have a specific wish in mind, please also see the pages for benefits such as good relationships, wealth luck and study success.',
+    ],
+  },
+  kanai: {
+    heading: 'Shrines for Household Safety',
+    intro: [
+      '"Kanai anzen" (household safety) is the wish for a family to live peacefully, free from illness, injury and misfortune. Shrines listed as "kenkō kigan, kanai anzen" (prayer for health and household safety) are also brought together on this page.',
+      'Besides the new year, some families visit at milestones such as moving house, building a new home or a child\'s growth.',
+    ],
+    tips: [
+      'Hours for accepting ritual prayers, whether a reservation is needed and the fee (hatsuho-ryō) differ by shrine. Please check the shrine\'s official notice before you go.',
+      'If you are visiting with the whole family, it helps to check beforehand the stairs, the walking distance and whether there is parking.',
+    ],
+  },
+  gokoku: {
+    heading: 'Shrines for a Bountiful Harvest',
+    intro: [
+      '"Gokoku hōjō" (a bountiful harvest) is the wish for crops, starting with grains such as rice and wheat, to ripen abundantly. Some shrines enshrine deities associated with farming, and some hold festivals to give thanks for the harvest.',
+      'Shrines listed as "tenki kigan" (prayer for good weather) are gathered on this page as a wish for the weather, which is closely tied to crops.',
+    ],
+    tips: [
+      'Some shrines hold events that fit the season, such as festivals of thanks for the harvest or prayers for a good crop. Please check each shrine\'s official notice for the dates.',
+      'You can check each shrine\'s history and enshrined deity on its own page.',
+    ],
+  },
+  kaijo: {
+    heading: 'Shrines for Sea Safety & Protection from Water Disasters',
+    intro: [
+      '"Kaijō anzen" and "kaijō kōtsū anzen" (sea safety) are the wish for safety when travelling by boat or sea, fishing and working, and "suinan-yoke" is the benefit of avoiding misfortune linked to water. Shrines listed as "tairyō manzoku" (a plentiful catch) are also brought together on this page.',
+      'Given the nature of the benefit, some shrines stand near the sea, rivers or harbours.',
+    ],
+    tips: [
+      'Whether a shrine accepts ritual prayers such as a purification of boats differs by shrine. Please check each shrine\'s official notice before you go.',
+      'By the sea, the weather and the state of the waves can make the ground unsteady underfoot. Please take care for your safety when you visit.',
+    ],
+  },
+  kosazuke: {
+    heading: 'Shrines for Fertility & Child-rearing',
+    intro: [
+      '"Kosazuke" and "kodakara" (being blessed with a child) are the wish to be given a child, "kosodate" and "kodomo shugo" (child-rearing and protection of children) are the wish for a child\'s healthy growth, and "shison han\'ei" (prosperity of descendants) is the wish for a family and its line to continue and flourish. This page brings together similar terms.',
+      'The "anzan" benefit, the wish for safety during pregnancy and for childbirth, is introduced on the page for safe childbirth and prayers for safe childbirth.',
+    ],
+    tips: [
+      'Acceptance of ritual prayers and the items given out differ by shrine. Please check each shrine\'s official notice before you go.',
+      'If you are visiting with a child, it helps to check beforehand the stairs, the walking distance and whether there are places to rest.',
+    ],
+  },
 };

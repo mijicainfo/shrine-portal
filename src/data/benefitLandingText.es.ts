@@ -102,4 +102,59 @@ export const benefitLandingText: Record<string, { heading: string; intro: string
       'También hay quien visita el santuario en momentos señalados, como cuando recibe un coche nuevo, se muda o cambia de destino laboral.',
     ],
   },
+  kaiun: {
+    heading: 'Santuarios para la buena fortuna y el cumplimiento de los deseos',
+    intro: [
+      'El «kaiun» (literalmente, «abrir la fortuna») es la bendición con la que se desea que la suerte se abra y las cosas avancen en buena dirección, y el «shogan jōju» («cumplimiento de todos los deseos») y el «taigan jōju» («cumplimiento de un gran deseo») son las que se piden para que los deseos se hagan realidad. En esta página se reúnen también los santuarios que figuran como «kaiun shōfuku» (buena fortuna y felicidad), «engi» (buen augurio) y otras expresiones parecidas.',
+      'Es una bendición con la que muchas personas visitan el santuario con deseos de todo tipo, sin limitarse a uno concreto. También hay quien lo visita a comienzos del año o en los momentos importantes de la vida.',
+    ],
+    tips: [
+      'Si desea visitar el santuario en un día propicio, en el calendario de la buena fortuna puede consultar días como el Ichiryūmanbai-bi o el Tensha-nichi.',
+      'Si ya tiene un deseo concreto, consulte también las páginas de bendiciones como el enmusubi (buenas relaciones), la fortuna económica o los estudios.',
+    ],
+  },
+  kanai: {
+    heading: 'Santuarios para la seguridad del hogar',
+    intro: [
+      'La «seguridad del hogar» (en japonés, «kannai anzen») es la bendición con la que se desea que la familia viva en paz, sin enfermedades, heridas ni desgracias. En esta página también se reúnen los santuarios que figuran como «kenkō kigan, kannai anzen» (oración por la salud y la seguridad del hogar).',
+      'Hay quien visita el santuario en familia a comienzos del año, así como al mudarse, al estrenar una casa o en los momentos importantes del crecimiento de los hijos.',
+    ],
+    tips: [
+      'El horario de recepción de la oración ritual (kitō), la necesidad de reservar y el importe de la ofrenda (hatsuho-ryō) varían según el santuario. Conviene confirmarlo antes de la visita en la información oficial de cada uno.',
+      'Si va a visitar el santuario toda la familia, resulta más tranquilizador informarse de antemano sobre las escaleras, la distancia que hay que recorrer a pie y si hay aparcamiento.',
+    ],
+  },
+  gokoku: {
+    heading: 'Santuarios para una buena cosecha',
+    intro: [
+      'El «gokoku hōjō» (literalmente, «abundancia de los cinco cereales») es la bendición con la que se desea que los cultivos, empezando por cereales como el arroz y la cebada, den abundantes frutos. Hay santuarios que veneran a deidades vinculadas con la agricultura y otros que celebran festivales de agradecimiento por la cosecha.',
+      'Los santuarios que figuran como «tenki kigan» (oración por el buen tiempo) se reúnen en esta página como un deseo relacionado con el clima, tan ligado a los cultivos.',
+    ],
+    tips: [
+      'Algunos santuarios celebran ritos según la época, como los festivales de agradecimiento por la cosecha o de petición de una buena cosecha. Consulte las fechas en la información oficial de cada santuario.',
+      'La historia y la deidad venerada en cada santuario se pueden consultar en su página.',
+    ],
+  },
+  kaijo: {
+    heading: 'Santuarios para la seguridad en el mar y contra los accidentes de agua',
+    intro: [
+      'La «seguridad en el mar» (en japonés, «kaijō anzen» y «kaijō kōtsū anzen») es la bendición con la que se desea que los viajes en barco o por el mar, la pesca y el trabajo transcurran sin percances, y la protección contra los accidentes de agua (en japonés, «suinan-yoke») es la que se pide para evitar las desgracias relacionadas con el agua. En esta página se reúnen también los santuarios que figuran como «taryō manzoku» (satisfacción con una gran pesca).',
+      'Por la naturaleza de esta bendición, también hay santuarios situados cerca del mar, de un río o de un puerto.',
+    ],
+    tips: [
+      'Que un santuario acepte oraciones rituales, como la purificación de embarcaciones, varía según cada uno. Conviene confirmarlo antes de la visita en la información oficial de cada santuario.',
+      'En la costa, el terreno puede resultar inestable según el tiempo y el estado de las olas. Visite el santuario con precaución.',
+    ],
+  },
+  kosazuke: {
+    heading: 'Santuarios para la fertilidad y la crianza',
+    intro: [
+      'El «kosazuke» y el «kodakara» son las bendiciones con las que se desea tener hijos; el «kosodate» y el «kodomo shugo» (protección de los niños), con las que se desea que crezcan sanos; y el «shison hanjō» (prosperidad de los descendientes), con la que se desea que la casa y el linaje continúen y prosperen. En esta página se reúnen las expresiones parecidas.',
+      'La bendición del «anzan» (parto seguro), con la que se desea la tranquilidad durante el embarazo y el parto, se presenta en la página de «Santuarios para un parto seguro».',
+    ],
+    tips: [
+      'La recepción de oraciones rituales y los objetos que se entregan varían según el santuario. Conviene confirmarlo antes de la visita en la información oficial de cada uno.',
+      'Si va a visitar el santuario con niños, resulta más tranquilizador informarse de antemano sobre las escaleras, la distancia que hay que recorrer a pie y si hay lugares donde descansar.',
+    ],
+  },
 };

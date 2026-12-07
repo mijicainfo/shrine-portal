@@ -56,8 +56,14 @@ publishDate: 2026-11-21
 伊勢の神宮が公式に案内している手順は、次の5つです。
 
 <figure class="not-prose my-8">
-<img src="/images/guides/sanpai-guide/temizu.svg" alt="手水の作法を、5つの絵記号で示したイラスト" width="960" height="250" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25" />
-<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">手水の5つの手順（伊勢の神宮の案内にもとづく）</figcaption>
+<div class="grid grid-cols-2 gap-3 sm:grid-cols-3">
+<img src="/images/guides/sanpai-guide/temizu-1.webp" alt="1. 右手で柄杓を持ち、水をくんで、左手を清める" width="400" height="692" loading="lazy" decoding="async" class="w-full h-auto rounded-xl" />
+<img src="/images/guides/sanpai-guide/temizu-2.webp" alt="2. 柄杓を左手に持ちかえて、右手を清める" width="400" height="692" loading="lazy" decoding="async" class="w-full h-auto rounded-xl" />
+<img src="/images/guides/sanpai-guide/temizu-3.webp" alt="3. 左手に水を受けて、口をすすぐ（柄杓には口をつけない）" width="400" height="692" loading="lazy" decoding="async" class="w-full h-auto rounded-xl" />
+<img src="/images/guides/sanpai-guide/temizu-4.webp" alt="4. もう一度、左手を清める" width="400" height="692" loading="lazy" decoding="async" class="w-full h-auto rounded-xl" />
+<img src="/images/guides/sanpai-guide/temizu-5.webp" alt="5. 柄杓を立てて、残った水で柄を洗い清める" width="400" height="692" loading="lazy" decoding="async" class="w-full h-auto rounded-xl" />
+</div>
+<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">手水の5つの手順（伊勢の神宮の案内にもとづく。番号は下の手順と対応しています。③の水の受け方は、神社によって異なります）</figcaption>
 </figure>
 
 1. 右手で柄杓を持ち、たっぷりと水をくんで、左手を清めます。
@@ -78,8 +84,14 @@ publishDate: 2026-11-21
 </figure>
 
 <figure class="not-prose my-8">
-<img src="/images/guides/sanpai-guide/bow-clap.svg" alt="二拝二拍手一拝を示したイラスト" width="960" height="250" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25" />
-<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">二拝二拍手一拝：①② 深いお辞儀を2回、③④ 拍手を2回、⑤ 深いお辞儀を1回</figcaption>
+<div class="grid grid-cols-2 gap-3 sm:grid-cols-3">
+<img src="/images/guides/sanpai-guide/bow-clap-1.webp" alt="1. 神前で姿勢を正す" width="405" height="680" loading="lazy" decoding="async" class="w-full h-auto rounded-xl" />
+<img src="/images/guides/sanpai-guide/bow-clap-2.webp" alt="2. 深いお辞儀を2回する" width="405" height="680" loading="lazy" decoding="async" class="w-full h-auto rounded-xl" />
+<img src="/images/guides/sanpai-guide/bow-clap-3.webp" alt="3. 両手を合わせ、右手の指先を少し下にずらす" width="405" height="680" loading="lazy" decoding="async" class="w-full h-auto rounded-xl" />
+<img src="/images/guides/sanpai-guide/bow-clap-4.webp" alt="4. 肩幅に開いて、拍手を2回打つ" width="405" height="680" loading="lazy" decoding="async" class="w-full h-auto rounded-xl" />
+<img src="/images/guides/sanpai-guide/bow-clap-5.webp" alt="5. 指先をもとに戻し、深いお辞儀を1回する" width="405" height="680" loading="lazy" decoding="async" class="w-full h-auto rounded-xl" />
+</div>
+<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">二拝二拍手一拝の流れ（一般的な作法の例。番号は、下の手順の番号と対応しています）</figcaption>
 </figure>
 
 伊勢の神宮が案内している手順は、次のとおりです。

@@ -98,4 +98,59 @@ export const benefitLandingText: Record<string, { heading: string; intro: string
       'Certaines personnes s’y recueillent aussi à l’occasion d’une étape, comme la livraison d’une voiture neuve, un déménagement ou une mutation.',
     ],
   },
+  kaiun: {
+    heading: 'Sanctuaires pour la bonne fortune et l’accomplissement des vœux',
+    intro: [
+      '« Kaiun » désigne la faveur que l’on sollicite pour que la fortune s’ouvre et que les choses aillent dans le bon sens ; « shogan jōju » et « taigan jōju » désignent celles que l’on sollicite pour que les vœux se réalisent. Les mentions telles que « kaiun shōfuku » (bonne fortune et bonheur) ou « engi » (augure favorable) sont également réunies sur cette page.',
+      'Beaucoup de personnes s’y recueillent avec des vœux d’ordre général, sans les limiter à une demande précise. Certaines y viennent aussi au Nouvel An ou lors d’une étape de la vie.',
+    ],
+    tips: [
+      'Si vous souhaitez vous recueillir un jour propice, le calendrier de bonne fortune permet de repérer les jours comme ichiryūmanbai-bi ou tenshabi.',
+      'Si votre vœu est précis, consultez aussi les pages des faveurs telles que enmusubi (belles rencontres), chance financière ou études et examens.',
+    ],
+  },
+  kanai: {
+    heading: 'Sanctuaires pour la sécurité du foyer',
+    intro: [
+      '« Kanai anzen » désigne la faveur que l’on sollicite pour que la famille vive paisiblement, à l’abri de la maladie, des blessures et des malheurs. Les sanctuaires notés « kenkō kigan, kanai anzen » (prière pour la santé, sécurité du foyer) sont également réunis sur cette page.',
+      'Outre le Nouvel An, certaines personnes s’y rendent en famille à l’occasion d’un déménagement, de la construction d’une maison ou d’une étape de la croissance des enfants.',
+    ],
+    tips: [
+      'Les horaires d’accueil des prières rituelles, la nécessité de réserver et le montant de l’offrande (hatsuhoryō) varient selon les sanctuaires. Consultez le site officiel de chaque sanctuaire avant votre visite.',
+      'Si vous venez en famille, il est rassurant de vous renseigner à l’avance sur les escaliers, la distance à parcourir à pied et la présence d’un parking.',
+    ],
+  },
+  gokoku: {
+    heading: 'Sanctuaires pour les bonnes récoltes',
+    intro: [
+      '« Gokoku hōjō » désigne la faveur que l’on sollicite pour que les produits agricoles, à commencer par les céréales comme le riz et le blé, donnent de belles récoltes. Certains sanctuaires vénèrent des divinités liées à l’agriculture, ou célèbrent des fêtes de remerciement pour la récolte.',
+      'Les sanctuaires notés « tenki kigan » (prière pour le beau temps) sont réunis sur cette page, comme un vœu concernant la météo, très liée aux cultures.',
+    ],
+    tips: [
+      'Certains sanctuaires organisent des cérémonies selon la saison, comme des fêtes de remerciement pour la récolte ou de prière pour une bonne moisson. Consultez le site officiel de chaque sanctuaire pour connaître les dates.',
+      'L’histoire et la divinité vénérée de chaque sanctuaire sont à consulter sur sa page.',
+    ],
+  },
+  kaijo: {
+    heading: 'Sanctuaires pour la sécurité en mer et contre les dangers de l’eau',
+    intro: [
+      '« Kaijō anzen » et « kaijō kōtsū anzen » désignent les faveurs que l’on sollicite pour la sécurité des déplacements, de la pêche et du travail en mer ou sur un bateau, et « suinan yoke » celle que l’on sollicite pour écarter les calamités liées à l’eau. Les sanctuaires notés « taryō manzoku » (pêche abondante) sont également réunis sur cette page.',
+      'Par la nature même de ces faveurs, certains sanctuaires se trouvent près de la mer, d’une rivière ou d’un port.',
+    ],
+    tips: [
+      'La possibilité de demander une prière rituelle, par exemple pour la purification d’un bateau, varie selon les sanctuaires. Consultez le site officiel de chaque sanctuaire avant votre visite.',
+      'Au bord de la mer, le terrain peut être instable selon la météo et l’état des vagues. Veillez à votre sécurité lors de votre visite.',
+    ],
+  },
+  kosazuke: {
+    heading: 'Sanctuaires pour avoir un enfant et pour l’élever',
+    intro: [
+      '« Kosazuke » et « kodakara » désignent la faveur que l’on sollicite pour avoir un enfant, « kosodate » et « kodomo shugo » celle que l’on sollicite pour la bonne croissance des enfants, et « shison han’ei » celle que l’on sollicite pour que la famille et la lignée se perpétuent et prospèrent. Cette page réunit les mentions proches.',
+      'La faveur « anzan », qui concerne la sécurité de la grossesse et de l’accouchement, est présentée sur la page des sanctuaires pour un accouchement sans risque.',
+    ],
+    tips: [
+      'L’accueil des prières rituelles et les objets distribués varient selon les sanctuaires. Consultez le site officiel de chaque sanctuaire avant votre visite.',
+      'Si vous venez avec des enfants, il est rassurant de vous renseigner à l’avance sur les escaliers, la distance à parcourir à pied et les lieux où se reposer.',
+    ],
+  },
 };

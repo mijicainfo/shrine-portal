@@ -56,8 +56,14 @@ Ise Jingu는 외궁(게쿠)은 좌측통행, 내궁(나이쿠)은 우측통행�
 Ise Jingu가 공식적으로 안내하는 순서는 다음 5단계입니다.
 
 <figure class="not-prose my-8">
-<img src="/images/guides/sanpai-guide/temizu.svg" alt="데미즈(손 씻기) 예법을 5개의 그림 기호로 나타낸 일러스트" width="960" height="250" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25" />
-<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">데미즈의 5단계(이세 신궁의 안내에 따름)</figcaption>
+<div class="grid grid-cols-2 gap-3 sm:grid-cols-3">
+<img src="/images/guides/sanpai-guide/temizu-1.webp" alt="1. 오른손으로 국자를 들고 물을 떠서 왼손을 씻습니다" width="400" height="692" loading="lazy" decoding="async" class="w-full h-auto rounded-xl" />
+<img src="/images/guides/sanpai-guide/temizu-2.webp" alt="2. 국자를 왼손으로 바꿔 들고 오른손을 씻습니다" width="400" height="692" loading="lazy" decoding="async" class="w-full h-auto rounded-xl" />
+<img src="/images/guides/sanpai-guide/temizu-3.webp" alt="3. 왼손에 물을 받아 입을 헹굽니다(국자에는 입을 대지 않습니다)" width="400" height="692" loading="lazy" decoding="async" class="w-full h-auto rounded-xl" />
+<img src="/images/guides/sanpai-guide/temizu-4.webp" alt="4. 왼손을 한 번 더 씻습니다" width="400" height="692" loading="lazy" decoding="async" class="w-full h-auto rounded-xl" />
+<img src="/images/guides/sanpai-guide/temizu-5.webp" alt="5. 국자를 세워 남은 물로 손잡이를 씻습니다" width="400" height="692" loading="lazy" decoding="async" class="w-full h-auto rounded-xl" />
+</div>
+<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">데미즈의 5단계(이세 신궁의 안내에 따름, 번호는 아래 순서와 대응합니다. 3번에서 물을 받는 방법은 신사마다 다릅니다)</figcaption>
 </figure>
 
 1. 오른손으로 국자를 들고 물을 넉넉히 떠서 왼손을 정화합니다.
@@ -78,8 +84,14 @@ Kitano Tenmangu도 거의 같은 순서를 안내한 뒤, 국자에 직접 입�
 </figure>
 
 <figure class="not-prose my-8">
-<img src="/images/guides/sanpai-guide/bow-clap.svg" alt="두 번 절, 두 번 박수, 한 번 절을 나타낸 일러스트" width="960" height="250" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25" />
-<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">두 번 절, 두 번 박수, 한 번 절: ①② 깊이 두 번 절, ③④ 박수 두 번, ⑤ 깊이 한 번 절</figcaption>
+<div class="grid grid-cols-2 gap-3 sm:grid-cols-3">
+<img src="/images/guides/sanpai-guide/bow-clap-1.webp" alt="1. 신전 앞에서 자세를 바로 합니다" width="405" height="680" loading="lazy" decoding="async" class="w-full h-auto rounded-xl" />
+<img src="/images/guides/sanpai-guide/bow-clap-2.webp" alt="2. 2번 깊이 절합니다" width="405" height="680" loading="lazy" decoding="async" class="w-full h-auto rounded-xl" />
+<img src="/images/guides/sanpai-guide/bow-clap-3.webp" alt="3. 두 손을 모으고 오른손 손끝을 조금 아래로 어긋나게 합니다" width="405" height="680" loading="lazy" decoding="async" class="w-full h-auto rounded-xl" />
+<img src="/images/guides/sanpai-guide/bow-clap-4.webp" alt="4. 어깨너비로 두 손을 벌려 2번 박수를 칩니다" width="405" height="680" loading="lazy" decoding="async" class="w-full h-auto rounded-xl" />
+<img src="/images/guides/sanpai-guide/bow-clap-5.webp" alt="5. 손끝을 원래대로 돌리고 1번 깊이 절합니다" width="405" height="680" loading="lazy" decoding="async" class="w-full h-auto rounded-xl" />
+</div>
+<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">두 번 절, 두 번 박수, 한 번 절의 흐름(일반적인 작법의 예, 번호는 아래 순서와 대응합니다)</figcaption>
 </figure>
 
 Ise Jingu가 안내하는 순서는 다음과 같습니다.

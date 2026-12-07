@@ -19,7 +19,7 @@ export interface BenefitCategory {
   /** このカテゴリに含める神社側の benefits タグ（日本語の原文のまま） */
   aliases: string[];
   /**
-   * 独立した解説ページ（/benefits/<id>/、日本語版のみ）を持つカテゴリだけに書く。
+   * 独立した解説ページ（/benefits/<id>/、各言語版は benefitLandingText.<lang>.ts）を持つカテゴリだけに書く。
    * 本文は一般的な説明にとどめ、神社ごとの事実は神社データから自動で集計して出す（ここに個別の神社の事実は書かない）。
    */
   landing?: {
@@ -90,6 +90,18 @@ export const benefitCategories: BenefitCategory[] = [
     id: 'kaiun',
     label: { ja: '開運・諸願成就', en: 'Good Fortune & Wishes', zh: '開運・心願成就', es: 'Buena fortuna y deseos', fr: 'Bonne fortune et vœux', ko: '개운·소원성취' },
     aliases: ['開運', '開運招福', '諸願成就', '大願成就', '縁起', '導き'],
+    landing: {
+      heading: '開運・諸願成就の神社',
+      intro: [
+        '「開運」は運気が開けて物事がよい方向に進むことを、「諸願成就」「大願成就」は願いごとが叶うことを願うご利益です。「開運招福」「縁起」などの表記も、このページでまとめて紹介します。',
+        '特定の願いごとに絞らず、幅広い願いを込めて参拝する人も多いご利益です。新年や人生の節目に訪れる人もいます。',
+      ],
+      tips: [
+        '吉日にあわせて参拝したい場合は、開運カレンダーで一粒万倍日や天赦日などを確認できます。',
+        '具体的な願いごとが決まっている場合は、縁結び・金運・学業成就などのご利益ページもあわせてご覧ください。',
+      ],
+      guideIds: ['hatsumode-2027'],
+    },
   },
   {
     id: 'kinun',
@@ -161,6 +173,18 @@ export const benefitCategories: BenefitCategory[] = [
     id: 'kanai',
     label: { ja: '家内安全', en: 'Household Safety', zh: '闔家平安', es: 'Seguridad del hogar', fr: 'Sécurité du foyer', ko: '가내안전' },
     aliases: ['家内安全', '健康祈願・家内安全'],
+    landing: {
+      heading: '家内安全の神社',
+      intro: [
+        '「家内安全」は、家族が病気やけが、災いなく、穏やかに暮らせることを願うご利益です。「健康祈願・家内安全」と表記されている神社も、このページでまとめて紹介します。',
+        '新年のほか、引っ越しや新築、子どもの成長の節目などに、家族で参拝する人もいます。',
+      ],
+      tips: [
+        '祈祷の受付時間・予約の要否・初穂料は神社ごとに異なります。参拝前に各神社の公式案内で確認してください。',
+        '家族そろって参拝する場合は、階段や歩く距離、駐車場の有無を事前に確認すると安心です。',
+      ],
+      guideIds: ['hatsumode-2027'],
+    },
   },
   {
     id: 'anzan',
@@ -183,6 +207,18 @@ export const benefitCategories: BenefitCategory[] = [
     id: 'kosazuke',
     label: { ja: '子授け・子育て', en: 'Fertility & Child-rearing', zh: '求子・育兒', es: 'Fertilidad y crianza', fr: 'Fertilité et éducation des enfants', ko: '자녀 기원·육아' },
     aliases: ['子授け', '子宝', '子授け・子供守護', '子育て', '子孫繁栄'],
+    landing: {
+      heading: '子授け・子育ての神社',
+      intro: [
+        '「子授け」「子宝」は子どもを授かることを、「子育て」「子供守護」は子どもの健やかな成長を、「子孫繁栄」は家や家系が続き栄えることを願うご利益です。このページでは近い表記をまとめて紹介します。',
+        '妊娠中の無事や出産を願う「安産」のご利益は、安産・安産祈願のページで紹介しています。',
+      ],
+      tips: [
+        '祈祷の受付や授与品は神社ごとに異なります。参拝前に各神社の公式案内で確認してください。',
+        '子どもと一緒に参拝する場合は、階段や歩く距離、休憩できる場所の有無を事前に確認すると安心です。',
+      ],
+      guideIds: [],
+    },
   },
   {
     id: 'kenko',
@@ -222,6 +258,18 @@ export const benefitCategories: BenefitCategory[] = [
     id: 'kaijo',
     label: { ja: '海上安全・水難除け', en: 'Sea Safety & Fishing', zh: '海上平安・防水難', es: 'Seguridad en el mar', fr: 'Sécurité en mer', ko: '해상안전·수난 방지' },
     aliases: ['海上安全', '海上交通安全', '水難除け', '大漁満足'],
+    landing: {
+      heading: '海上安全・水難除けの神社',
+      intro: [
+        '「海上安全」「海上交通安全」は、船や海での移動・漁・仕事の無事を、「水難除け」は水にまつわる災いを避けることを願うご利益です。「大漁満足」と表記されている神社も、このページでまとめて紹介します。',
+        'ご利益の性質上、海や川、港の近くに鎮座する神社もあります。',
+      ],
+      tips: [
+        '船のお祓いなどの祈祷を受け付けているかどうかは、神社ごとに異なります。参拝前に各神社の公式案内で確認してください。',
+        '海辺では、天候や波の状況によって足元が不安定になることがあります。安全に配慮して参拝してください。',
+      ],
+      guideIds: [],
+    },
   },
   {
     id: 'saigai',
@@ -232,6 +280,18 @@ export const benefitCategories: BenefitCategory[] = [
     id: 'gokoku',
     label: { ja: '五穀豊穣', en: 'Bountiful Harvest', zh: '五穀豐收', es: 'Buena cosecha', fr: 'Bonnes récoltes', ko: '오곡풍작' },
     aliases: ['五穀豊穣', '天気祈願'],
+    landing: {
+      heading: '五穀豊穣の神社',
+      intro: [
+        '「五穀豊穣」は、米や麦などの穀物をはじめとする農作物が豊かに実ることを願うご利益です。農業にゆかりのある神様をお祀りする神社や、収穫に感謝する祭りを行う神社もあります。',
+        '「天気祈願」と表記されている神社は、農作物と関わりの深い天候への願いとして、このページにまとめています。',
+      ],
+      tips: [
+        '収穫への感謝や豊作を願う祭りなど、時期に合わせた行事を行う神社もあります。日程は各神社の公式案内で確認してください。',
+        '各神社の由緒や御祭神は、神社ごとのページで確認できます。',
+      ],
+      guideIds: [],
+    },
   },
   {
     id: 'kokka',

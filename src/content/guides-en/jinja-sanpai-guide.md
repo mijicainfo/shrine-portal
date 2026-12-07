@@ -56,8 +56,14 @@ At the "temizuya" (also read "chozuya"), the water basin along the sando, you pu
 Ise Jingu officially gives the following five steps.
 
 <figure class="not-prose my-8">
-<img src="/images/guides/sanpai-guide/temizu.svg" alt="Illustration of the temizu purification in five pictograms" width="960" height="250" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25" />
-<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">The five steps of temizu (based on the guidance of Ise Jingu)</figcaption>
+<div class="grid grid-cols-2 gap-3 sm:grid-cols-3">
+<img src="/images/guides/sanpai-guide/temizu-1.webp" alt="1. Scoop water with the ladle in your right hand and wash your left hand" width="400" height="692" loading="lazy" decoding="async" class="w-full h-auto rounded-xl" />
+<img src="/images/guides/sanpai-guide/temizu-2.webp" alt="2. Switch the ladle to your left hand and wash your right hand" width="400" height="692" loading="lazy" decoding="async" class="w-full h-auto rounded-xl" />
+<img src="/images/guides/sanpai-guide/temizu-3.webp" alt="3. Pour water into your left hand and rinse your mouth (never put the ladle to your mouth)" width="400" height="692" loading="lazy" decoding="async" class="w-full h-auto rounded-xl" />
+<img src="/images/guides/sanpai-guide/temizu-4.webp" alt="4. Wash your left hand once more" width="400" height="692" loading="lazy" decoding="async" class="w-full h-auto rounded-xl" />
+<img src="/images/guides/sanpai-guide/temizu-5.webp" alt="5. Stand the ladle upright and rinse its handle with the remaining water" width="400" height="692" loading="lazy" decoding="async" class="w-full h-auto rounded-xl" />
+</div>
+<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">The five steps of temizu (based on the guidance of Ise Jingu; the numbers match the steps below. How water is received in step 3 varies by shrine)</figcaption>
 </figure>
 
 1. Take a generous scoop of water with the ladle in your right hand and wash your left hand.
@@ -78,8 +84,14 @@ In front of the haiden (worship hall), you make an offering and then pray. The b
 </figure>
 
 <figure class="not-prose my-8">
-<img src="/images/guides/sanpai-guide/bow-clap.svg" alt="Illustration of bowing twice, clapping twice and bowing once" width="960" height="250" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25" />
-<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">Bow twice, clap twice, bow once: 1-2 bow deeply twice, 3-4 clap twice, 5 bow deeply once</figcaption>
+<div class="grid grid-cols-2 gap-3 sm:grid-cols-3">
+<img src="/images/guides/sanpai-guide/bow-clap-1.webp" alt="1. Stand straight before the sanctuary" width="405" height="680" loading="lazy" decoding="async" class="w-full h-auto rounded-xl" />
+<img src="/images/guides/sanpai-guide/bow-clap-2.webp" alt="2. Bow deeply twice" width="405" height="680" loading="lazy" decoding="async" class="w-full h-auto rounded-xl" />
+<img src="/images/guides/sanpai-guide/bow-clap-3.webp" alt="3. Put your hands together, with the right fingertips slightly lower" width="405" height="680" loading="lazy" decoding="async" class="w-full h-auto rounded-xl" />
+<img src="/images/guides/sanpai-guide/bow-clap-4.webp" alt="4. Open your hands to shoulder width and clap twice" width="405" height="680" loading="lazy" decoding="async" class="w-full h-auto rounded-xl" />
+<img src="/images/guides/sanpai-guide/bow-clap-5.webp" alt="5. Bring your fingertips back together and bow deeply once" width="405" height="680" loading="lazy" decoding="async" class="w-full h-auto rounded-xl" />
+</div>
+<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">The flow of bowing twice, clapping twice and bowing once (a common form; the numbers match the steps below)</figcaption>
 </figure>
 
 The steps given by Ise Jingu are as follows.

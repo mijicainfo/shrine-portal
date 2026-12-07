@@ -56,8 +56,14 @@ Au « temizuya » (aussi appelé « chozuya »), situé le long du sando, on se 
 La marche à suivre indiquée officiellement par l’Ise Jingu comporte les 5 étapes suivantes.
 
 <figure class="not-prose my-8">
-<img src="/images/guides/sanpai-guide/temizu.svg" alt="Illustration du temizu (purification) en cinq pictogrammes" width="960" height="250" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25" />
-<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">Les cinq étapes du temizu (d’après les indications d’Ise Jingu)</figcaption>
+<div class="grid grid-cols-2 gap-3 sm:grid-cols-3">
+<img src="/images/guides/sanpai-guide/temizu-1.webp" alt="1. Puiser de l’eau avec la louche de la main droite et se laver la main gauche" width="400" height="692" loading="lazy" decoding="async" class="w-full h-auto rounded-xl" />
+<img src="/images/guides/sanpai-guide/temizu-2.webp" alt="2. Passer la louche dans la main gauche et se laver la main droite" width="400" height="692" loading="lazy" decoding="async" class="w-full h-auto rounded-xl" />
+<img src="/images/guides/sanpai-guide/temizu-3.webp" alt="3. Recueillir de l’eau dans la main gauche et se rincer la bouche (sans mettre la louche à la bouche)" width="400" height="692" loading="lazy" decoding="async" class="w-full h-auto rounded-xl" />
+<img src="/images/guides/sanpai-guide/temizu-4.webp" alt="4. Se laver encore la main gauche" width="400" height="692" loading="lazy" decoding="async" class="w-full h-auto rounded-xl" />
+<img src="/images/guides/sanpai-guide/temizu-5.webp" alt="5. Dresser la louche et rincer le manche avec l’eau restante" width="400" height="692" loading="lazy" decoding="async" class="w-full h-auto rounded-xl" />
+</div>
+<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">Les cinq étapes du temizu (d’après les indications d’Ise Jingu ; les numéros correspondent aux étapes ci-dessous. La façon de recueillir l’eau à l’étape 3 varie selon les sanctuaires)</figcaption>
 </figure>
 
 1. Prenez le hishaku (la louche) de la main droite, puisez de l’eau en quantité suffisante et purifiez votre main gauche.
@@ -78,8 +84,14 @@ Devant le haiden, on dépose son offrande d’argent (saisen), puis on prie. Le 
 </figure>
 
 <figure class="not-prose my-8">
-<img src="/images/guides/sanpai-guide/bow-clap.svg" alt="Illustration : deux révérences, deux battements de mains, une révérence" width="960" height="250" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25" />
-<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">Deux révérences, deux battements de mains, une révérence : 1-2 révérence profonde deux fois, 3-4 deux battements de mains, 5 révérence profonde une fois</figcaption>
+<div class="grid grid-cols-2 gap-3 sm:grid-cols-3">
+<img src="/images/guides/sanpai-guide/bow-clap-1.webp" alt="1. Se tenir droit devant l’autel" width="405" height="680" loading="lazy" decoding="async" class="w-full h-auto rounded-xl" />
+<img src="/images/guides/sanpai-guide/bow-clap-2.webp" alt="2. Faire deux révérences profondes" width="405" height="680" loading="lazy" decoding="async" class="w-full h-auto rounded-xl" />
+<img src="/images/guides/sanpai-guide/bow-clap-3.webp" alt="3. Joindre les mains, le bout des doigts de la main droite légèrement plus bas" width="405" height="680" loading="lazy" decoding="async" class="w-full h-auto rounded-xl" />
+<img src="/images/guides/sanpai-guide/bow-clap-4.webp" alt="4. Écarter les mains à la largeur des épaules et frapper deux fois dans les mains" width="405" height="680" loading="lazy" decoding="async" class="w-full h-auto rounded-xl" />
+<img src="/images/guides/sanpai-guide/bow-clap-5.webp" alt="5. Ramener les doigts à leur place et faire une révérence profonde" width="405" height="680" loading="lazy" decoding="async" class="w-full h-auto rounded-xl" />
+</div>
+<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">Déroulé de deux révérences, deux battements de mains et une révérence (forme courante ; les numéros correspondent aux étapes ci-dessous)</figcaption>
 </figure>
 
 Voici la marche à suivre indiquée par l’Ise Jingu.
