@@ -190,7 +190,7 @@ const featuredPrefectures = [
     <div class="mt-6 flex flex-wrap gap-2.5">
       {benefitCategories.map((cat) => (
         <a
-          href={`/shrines/?benefit=${cat.id}`}
+          href={cat.landing ? `/benefits/${cat.id}/` : `/shrines/?benefit=${cat.id}`}
           class="rounded-full bg-shrine-vermillion-light px-4 py-2 text-sm text-shrine-vermillion-dark transition hover:bg-shrine-vermillion hover:text-white"
         >
           {cat.label.ja}

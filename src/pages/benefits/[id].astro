@@ -1,0 +1,159 @@
+---
+// ご利益別の解説ページ（/benefits/<id>/、日本語版のみ）。
+// 神社一覧の `?benefit=` 絞り込みは検索エンジンに載るページではないため、主要なご利益だけ独立したURLとして用意する。
+// 神社の件数・都道府県・御祭神などの事実は、すべて神社データから自動集計する（本文の一般的な説明は src/data/benefitCategories.ts の landing）。
+import Layout from '../../layouts/Layout.astro';
+import ShrineCard from '../../components/ShrineCard.astro';
+import { benefitCategories, matchesBenefitCategory } from '../../data/benefitCategories';
+import { regions, getRegionId } from '../../data/regions';
+import { getPublished, getPublishedEntry } from '../../lib/content';
+
+export function getStaticPaths() {
+  return benefitCategories.filter((c) => c.landing).map((c) => ({ params: { id: c.id } }));
+}
+
+const { id } = Astro.params;
+const category = benefitCategories.find((c) => c.id === id)!;
+const landing = category.landing!;
+
+const all = (await getPublished('shrines')).sort((a, b) => a.data.order - b.data.order);
+const matched = all.filter((s) => matchesBenefitCategory(s.data.benefits ?? [], category));
+
+// 代表的な神社（写真のある神社を、featured → order の順で6社）
+const picks = [...matched]
+  .filter((s) => s.data.image)
+  .sort((a, b) => Number(b.data.featured) - Number(a.data.featured) || a.data.order - b.data.order)
+  .slice(0, 6);
+
+// 地方ごとの一覧
+const byRegion = regions
+  .map((r) => ({
+    region: r,
+    shrines: matched.filter((s) => getRegionId(s.data.prefecture, 'ja') === r.id),
+  }))
+  .filter((g) => g.shrines.length > 0);
+
+// 掲載数の多い都道府県
+const prefCounts = new Map<string, number>();
+for (const s of matched) prefCounts.set(s.data.prefecture, (prefCounts.get(s.data.prefecture) ?? 0) + 1);
+const topPrefs = [...prefCounts].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'ja')).slice(0, 8);
+
+// このご利益の神社に多い御祭神
+const deityCounts = new Map<string, number>();
+for (const s of matched) for (const d of new Set(s.data.deities ?? [])) deityCounts.set(d, (deityCounts.get(d) ?? 0) + 1);
+const topDeities = [...deityCounts].filter(([, n]) => n >= 2).sort((a, b) => b[1] - a[1]).slice(0, 6);
+
+// 関連する特集記事
+const guides = (await Promise.all(landing.guideIds.map((gid) => getPublishedEntry('guides', gid)))).filter(Boolean) as any[];
+
+const others = benefitCategories.filter((c) => c.id !== category.id);
+const title = `${landing.heading}｜ご利益で選ぶ神社一覧（${matched.length}社）`;
+const description = `${landing.intro[0]}掲載している${matched.length}社を、地方別・都道府県別にご紹介します。`;
+---
+
+<Layout title={title} description={description}>
+  <section class="bg-shrine-indigo-dark py-14 text-shrine-paper">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6">
+      <nav class="text-xs text-shrine-paper/70" aria-label="パンくず">
+        <a href="/" class="hover:underline">トップ</a><span class="mx-1">›</span><a href="/benefits/" class="hover:underline">ご利益から探す</a><span class="mx-1">›</span><span>{category.label.ja}</span>
+      </nav>
+      <h1 class="mt-3 font-serif-jp text-2xl font-bold sm:text-3xl">{landing.heading}</h1>
+      <p class="mt-2 text-sm text-shrine-paper/75">掲載中の{matched.length}社を、地方別にまとめています。</p>
+    </div>
+  </section>
+
+  <div class="mx-auto max-w-4xl px-4 py-10 sm:px-6">
+    <section class="rounded-2xl border border-shrine-gold/25 bg-white p-6">
+      <h2 class="font-serif-jp text-lg font-bold text-shrine-ink">このご利益について</h2>
+      {landing.intro.map((p) => <p class="mt-3 text-sm leading-relaxed text-shrine-ink-soft">{p}</p>)}
+      <ul class="mt-4 list-disc space-y-1.5 pl-5 text-sm leading-relaxed text-shrine-ink-soft">
+        {landing.tips.map((t) => <li>{t}</li>)}
+      </ul>
+      <p class="mt-4 text-xs text-shrine-ink-soft">
+        神社により表記が異なるため、このページでは次のご利益をまとめています：{category.aliases.join('・')}
+      </p>
+    </section>
+
+    <section class="mt-10" data-link-block="benefit-picks">
+      <h2 class="font-serif-jp text-xl font-bold text-shrine-ink">代表的な神社</h2>
+      <div class="mt-5 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        {picks.map((s) => <ShrineCard shrine={s} showAffiliate={false} />)}
+      </div>
+    </section>
+
+    {topDeities.length > 0 && (
+      <section class="mt-10 rounded-2xl border border-shrine-gold/25 bg-white p-6">
+        <h2 class="font-serif-jp text-lg font-bold text-shrine-ink">このご利益の神社に多い御祭神</h2>
+        <ul class="mt-3 flex flex-wrap gap-2">
+          {topDeities.map(([d, n]) => (
+            <li class="rounded-full bg-shrine-paper-dark px-3 py-1 text-xs text-shrine-ink">{d}<span class="ml-1 text-shrine-ink-soft">{n}社</span></li>
+          ))}
+        </ul>
+        <p class="mt-3 text-xs"><a href="/deities/" class="text-shrine-vermillion underline hover:text-shrine-vermillion-dark">御祭神について詳しく →</a></p>
+      </section>
+    )}
+
+    <section class="mt-10" data-link-block="benefit-list">
+      <h2 class="font-serif-jp text-xl font-bold text-shrine-ink">地方別の神社一覧（{matched.length}社）</h2>
+      <p class="mt-1 text-xs text-shrine-ink-soft">掲載数の多い都道府県：
+        {topPrefs.map(([p, n], i) => (
+          <>{i > 0 && '、'}<a href={`/shrines/?benefit=${category.id}&pref=${encodeURIComponent(p)}`} class="text-shrine-vermillion underline hover:text-shrine-vermillion-dark">{p}（{n}社）</a></>
+        ))}
+      </p>
+      {byRegion.map((g) => (
+        <div class="mt-6">
+          <h3 class="font-serif-jp text-base font-bold text-shrine-ink">{g.region.nameJa}<span class="ml-2 text-xs font-normal text-shrine-ink-soft">{g.shrines.length}社</span></h3>
+          <ul class="mt-2 grid grid-cols-1 gap-x-4 gap-y-1 sm:grid-cols-2">
+            {g.shrines.map((s) => (
+              <li class="min-w-0">
+                <a href={`/shrines/${s.id}/`} class="flex flex-wrap items-baseline gap-x-2 border-b border-shrine-gold/15 py-1.5 text-sm hover:text-shrine-vermillion">
+                  <span class="min-w-0 break-words font-medium text-shrine-vermillion-dark">{s.data.name}</span>
+                  <span class="min-w-0 break-words text-xs text-shrine-ink-soft">{s.data.prefecture}{s.data.city}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))}
+      <p class="mt-6 text-center text-sm">
+        <a href={`/shrines/?benefit=${category.id}`} class="rounded-full bg-shrine-ink px-5 py-2 text-white transition hover:bg-shrine-ink/80">地域・御朱印などで絞り込んで探す →</a>
+      </p>
+    </section>
+
+    {guides.length > 0 && (
+      <section class="mt-10" data-link-block="benefit-guides">
+        <h2 class="font-serif-jp text-xl font-bold text-shrine-ink">関連する特集記事</h2>
+        <ul class="mt-3 space-y-3">
+          {guides.map((g) => (
+            <li>
+              <a href={`/guides/${g.id}/`} class="group block rounded-2xl border border-shrine-gold/25 bg-white p-4 transition hover:border-shrine-vermillion">
+                <span class="text-sm font-bold text-shrine-vermillion-dark group-hover:text-shrine-vermillion">{g.data.title}</span>
+                <span class="mt-1 block text-xs leading-relaxed text-shrine-ink-soft line-clamp-2">{g.data.description}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
+
+    <section class="mt-10 rounded-2xl border border-shrine-gold/40 bg-shrine-vermillion-light p-5 text-sm" data-link-block="benefit-calendar">
+      <p class="font-bold text-shrine-ink">参拝する日を選ぶなら</p>
+      <p class="mt-1 text-shrine-ink-soft">一粒万倍日・天赦日などの吉日を、月ごとに確認できます。</p>
+      <p class="mt-2"><a href="/calendar/2027/" class="text-shrine-vermillion underline hover:text-shrine-vermillion-dark">開運カレンダー2027を見る →</a></p>
+    </section>
+
+    <section class="mt-10">
+      <h2 class="font-serif-jp text-lg font-bold text-shrine-ink">ほかのご利益から探す</h2>
+      <div class="mt-3 flex flex-wrap gap-2">
+        {others.map((c) => (
+          <a
+            href={c.landing ? `/benefits/${c.id}/` : `/shrines/?benefit=${c.id}`}
+            class="rounded-full bg-shrine-vermillion-light px-3 py-1.5 text-xs text-shrine-vermillion-dark transition hover:bg-shrine-vermillion hover:text-white"
+          >
+            {c.label.ja}
+          </a>
+        ))}
+      </div>
+    </section>
+  </div>
+</Layout>

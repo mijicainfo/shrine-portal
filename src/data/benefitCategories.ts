@@ -18,6 +18,20 @@ export interface BenefitCategory {
   label: Record<BenefitLang, string>;
   /** このカテゴリに含める神社側の benefits タグ（日本語の原文のまま） */
   aliases: string[];
+  /**
+   * 独立した解説ページ（/benefits/<id>/、日本語版のみ）を持つカテゴリだけに書く。
+   * 本文は一般的な説明にとどめ、神社ごとの事実は神社データから自動で集計して出す（ここに個別の神社の事実は書かない）。
+   */
+  landing?: {
+    /** ページ見出し（例:「縁結びの神社」） */
+    heading: string;
+    /** 「このご利益について」の段落 */
+    intro: string[];
+    /** 参拝前のヒント（箇条書き） */
+    tips: string[];
+    /** 関連する特集記事の id（src/content/guides/<id>.md） */
+    guideIds: string[];
+  };
 }
 
 export const benefitCategories: BenefitCategory[] = [
@@ -25,6 +39,18 @@ export const benefitCategories: BenefitCategory[] = [
     id: 'enmusubi',
     label: { ja: '縁結び', en: 'Good Relationships', zh: '結緣・姻緣', es: 'Buenas relaciones', fr: 'Belles rencontres', ko: '인연·연애운' },
     aliases: ['縁結び', '良縁'],
+    landing: {
+      heading: '縁結びの神社',
+      intro: [
+        '「縁結び」は、恋愛や結婚だけでなく、仕事・友人・家族など、人と人との良いご縁を結んでほしいと願うご利益です。',
+        '同じ「縁結び」でも、神社によって由緒や御祭神、伝わっている願いごとの傾向は少しずつ異なります。このページでは「縁結び」「良縁」と表記されている神社をまとめて紹介します。',
+      ],
+      tips: [
+        '参拝の前に、その神社が縁結びで知られる由来（御祭神・伝承）を確認しておくと、願いごとを整理しやすくなります。',
+        '夫婦円満・子授けなど、近い願いごとの神社は、神社一覧のご利益の絞り込みから探せます。',
+      ],
+      guideIds: ['enmusubi-top10'],
+    },
   },
   {
     id: 'fufu',
@@ -35,6 +61,18 @@ export const benefitCategories: BenefitCategory[] = [
     id: 'yakuyoke',
     label: { ja: '厄除け・方除け', en: 'Warding off Misfortune', zh: '消災解厄', es: 'Protección contra la mala suerte', fr: 'Protection contre le malheur', ko: '액막이·방위 액막이' },
     aliases: ['厄除け', '厄除開運', '厄除け・厄払い', '開運厄除', '厄除け・浄化', '方除け', '八方除け'],
+    landing: {
+      heading: '厄除け・方除けの神社',
+      intro: [
+        '「厄除け」は、災いや不運を避けたいと願うご利益、「方除け」は、方位に関わる災いを避けるご利益として知られています。「厄払い」「八方除け」などの表記も、このページでまとめて紹介します。',
+        '厄年に当たる年の参拝や、節分・年始の参拝で訪れる人が多い願いごとです。',
+      ],
+      tips: [
+        '厄年の年齢や数え方、おすすめの参拝時期は、特集記事で詳しく解説しています。',
+        '厄除けのご祈祷を受けられるかどうか、受付時間や初穂料は、参拝前に各神社の公式案内で確認してください。',
+      ],
+      guideIds: ['yakudoshi-2027', 'hatsumode-2027'],
+    },
   },
   {
     id: 'kaiun',
@@ -45,11 +83,35 @@ export const benefitCategories: BenefitCategory[] = [
     id: 'kinun',
     label: { ja: '金運', en: 'Wealth Luck', zh: '財運', es: 'Fortuna económica', fr: 'Chance financière', ko: '금운·재물운' },
     aliases: ['金運', '金運上昇', '財運'],
+    landing: {
+      heading: '金運の神社',
+      intro: [
+        '「金運」は、収入や財運、暮らしの豊かさを願うご利益です。神社によって「金運上昇」「財運」など表記が異なるため、このページでは近い表記をまとめています。',
+        '商売や事業の発展を願う場合は「商売繁盛」のページもあわせてご覧ください。',
+      ],
+      tips: [
+        'ご利益は神社ごとの由緒や御祭神によって異なります。詳しい由来は各神社のページで確認できます。',
+        '吉日に参拝したい場合は、開運カレンダーで一粒万倍日や天赦日を確認できます。',
+      ],
+      guideIds: ['kinun-top5'],
+    },
   },
   {
     id: 'shobai',
     label: { ja: '商売繁盛・産業', en: 'Business Prosperity', zh: '生意興隆・產業', es: 'Prosperidad en los negocios', fr: 'Prospérité des affaires', ko: '사업번창·산업' },
     aliases: ['商売繁盛', '産業繁栄', '産業開発'],
+    landing: {
+      heading: '商売繁盛・産業繁栄の神社',
+      intro: [
+        '「商売繁盛」は、商いや事業がうまくいくことを願うご利益です。このページでは「商売繁盛」に加えて、「産業繁栄」「産業開発」と表記されている神社もまとめて紹介します。',
+        '会社や店舗の繁栄を願うご祈祷を受け付けている神社も多くあります。',
+      ],
+      tips: [
+        '企業や店舗向けのご祈祷は、予約の要否や初穂料が神社ごとに異なります。参拝前に各神社の公式案内で確認してください。',
+        '金運のご利益を探している場合は「金運の神社」のページもあわせてご覧ください。',
+      ],
+      guideIds: ['kinun-top5'],
+    },
   },
   {
     id: 'shusse',
@@ -65,6 +127,18 @@ export const benefitCategories: BenefitCategory[] = [
     id: 'gakugyo',
     label: { ja: '学業・合格祈願', en: 'Academic & Exam Success', zh: '學業・考試合格', es: 'Estudios y exámenes', fr: 'Études et examens', ko: '학업·합격기원' },
     aliases: ['学業成就', '合格祈願'],
+    landing: {
+      heading: '学業成就・合格祈願の神社',
+      intro: [
+        '「学業成就」は学ぶ人の努力を後押ししてほしいという願い、「合格祈願」は受験や資格試験などの合格を願うご利益です。このページでは両方をまとめて紹介します。',
+        '受験生の参拝が増える冬から春にかけては、境内や授与所が混み合うことがあります。',
+      ],
+      tips: [
+        '合格祈願のお守りや絵馬の授与時間は、各神社の案内をご確認ください。',
+        '特集記事では、合格祈願で知られる神社を紹介しています。',
+      ],
+      guideIds: ['goukaku-kigan-jinja'],
+    },
   },
   {
     id: 'geino',
