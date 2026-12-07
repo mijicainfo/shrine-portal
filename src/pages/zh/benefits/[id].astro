@@ -1,0 +1,12 @@
+---
+// ご利益別の解説ページ（/zh/benefits/<id>/）。中身は共通部品 BenefitLandingPage。
+import BenefitLandingPage from '../../../components/BenefitLandingPage.astro';
+import { benefitCategories } from '../../../data/benefitCategories';
+
+export function getStaticPaths() {
+  return benefitCategories.filter((c) => c.landing).map((c) => ({ params: { id: c.id } }));
+}
+const { id } = Astro.params;
+---
+
+<BenefitLandingPage lang="zh" id={id!} />

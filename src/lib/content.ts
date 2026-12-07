@@ -79,10 +79,9 @@ function loadReleasedIds() {
 
 /**
  * Which languages have a live page for this locale-less path (e.g. "/shrines/ise-jingu/").
- * Shrine and guide detail pages depend on release dates; /benefits/ pages exist in Japanese only; every other page exists in all 6.
+ * Shrine and guide detail pages depend on release dates; every other page exists in all 6.
  */
 export async function availableLangs(basePath: string): Promise<Lang[]> {
-  if (/^\/benefits(\/|$)/.test(basePath)) return ['ja'];
   const m =basePath.match(/^\/(shrines|guides)\/([^/]+)\/?$/);
   if (!m) return ALL_LANGS;
   const released = await loadReleasedIds();
