@@ -46,6 +46,8 @@ Cette page sélectionne **des sanctuaires dont le site officiel permet de confir
 - **Kyoto et Osaka** : [Kitano Tenmangu](/fr/shrines/kitano-tenmangu/) (Kyoto), [Sugawara-in Tenmangu Shrine](/fr/shrines/sugawarain-tenmangu/) (Kyoto), [Osaka Tenmangu](/fr/shrines/osaka-tenmangu/) (Osaka)
 - **Chugoku et Kyushu** : [Hofu Tenmangu](/fr/shrines/hofu-tenmangu/) (Hofu, préfecture de Yamaguchi), [Shoin Shrine (Hagi)](/fr/shrines/shoin-jinja-hagi/) (Hagi, préfecture de Yamaguchi), [Dazaifu Tenmangu](/fr/shrines/dazaifu-tenmangu/) (préfecture de Fukuoka)
 
+Pour voir par région d’autres sanctuaires dédiés aux études et aux examens, en plus de ceux de cet article, consultez aussi la [page Études et examens](/fr/benefits/gakugyo/).
+
 ## Ce qu'il est utile de vérifier avant la visite
 
 - **Horaires d'accueil et réservation** : si beaucoup de sanctuaires n'exigent pas de réservation pour les prières individuelles, certains en demandent une, ou fixent des horaires précis. Les horaires d'accueil varient d'un sanctuaire à l'autre et peuvent changer les jours de cérémonies ou d'événements.

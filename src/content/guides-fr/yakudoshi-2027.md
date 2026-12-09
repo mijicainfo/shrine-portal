@@ -74,6 +74,8 @@ Comme repère traditionnel, le Tsurugaoka Hachimangu et le Kitano Tenmangu citen
 
 En 2027, Setsubun tombe le 3 février. La période allant du début de l'année à Setsubun correspond à celle de la hatsumode et du yakuyoke, et certains sanctuaires sont alors très fréquentés. Pour les heures de réception et l'affluence, consultez le site officiel du sanctuaire où vous souhaitez aller.
 
+Pour choisir le jour de la visite, le [Calendrier des jours fastes 2027](/fr/calendar/2027/) présente mois par mois le Tenshanichi, l’Ichiryū-manbai-bi et d’autres jours de 2027. Ces annotations du calendrier relèvent des coutumes de la vie quotidienne, et non de critères fixés par les sanctuaires.
+
 ## Le yakubarai (prière de yakuyoke) : déroulement, contribution et tenue
 
 L'Association des sanctuaires de Tokyo explique que la façon courante de faire le yakubarai (la purification des malheurs) est de se rendre au sanctuaire pour y recevoir une prière. Voici le déroulement au Kitano Tenmangu, d'après son site officiel.
@@ -99,6 +101,8 @@ Pour les personnes qui, sans être dans un yakudoshi, enchaînent les mésaventu
 ## Les informations officielles de sanctuaires proposant des prières de yakuyoke
 
 La liste ci-dessus présente des exemples de sanctuaires qui publient sur leur site officiel des informations sur les prières de yakuyoke. Il ne s'agit pas d'un classement : nous présentons le contenu de leurs annonces. Pour l'histoire, l'accès et les détails sur les goshuin de chaque sanctuaire, consultez leur page respective.
+
+D’autres sanctuaires de protection contre le malheur se trouvent, par région, sur la [page Protection contre le malheur](/fr/benefits/yakuyoke/).
 
 ## Foire aux questions
 

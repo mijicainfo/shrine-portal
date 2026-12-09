@@ -74,6 +74,8 @@ As a traditional guideline, Tsurugaoka Hachimangu and Kitano Tenmangu point to S
 
 Setsubun in 2027 falls on February 3. The period from the start of the year to Setsubun overlaps with hatsumode and yakuyoke season, and some shrines become crowded. Check the official website of the shrine you plan to visit for reception hours and crowding.
 
+To help choose a day to visit, the [Auspicious Days Calendar 2027](/en/calendar/2027/) shows Tenshabi, Ichiryū-manbai-bi and other days for 2027, month by month. These calendar annotations are customs of everyday life, not standards set by shrines.
+
 ## The yakubarai (yakuyoke prayer): procedure, fee and clothing
 
 The Tokyo Shrine Association explains that the usual way of yakubarai is to visit a shrine and receive a prayer. Here is the procedure at Kitano Tenmangu, as described on its official website.
@@ -99,6 +101,8 @@ For people who are not in a yakudoshi but have had a run of bad luck lately, Mei
 ## Shrines with official yakuyoke information
 
 The list above gives examples of shrines whose official websites carry information on yakuyoke prayers. It is not a ranking; it introduces what they announce. For the history, access and goshuin of each shrine, see its own page.
+
+More shrines for warding off misfortune can be found by region on the [Warding off Misfortune page](/en/benefits/yakuyoke/).
 
 ## Frequently asked questions
 

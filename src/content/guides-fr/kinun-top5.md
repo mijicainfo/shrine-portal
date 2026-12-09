@@ -23,6 +23,8 @@ Les sanctuaires réputés pour la chance financière ont des origines très dive
 
 Beaucoup de visiteurs profitent de l'achat d'un nouveau portefeuille ou d'une nouvelle amulette pour s'y rendre. Prier avant d'acheter un billet de loterie, ou recevoir un goshuin dédié à la chance de gagner, sont également des façons populaires de visiter ces sanctuaires à travers tout le Japon.
 
+Les sanctuaires de la chance financière sont regroupés par région sur la [page Chance financière](/fr/benefits/kinun/), et ceux de la prospérité des affaires sur la [page Prospérité des affaires](/fr/benefits/shobai/). Pour choisir le jour de la visite, il y a aussi le [Calendrier des jours fastes 2027](/fr/calendar/2027/) (les annotations du calendrier sont des coutumes, et non des critères fixés par les sanctuaires).
+
 ## Ce qu'il est utile de savoir avant la visite
 
 - **Vérifiez les horaires du bureau du sanctuaire** : les amulettes de chance financière et les goshuin ne sont disponibles que pendant les horaires d'ouverture du bureau du sanctuaire. Renseignez-vous à l'avance sur ces horaires.

@@ -31,6 +31,8 @@ Le terme « enmusubi » recouvre des vœux très divers : certains espèrent voi
 
 Par exemple, les sanctuaires qui vénèrent un couple divin, comme l'Izanagi Jingu ou le Taga Taisha, sont réputés particulièrement puissants pour l'harmonie conjugale et l'accomplissement d'une union durable, tandis que ceux portés par une légende amoureuse, comme le Kifune Jinja, le sont pour la réussite en amour.
 
+Outre les sanctuaires de cet article, d’autres sanctuaires associés aux belles rencontres sont regroupés par région sur la [page Belles rencontres](/fr/benefits/enmusubi/).
+
 ## Ce qu'il convient de garder à l'esprit lors de la visite
 
 Lorsque vous visitez un sanctuaire pour prier pour de bonnes relations, garder à l'esprit les points suivants rendra votre visite d'autant plus agréable :

@@ -31,6 +31,8 @@ Certaines personnes prennent pour repère de venir pendant le « matsu no uchi �
 
 Le 15 janvier, certains sanctuaires célèbrent un rite où l'on brûle les décorations du Nouvel An et les ofuda (le rite du Sagicho au Tsurugaoka Hachimangu, la cérémonie de crémation des anciens ofuda au Sumiyoshi Taisha). Ils sont présentés plus loin, dans « Comment rendre les anciens ofuda et omamori ».
 
+Pour choisir le jour de la visite, vous pouvez aussi consulter le [Calendrier des jours fastes 2027](/fr/calendar/2027/), qui réunit mois par mois le Tenshanichi, l’Ichiryū-manbai-bi et d’autres jours de 2027. Ces annotations du calendrier relèvent des coutumes de la vie quotidienne, et non de critères fixés par les sanctuaires.
+
 ## Le déroulement de la visite (du temizu à la prière)
 
 Nous présentons le déroulement d'une visite une fois entré dans l'enceinte, en prenant pour exemples les étapes publiées sur la page « Étiquette et manières pour la visite » du site officiel de l'Ise Jingu et sur la page « À l'attention des visiteurs » du site officiel du Meiji Jingu.
@@ -109,6 +111,8 @@ Certains sanctuaires délivrent des goshuin limités, uniquement au Nouvel An.
 - **Sumiyoshi Taisha** : le « goshuin Hattatsu » était délivré à titre spécial pour le Nouvel An du 1er au 18 janvier (contribution de 1 000 yens). Du 1er au 17 janvier, les goshuin des quatre sanctuaires sont tous délivrés au Nankunsha (Hattatsu-san).
 
 Les goshuin limités, ou le fait de ne proposer que des feuilles pré-écrites (kakioki, écrites à l'avance sur papier), varient selon les sanctuaires et selon les années. Certaines périodes ne permettent pas d'écrire directement dans le carnet de goshuin : vérifiez donc à l'avance sur le site officiel.
+
+Pour choisir un sanctuaire de hatsumode selon votre vœu, les pages [Belles rencontres](/fr/benefits/enmusubi/), [Chance financière](/fr/benefits/kinun/), [Protection contre le malheur](/fr/benefits/yakuyoke/), [Études et examens](/fr/benefits/gakugyo/), [Prospérité des affaires](/fr/benefits/shobai/), [Bonne fortune et vœux](/fr/benefits/kaiun/) et [Sécurité du foyer](/fr/benefits/kanai/) regroupent par région les sanctuaires présentés.
 
 ## Comment rendre les anciens ofuda et omamori
 

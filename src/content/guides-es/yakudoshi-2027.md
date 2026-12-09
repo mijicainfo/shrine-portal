@@ -74,6 +74,8 @@ Como referencia tradicional, el Tsurugaoka Hachimangu y el Kitano Tenmangu menci
 
 El Setsubun de 2027 cae el 3 de febrero. El periodo que va desde el comienzo del año hasta el Setsubun coincide con la época del hatsumode y del yakuyoke, y muchos santuarios se llenan de gente. Consulte en el sitio web oficial del santuario que desea visitar el horario de recepción y si suele haber aglomeración.
 
+Para elegir el día de la visita, el [Calendario de días propicios 2027](/es/calendar/2027/) muestra mes a mes el Tenshanichi, el Ichiryū-manbai-bi y otros días de 2027. Estas anotaciones del calendario son costumbres de la vida cotidiana, no criterios fijados por los santuarios.
+
 ## El yakubarai (oración de yakuyoke): desarrollo, ofrenda y vestimenta
 
 La Asociación de Santuarios de Tokio explica que lo habitual para el yakubarai es acudir a un santuario y recibir una oración. Aquí presentamos el desarrollo tomando como ejemplo la guía oficial del Kitano Tenmangu.
@@ -99,6 +101,8 @@ Para quienes no están en un año crítico pero sienten que últimamente les ocu
 ## Guías oficiales de santuarios con oraciones de yakuyoke
 
 La lista de arriba reúne ejemplos de santuarios cuyos sitios web oficiales publican información sobre las oraciones de yakuyoke. No es una clasificación: presenta lo que cada uno anuncia. Para la historia, el acceso y los goshuin de cada santuario, consulte su página.
+
+Encontrarás más santuarios de protección contra la mala suerte, por región, en la [página de Protección contra la mala suerte](/es/benefits/yakuyoke/).
 
 ## Preguntas frecuentes
 

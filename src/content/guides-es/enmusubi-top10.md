@@ -31,6 +31,8 @@ Hablar de \"enmusubi\" puede significar cosas distintas para cada persona: unos 
 
 Por ejemplo, los santuarios que consagran a parejas divinas, como Izanagi Jingu o Taga Taisha, se asocian especialmente con la armonía matrimonial y las buenas relaciones duraderas, mientras que un santuario con una leyenda romántica como Kifune Jinja tiene fama de una bendición particularmente poderosa para el éxito en el amor.
 
+Además de los santuarios de este artículo, otros santuarios con el beneficio de las buenas relaciones están reunidos por región en la [página de Buenas relaciones](/es/benefits/enmusubi/).
+
 ## Qué tener presente al visitar
 
 Al visitar un santuario para orar por buenas relaciones, tener en cuenta los siguientes puntos ayuda a disfrutar de una peregrinación más placentera.

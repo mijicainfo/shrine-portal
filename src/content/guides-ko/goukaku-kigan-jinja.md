@@ -46,6 +46,8 @@ entries:
 - **교토・오사카**: [Kitano Tenmangu](/ko/shrines/kitano-tenmangu/)(교토시), [Sugawara-in Tenmangu Shrine](/ko/shrines/sugawarain-tenmangu/)(교토시), [오사카 덴만구](/ko/shrines/osaka-tenmangu/)(오사카시)
 - **주고쿠・규슈**: [호후텐만구](/ko/shrines/hofu-tenmangu/)(야마구치현 호후시), [쇼인 신사(하기)](/ko/shrines/shoin-jinja-hagi/)(야마구치현 하기시), [Dazaifu Tenmangu](/ko/shrines/dazaifu-tenmangu/)(후쿠오카현)
 
+이 글에 실린 신사 외에도 학업 성취·합격 기원의 신사를 지역별로 보고 싶다면 [학업·합격기원 페이지](/ko/benefits/gakugyo/)도 살펴보세요.
+
 ## 참배 전에 확인해 두면 좋은 점
 
 - **접수 시간과 예약 여부**: 개인 기도는 예약이 필요 없는 신사가 많은 한편, 예약이 필요한 신사나 시간이 정해져 있는 신사도 있습니다. 접수 시간은 신사마다 다르며, 제전이나 행사가 있는 날에는 달라질 수 있습니다.

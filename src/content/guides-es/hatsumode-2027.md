@@ -31,6 +31,8 @@ Hay quien toma como referencia el "matsu no uchi" (el periodo en que se mantiene
 
 Hay santuarios que el 15 de enero celebran un rito en el que se queman los adornos de Año Nuevo y los ofuda (el ritual Sagicho del Tsurugaoka Hachimangu y la ceremonia de quema de ofuda antiguos (Tondo) del Sumiyoshi Taisha; se presentan más abajo en "Cómo devolver los ofuda y omamori antiguos").
 
+Para elegir el día de la visita, también está el [Calendario de días propicios 2027](/es/calendar/2027/), que reúne mes a mes el Tenshanichi, el Ichiryū-manbai-bi y otros días de 2027. Estas anotaciones del calendario son costumbres de la vida cotidiana, no criterios fijados por los santuarios.
+
 ## Cómo es la visita (del temizu a la reverencia de oración)
 
 Tomando como ejemplo los pasos que figuran en "Etiqueta y modales de la visita" del sitio web oficial del Santuario de Ise (Jingu) y en "Para quienes visitan" del sitio web oficial del Meiji Jingu, presentamos el recorrido una vez dentro del recinto.
@@ -109,6 +111,8 @@ Hay santuarios que ofrecen goshuin limitados que solo se reciben en Año Nuevo.
 - **Sumiyoshi Taisha**: ofrecía el "goshuin Hattatsu" como entrega especial de Año Nuevo del 1 al 18 de enero (ofrenda de 1.000 yenes). Del 1 al 17 de enero, los goshuin de los cuatro santuarios se entregan todos en el Nankunsha (Hattatsu-san).
 
 La disponibilidad de goshuin limitados, o de que solo se ofrezcan en papel ya escrito (kakioki), varía según el santuario y el año. Como hay periodos en que no se puede escribir directamente en el goshuincho (el cuaderno de goshuin), consulte de antemano el sitio web oficial.
+
+Para elegir un santuario para el hatsumode según tu deseo, las páginas de [Buenas relaciones](/es/benefits/enmusubi/), [Fortuna económica](/es/benefits/kinun/), [Protección contra la mala suerte](/es/benefits/yakuyoke/), [Estudios y exámenes](/es/benefits/gakugyo/), [Prosperidad en los negocios](/es/benefits/shobai/), [Buena fortuna y deseos](/es/benefits/kaiun/) y [Seguridad del hogar](/es/benefits/kanai/) reúnen por región los santuarios que presentamos.
 
 ## Cómo devolver los ofuda y omamori antiguos
 

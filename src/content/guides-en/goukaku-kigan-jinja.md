@@ -46,6 +46,8 @@ On this page, we have chosen **shrines whose official websites list prayers or i
 - **Kyoto and Osaka**: [Kitano Tenmangu](/en/shrines/kitano-tenmangu/) (Kyoto), [Sugawara-in Tenmangu Shrine](/en/shrines/sugawarain-tenmangu/) (Kyoto), [Osaka Tenmangu](/en/shrines/osaka-tenmangu/) (Osaka)
 - **Chugoku and Kyushu**: [Hofu Tenmangu](/en/shrines/hofu-tenmangu/) (Hofu, Yamaguchi Prefecture), [Shoin Shrine (Hagi)](/en/shrines/shoin-jinja-hagi/) (Hagi, Yamaguchi Prefecture), [Dazaifu Tenmangu](/en/shrines/dazaifu-tenmangu/) (Fukuoka Prefecture)
 
+To see shrines for academic success and exam success by region, including ones not covered in this article, please also visit the [Academic & Exam Success page](/en/benefits/gakugyo/).
+
 ## Things to Check Before You Visit
 
 - **Reception hours and whether a reservation is needed**: At many shrines individual prayers need no reservation, but some require one, and some have set times. Reception hours differ from shrine to shrine and may change on festival and event days.

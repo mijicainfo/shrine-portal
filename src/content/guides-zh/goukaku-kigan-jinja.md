@@ -46,6 +46,8 @@ entries:
 - **京都・大阪**：[北野天満宮](/zh/shrines/kitano-tenmangu/)（京都市）、[菅原院天満宮神社](/zh/shrines/sugawarain-tenmangu/)（京都市）、[大阪天満宮](/zh/shrines/osaka-tenmangu/)（大阪市）
 - **中國・九州**：[防府天滿宮](/zh/shrines/hofu-tenmangu/)（山口縣防府市）、[松陰神社](/zh/shrines/shoin-jinja-hagi/)（山口縣萩市）、[太宰府天満宮](/zh/shrines/dazaifu-tenmangu/)（福岡縣）
 
+想依地區查看本文以外、同樣有學業成就・考試合格御利益的神社，也請參考[學業・考試合格頁面](/zh/benefits/gakugyo/)。
+
 ## 參拜前想先確認的事項
 
 - **受理時間與是否需要預約**：許多神社的個人祈禱無需預約，但也有需要預約的神社，或時間固定的神社。受理時間因神社而異，遇到祭典或活動的日子也可能有所變動。

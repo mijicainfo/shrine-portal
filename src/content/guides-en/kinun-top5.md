@@ -23,6 +23,8 @@ Shrines known for financial-luck blessings come from all kinds of backgrounds: s
 
 Many visitors time their trip to coincide with buying a new wallet or amulet. It's also popular to visit before purchasing a lottery ticket, or to receive a goshuin specifically blessed for a winning draw — styles of worship found at money-luck shrines all across Japan.
 
+Shrines for wealth luck are gathered by region on the [Wealth Luck page](/en/benefits/kinun/), and shrines for business prosperity on the [Business Prosperity page](/en/benefits/shobai/). To help choose a day to visit, there is also the [Auspicious Days Calendar 2027](/en/calendar/2027/) (calendar annotations are customs, not standards set by shrines).
+
 ## Things to Keep in Mind When You Visit
 
 - **Check the shrine office's hours**: Financial-luck charms and goshuin are only available while the shrine office is open. Be sure to check the hours in advance.

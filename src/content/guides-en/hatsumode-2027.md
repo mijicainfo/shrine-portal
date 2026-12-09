@@ -31,6 +31,8 @@ Some people aim to visit within "matsu no uchi," the period when New Year pine d
 
 Some shrines hold a ritual on January 15 at which New Year decorations and old talismans are burned (Tsurugaoka Hachimangu's Sagicho ritual and Sumiyoshi Taisha's old-talisman burning ceremony; see "Returning old amulets and talismans" below).
 
+To help choose a day to visit, there is also the [Auspicious Days Calendar 2027](/en/calendar/2027/), which sets out Tenshabi, Ichiryū-manbai-bi and other days for 2027, month by month. These calendar annotations are customs of everyday life, not standards set by shrines.
+
 ## How to visit: from washing your hands to praying
 
 The steps below follow the official pages of Ise Jingu ("Etiquette and manners for visiting") and Meiji Jingu ("For visitors").
@@ -109,6 +111,8 @@ Some shrines offer goshuin (shrine stamps) only at New Year.
 - **Sumiyoshi Taisha**: It offered the "Hattatsu goshuin" as a special New Year item from January 1 to 18 (1,000 yen). From January 1 to 17, the goshuin of all four shrines are given out at Nankunsha (Hattatsu-san).
 
 Special goshuin and arrangements, such as pre-written sheets only (kakioki), differ from shrine to shrine and from year to year. Some shrines also stop writing directly into goshuin books for a period, so please check the official website beforehand.
+
+When choosing a hatsumode shrine by your wish, the pages for [Good Relationships](/en/benefits/enmusubi/), [Wealth Luck](/en/benefits/kinun/), [Warding off Misfortune](/en/benefits/yakuyoke/), [Academic & Exam Success](/en/benefits/gakugyo/), [Business Prosperity](/en/benefits/shobai/), [Good Fortune & Wishes](/en/benefits/kaiun/) and [Household Safety](/en/benefits/kanai/) gather the shrines we list by region.
 
 ## Returning old amulets and talismans
 

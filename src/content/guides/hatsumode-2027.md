@@ -112,7 +112,7 @@ entries:
 
 限定の御朱印や、書き置き（紙に書いたもの）のみの対応になる場合は、神社ごと・年ごとに異なります。御朱印帳への直接の書き入れができない期間もあるため、事前に公式サイトで確認してください。
 
-初詣の神社を願いごとから選ぶときは、[縁結び](/benefits/enmusubi/)・[金運](/benefits/kinun/)・[厄除け・方除け](/benefits/yakuyoke/)・[学業成就・合格祈願](/benefits/gakugyo/)・[商売繁盛](/benefits/shobai/)のページに、掲載している神社を地方別にまとめています。
+初詣の神社を願いごとから選ぶときは、[縁結び](/benefits/enmusubi/)・[金運](/benefits/kinun/)・[厄除け・方除け](/benefits/yakuyoke/)・[学業成就・合格祈願](/benefits/gakugyo/)・[商売繁盛](/benefits/shobai/)・[開運・諸願成就](/benefits/kaiun/)・[家内安全](/benefits/kanai/)のページに、掲載している神社を地方別にまとめています。
 
 ## 古いお札・お守りの納め方
 

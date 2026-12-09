@@ -31,6 +31,8 @@ The term "enmusubi" covers a lot of ground: some visitors are hoping for romanti
 
 Shrines that enshrine a married couple of deities, such as Izanagi Jingu and Taga Taisha, are said to hold especially strong blessings for marital harmony and lasting relationships, while shrines with a romantic legend of their own, such as Kifune Jinja, are considered particularly powerful for romantic success.
 
+Shrines known for enmusubi beyond those in this article are gathered by region on the [Good Relationships page](/en/benefits/enmusubi/).
+
 ## Tips for Your Visit
 
 Keep the following in mind when visiting a shrine to pray for enmusubi, for a more meaningful visit:

@@ -23,6 +23,8 @@ Los santuarios conocidos por sus bendiciones de suerte financiera tienen orígen
 
 Muchos visitantes aprovechan la ocasión para estrenar cartera o amuleto en el momento de la visita. También son populares estilos de peregrinación como orar antes de comprar un billete de lotería o recibir un goshuin especial para orar por un premio, costumbres muy extendidas en los santuarios de suerte financiera de todo Japón.
 
+Los santuarios de la fortuna económica están reunidos por región en la [página de Fortuna económica](/es/benefits/kinun/), y los de la prosperidad en los negocios en la [página de Prosperidad en los negocios](/es/benefits/shobai/). Para elegir el día de la visita, también está el [Calendario de días propicios 2027](/es/calendar/2027/) (las anotaciones del calendario son costumbres, no criterios fijados por los santuarios).
+
 ## Qué tener presente al visitar
 
 - **Consultar el horario de la oficina del santuario**: los amuletos y goshuin de suerte financiera solo se pueden recibir mientras la oficina está abierta. Conviene verificar el horario de antemano.
