@@ -44,6 +44,8 @@ Pour les deux sanctuaires suivants, nous n'avons pas confirmé de lien particuli
 
 Pour savoir si 2027 est pour vous une année néfaste, consultez le [tableau des yakudoshi 2027](/fr/guides/yakudoshi-2027/) ; pour préparer la visite du Nouvel An, le [guide du hatsumode 2027](/fr/guides/hatsumode-2027/).
 
+Pour choisir un sanctuaire selon votre vœu, la [page Protection contre le malheur](/fr/benefits/yakuyoke/) et la [page Bonne fortune et vœux](/fr/benefits/kaiun/) regroupent par région les sanctuaires présentés.
+
 ## Ce qu'il est utile de savoir pour visiter les sanctuaires en année du Mouton
 
 - **Les articles de bénédiction du zodiaque commencent souvent à être délivrés vers la fin de l'année** : de nombreux sanctuaires commencent à délivrer ema, amulettes et autres articles du zodiaque de la fin de l'année jusqu'aux alentours du Nouvel An, et le contenu comme le calendrier varient selon le sanctuaire. En octobre 2026, le seul sanctuaire présenté ici dont l'annonce officielle pour 2027 était confirmée est le Tanashi Jinja, pour ses ema. Pour savoir si des articles sont délivrés et à quelles dates, consultez le site officiel de chaque sanctuaire.

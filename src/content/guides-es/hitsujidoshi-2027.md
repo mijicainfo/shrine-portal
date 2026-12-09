@@ -44,6 +44,8 @@ En los dos santuarios siguientes no hemos confirmado un vínculo especial con el
 
 Para saber si 2027 es para usted un año de mala suerte, consulte la [tabla de yakudoshi 2027](/es/guides/yakudoshi-2027/); para preparar la visita de Año Nuevo, la [guía de hatsumode 2027](/es/guides/hatsumode-2027/).
 
+Para elegir un santuario según tu deseo, la [página de Protección contra la mala suerte](/es/benefits/yakuyoke/) y la [página de Buena fortuna y deseos](/es/benefits/kaiun/) reúnen por región los santuarios que presentamos.
+
 ## Qué conviene saber al visitar en el Año de la Oveja
 
 - **Los artículos del zodiaco suelen empezar a ofrecerse a finales de año**: en muchos santuarios, la entrega de artículos del zodiaco, como ema y amuletos, empieza desde finales de año hasta el Año Nuevo, y el contenido y las fechas varían de un santuario a otro. En octubre de 2026, lo único de 2027 cuyo anuncio oficial se pudo confirmar fueron los ema del Tanashi Jinja que presentamos aquí. Consulte en el sitio web oficial de cada santuario si se ofrecen y cuándo.

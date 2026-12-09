@@ -45,4 +45,6 @@ Parmi les sept sanctuaires de ce guide, le seul dont le site officiel indique qu
 - **Profitez des légendes en tant que légendes** : des récits comme « le serpent blanc est le messager de Benzaiten » relèvent de croyances et de traditions transmises dans différentes régions. Ils ne garantissent aucun bienfait. Il convient de se recueillir avec respect et dans le calme.
 - **Lors de l'observation de serpents blancs vivants** : suivez les consignes affichées sur place. Il peut aussi exister des règles concernant la photographie.
 
+Pour chercher d’autres sanctuaires associés à la chance financière ou à la bonne fortune, la [page Chance financière](/fr/benefits/kinun/) et la [page Bonne fortune et vœux](/fr/benefits/kaiun/) regroupent par région les sanctuaires présentés.
+
 Pour plus de détails sur l'histoire, l'accès et les informations sur les goshuin de chaque sanctuaire, consultez leur page respective.

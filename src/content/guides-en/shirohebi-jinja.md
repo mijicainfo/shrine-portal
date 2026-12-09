@@ -45,4 +45,6 @@ Of the seven shrines in this guide, the only one whose official website says vis
 - **Enjoy the legends as legends**: Stories such as "the white snake is Benzaiten's messenger" are beliefs and traditions passed down in various places. They do not guarantee any blessing. Please visit quietly and with respect.
 - **When viewing live white snakes**: Follow the instructions posted on site. There may also be rules about photography.
 
+To look for other shrines associated with wealth luck or good fortune, the [Wealth Luck page](/en/benefits/kinun/) and the [Good Fortune & Wishes page](/en/benefits/kaiun/) gather the shrines we list by region.
+
 You can find full details on each shrine's history, access, and goshuin information on its individual page.

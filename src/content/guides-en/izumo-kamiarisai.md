@@ -60,4 +60,6 @@ Another that should not be missed is the <a href="http://sadajinjya.jp/?m=wp&amp
 - **If you are visiting several shrines, watch the overlap of dates**: Hinomisaki Shrine's Kamiarisai runs November 19-25 and Kumano Taisha's November 19 to December 4, for example, so the periods differ from shrine to shrine. Plan around the dates of Izumo Taisha's rites and the festival days of the other shrines.
 - **Visit quietly**: Sada Shrine's official website explains that in the old days the Kamiarisai was a festival of abstinence in which music, dancing and noise were avoided. At the ritual sites today, too, please try to keep quiet.
 
+Besides Izumo Taisha, other shrines known for enmusubi are gathered by region on the [Good Relationships page](/en/benefits/enmusubi/).
+
 You can find full details on each shrine's history, access, and goshuin information on its individual page.

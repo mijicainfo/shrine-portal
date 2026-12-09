@@ -45,4 +45,6 @@ De los siete santuarios de esta guía, el único cuyo sitio web oficial indica q
 - **Disfrutar las leyendas como leyendas**: relatos como "la serpiente blanca es la mensajera de Benzaiten" son creencias y tradiciones transmitidas en distintos lugares. No garantizan ninguna bendición. Se ruega visitar con respeto y en silencio.
 - **Al observar serpientes blancas vivas**: seguir las indicaciones del lugar. También puede haber normas sobre fotografía.
 
+Para buscar otros santuarios asociados a la fortuna económica o a la buena fortuna, la [página de Fortuna económica](/es/benefits/kinun/) y la [página de Buena fortuna y deseos](/es/benefits/kaiun/) reúnen por región los santuarios que presentamos.
+
 Encontrará información detallada sobre la historia, el acceso y los goshuin de cada santuario en su propia página.

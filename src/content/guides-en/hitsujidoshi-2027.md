@@ -44,6 +44,8 @@ We have not confirmed any special Sheep-year connection for the next two shrines
 
 To check whether 2027 is an unlucky year for you, see the [2027 yakudoshi chart](/en/guides/yakudoshi-2027/). To prepare for New Year visits, see the [2027 hatsumode guide](/en/guides/hatsumode-2027/).
 
+To choose a shrine by your wish, the [Warding off Misfortune page](/en/benefits/yakuyoke/) and the [Good Fortune & Wishes page](/en/benefits/kaiun/) gather the shrines we list by region.
+
 ## Things to Know When Visiting in a Sheep Year
 
 - **Zodiac items are often offered from the end of the year**: Many shrines begin offering zodiac items such as ema and amulets from the end of the year through around the New Year, and details and dates differ from shrine to shrine. As of October 2026, the only official announcement for 2027 that we could confirm among the shrines introduced here was Tanashi Jinja's ema. Please check each shrine's official website for whether items will be offered and when.

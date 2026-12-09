@@ -60,4 +60,6 @@ Autre fête à ne pas manquer : le <a href="http://sadajinjya.jp/?m=wp&amp;WID=4
 - **Si vous visitez plusieurs sanctuaires, surveillez les chevauchements de dates** : le Kamiarisai du Hinomisaki Shrine va du 19 au 25 novembre et celui du Kumano Taisha du 19 novembre au 4 décembre, par exemple ; les périodes diffèrent donc d'un sanctuaire à l'autre. Organisez votre visite en fonction des dates des rites de l'Izumo Taisha et des jours de fête des autres sanctuaires.
 - **Recueillez-vous dans le calme** : le site officiel du Sada Shrine explique qu'autrefois le Kamiarisai était une fête d'abstinence pendant laquelle on évitait musique, danses et tapage. Aujourd'hui encore, sur les lieux des cérémonies, essayez de rester silencieux.
 
+Outre l’Izumo Taisha, d’autres sanctuaires connus pour les belles rencontres sont regroupés par région sur la [page Belles rencontres](/fr/benefits/enmusubi/).
+
 Pour plus de détails sur l'histoire, l'accès et les informations sur les goshuin de chaque sanctuaire, consultez leur page respective.
