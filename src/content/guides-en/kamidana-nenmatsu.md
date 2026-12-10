@@ -120,6 +120,8 @@ Jinja Honcho advises receiving the o-fuda after the "ki" period has ended when i
 
 The Tokyo Shrine Association introduces placing a miyagata on a cleaned chest of drawers or bookshelf, and also mentions small miyagata that can be hung on a wall.
 
+To look for a shrine to visit in the new year, the [Household Safety page](/en/benefits/kanai/) and the [Good Fortune & Wishes page](/en/benefits/kaiun/) gather the shrines we list by region.
+
 ## In Summary
 
 The basic flow of year-end kamidana care is to return your old o-fuda with thanks for the year, purify the altar, and welcome the new o-fuda. The timing of returns, dondo-yaki reception, how to change sakaki, and what to offer all vary by region and shrine. Using the official guidance as a reference, what matters most is to keep going sincerely, at a pace you can manage. If you are just setting up your kamidana, please also see [Setting Up a Kamidana at Home](/en/guides/kamidana-kazarikata/). For more on the types of o-fuda and omamori, see our [Guide to Shrine Amulets and Talismans](/en/items/).

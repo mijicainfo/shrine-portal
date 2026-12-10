@@ -127,6 +127,8 @@ Colocar un shimenawa (しめ縄) frente al kamidana cumple la función de "kekka
 
 Cada mañana, después de renovar las ofrendas, se realiza frente al kamidana el ritual de "nirei nihakushu ichirei" (dos reverencias, dos palmadas, una reverencia) para saludar el comienzo del día y expresar la gratitud de siempre. Más que la corrección de la etiqueta, lo que se valora es el sentimiento de juntar las manos ante la deidad cada día. Para más detalles sobre los tipos de ofrendas y el momento de renovar el ofuda, consulta la página [Cómo honrar el kamidana](/es/kamidana/).
 
+Para buscar un santuario donde rezar por la seguridad de la familia, la [página de Seguridad del hogar](/es/benefits/kanai/) reúne por región los santuarios que presentamos.
+
 ## En resumen
 
 El kamidana no es en absoluto una instalación complicada: con un miyagata y los shingu básicos, cualquier hogar puede comenzar a venerarlo sin dificultad. Puede ser una buena idea empezar con un isshazukuri y el mínimo de shingu, e ir completando el conjunto poco a poco según el estilo de vida. Sobre el significado y los tipos de ofuda en sí, también lo explicamos en la [guía de objetos sagrados](/es/items/), que puedes consultar también.

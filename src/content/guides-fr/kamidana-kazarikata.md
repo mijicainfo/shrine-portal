@@ -127,6 +127,8 @@ Placer une shimenawa (corde sacrée) devant le kamidana marque, tel un « kekkai
 
 Chaque matin, après avoir renouvelé les offrandes, on s'incline devant le kamidana en suivant le rituel « deux révérences, deux battements de mains, une révérence » (nirei nihakushu ichirei), pour saluer le début de la journée et exprimer sa gratitude quotidienne. Plus que la rigueur du geste, c'est l'intention même de joindre chaque jour les mains devant les kami qui compte véritablement. Pour plus de détails sur les types d'offrandes et le moment idéal pour renouveler les ofuda, consultez la page [Comment installer et vénérer un kamidana](/fr/kamidana/).
 
+Pour chercher un sanctuaire où prier pour la sécurité de votre famille, la [page Sécurité du foyer](/fr/benefits/kanai/) regroupe par région les sanctuaires présentés.
+
 ## En résumé
 
 Le kamidana n'est en rien une installation imposante : avec un miyagata et les objets sacrés de base, chaque foyer peut commencer à le vénérer sans difficulté. On peut par exemple débuter avec un issha-zukuri et un ensemble minimal d'objets sacrés, puis enrichir peu à peu l'installation au fil du quotidien. Pour en savoir plus sur la signification et les différents types d'ofuda, consultez également notre [guide des objets et amulettes des sanctuaires](/fr/items/).

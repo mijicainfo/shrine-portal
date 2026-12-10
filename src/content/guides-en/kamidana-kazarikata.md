@@ -127,6 +127,8 @@ Hanging a shimenawa (sacred straw rope) in front of the kamidana serves as a "ke
 
 Each morning, after refreshing the offerings, stand in front of the kamidana and follow the "two bows, two claps, one bow" ritual, greeting the start of the day and expressing your everyday gratitude. What matters most is not getting the etiquette exactly right, but the sincere feeling of pressing your hands together in prayer to the kami each day. For a detailed look at the types of offerings and how often to replace your o-fuda, see our [How to Enshrine a Kamidana](/en/kamidana/) page.
 
+To look for a shrine to visit with a prayer for your family’s safety, the [Household Safety page](/en/benefits/kanai/) gathers the shrines we list by region.
+
 ## In Summary
 
 A kamidana is never a large or elaborate installation — with just a miyagata and the basic altar fittings, any household can begin enshrining one without difficulty. It may be a good idea to start with a single-door miyagata and a minimal set of altar fittings, and gradually build things up to suit your lifestyle. For more on the meaning and types of o-fuda themselves, please also see our [Guide to Shrine Amulets and Talismans](/en/items/).

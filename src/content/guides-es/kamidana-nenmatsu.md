@@ -120,6 +120,8 @@ Jinja Honcho aconseja, cuando el periodo de "ki" coincide con el fin de año y e
 
 La Asociación de Santuarios de Tokio presenta la opción de limpiar bien la parte superior de una cómoda o de una estantería y colocar allí un miyagata, y menciona también que existen miyagata pequeños que pueden colgarse de la pared.
 
+Para buscar un santuario que visitar en el nuevo año, la [página de Seguridad del hogar](/es/benefits/kanai/) y la [página de Buena fortuna y deseos](/es/benefits/kaiun/) reúnen por región los santuarios que presentamos.
+
 ## En resumen
 
 El proceso básico del cuidado del kamidana a fin de año consiste en devolver los ofuda antiguos con gratitud por el año transcurrido, purificar el altar y recibir los ofuda nuevos. El momento de la devolución, la recepción en el dondo-yaki, la forma de cambiar el sakaki y el contenido de las ofrendas varían según la región y el santuario. Tomando como referencia las indicaciones oficiales, lo más importante es continuar con sinceridad y a un ritmo asumible. Para quienes están preparando su kamidana por primera vez, también puede consultarse [Cómo instalar un kamidana en casa](/es/guides/kamidana-kazarikata/). Los tipos de ofuda y omamori se presentan también en la [guía de objetos sagrados](/es/items/).

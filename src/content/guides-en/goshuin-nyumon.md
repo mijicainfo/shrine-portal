@@ -139,6 +139,8 @@ Goshuin are received after you have prayed. How to pass through a torii, purify 
 
 Where to get a goshuin book, and what shapes and sizes there are, is explained in [How to Choose a Goshuincho: Where to Get One, Shapes and Prices Compared](/en/guides/goshuincho-erabikata/).
 
+If you would like to find shrines for goshuin by your wish, see also the [Find by Benefit page](/en/benefits/): shrines we list for good relationships, wealth luck, warding off misfortune, academic success and more are gathered by region.
+
 ## About this information
 
 - The meaning, origin and etiquette of goshuin are based on the official guidance of the Miyagi Prefecture Shrine Association, the Tokyo Shrine Association, the Japan Tourism Agency's multilingual commentary database, the Japan National Tourism Organization (JNTO), Asakusa Jinja and Sakuragi Jinja. The website of Jinja Honcho could not be displayed when we checked, so we have not referred to it.

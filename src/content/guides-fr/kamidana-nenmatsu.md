@@ -120,6 +120,8 @@ Jinja Honcho conseille de recevoir l'ofuda après la fin de la période de « ki
 
 L'Association des sanctuaires de Tokyo présente la possibilité de placer un miyagata sur une commode ou une bibliothèque nettoyée, et mentionne aussi l'existence de petits miyagata que l'on peut accrocher au mur.
 
+Pour chercher un sanctuaire à visiter pour la nouvelle année, la [page Sécurité du foyer](/fr/benefits/kanai/) et la [page Bonne fortune et vœux](/fr/benefits/kaiun/) regroupent par région les sanctuaires présentés.
+
 ## En résumé
 
 Le déroulement de base de l'entretien du kamidana en fin d'année consiste à rendre ses anciens ofuda en remerciant pour l'année écoulée, à purifier l'autel, puis à accueillir les nouveaux ofuda. Le moment du dépôt, la réception du dondo-yaki, la manière de changer le sakaki et le contenu des offrandes varient tous selon les régions et les sanctuaires. En prenant pour repère les indications officielles, l'essentiel est de poursuivre de bon cœur, à un rythme que l'on peut tenir. Si vous êtes en train d'installer votre kamidana, consultez aussi [Installer un kamidana chez soi](/fr/guides/kamidana-kazarikata/). Pour en savoir plus sur les différents types d'ofuda et d'omamori, voir notre [guide des objets et amulettes des sanctuaires](/fr/items/).

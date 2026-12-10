@@ -139,6 +139,8 @@ Le goshuin se reçoit après la prière. Comment franchir le torii, se purifier 
 
 Où se procurer un goshuincho, et quelles formes et tailles existent, c’est expliqué dans [Comment choisir son goshuincho : où l’obtenir, forme, prix et différences expliqués](/fr/guides/goshuincho-erabikata/).
 
+Si vous souhaitez trouver des sanctuaires pour le goshuin selon votre vœu, consultez aussi la page [Chercher par bienfait](/fr/benefits/) : les sanctuaires présentés pour les belles rencontres, la chance financière, la protection contre le malheur, les études et d’autres vœux y sont regroupés par région.
+
 ## À propos de ces informations
 
 - Le sens, l'origine et les usages du goshuin s'appuient sur les informations officielles de Miyagi Jinjacho, de Tokyo Jinjacho, de la base de données de textes explicatifs multilingues de l'Agence du tourisme du Japon, de l'Office national du tourisme japonais (JNTO), de l'Asakusa Jinja et du Sakuragi Jinja. Le site de Jinja Honcho (Association des sanctuaires du Japon) n'a pas pu s'afficher lors de la vérification ; nous ne l'avons donc pas consulté.
