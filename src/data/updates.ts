@@ -43,16 +43,16 @@ export interface UpdateEntry {
 // translated line per locale (and an optional `href`).
 export const updates: UpdateEntry[] = [
   {
-    date: '2026-12-04',
+    date: '2026-12-10',
     category: 'other',
     note: {
-      ja: '開運カレンダーに「願いごとで吉日を探す」、参拝ガイドに持ち物＆マナーチェックを追加しました',
-      en: 'Added "Find lucky days by wish" to the lucky-day calendar and a packing and manners checklist to the visit guide',
-      zh: '在開運月曆新增「依心願尋找吉日」，並在參拜指南新增攜帶物品與禮儀清單',
-      es: 'Añadimos al calendario la búsqueda de días propicios según tu deseo, y a la guía de visita una lista de objetos y modales',
-      fr: 'Ajout au calendrier d’une recherche de jours fastes selon votre vœu, et au guide de visite d’une liste des affaires et des usages',
-      ko: '개운 달력에 "소원별로 길일 찾기"를, 참배 가이드에 준비물·매너 체크를 추가했습니다',
-      href: '/calendar/2027/',
+      ja: '名古屋の羊神社に、未年の授与品と正月三が日の歩行者専用の情報を追加しました',
+      en: 'Added Year of the Sheep charms and New Year pedestrian-only information for Hitsuji Shrine in Nagoya',
+      zh: '在名古屋羊神社頁面新增未年授與品與新年前三天行人專用的資訊',
+      es: 'Añadimos al santuario Hitsuji de Nagoya los amuletos del Año de la Oveja y el acceso peatonal de Año Nuevo',
+      fr: 'Ajout pour le sanctuaire Hitsuji de Nagoya des amulettes de l’année du Mouton et de la zone piétonne du Nouvel An',
+      ko: '나고야 히쓰지 신사에 미년 수여품과 정월 사흘 보행자 전용 정보를 추가했습니다',
+      href: '/shrines/hitsuji-jinja-nagoya/',
     },
   },
   {
