@@ -6,11 +6,11 @@ export type DeityTextLang = 'en' | 'zh' | 'es' | 'fr' | 'ko';
 
 export const deityText: Record<string, Record<DeityTextLang, [string, string]>> = {
   amaterasu: {
-    en: ['Amaterasu Omikami', 'The sun goddess, regarded as the ancestral deity of the imperial family.'],
-    zh: ['天照大御神', '掌管太陽的女神，被視為皇室的祖神。'],
-    es: ['Amaterasu Omikami', 'Diosa del sol, considerada la antepasada de la familia imperial.'],
-    fr: ['Amaterasu Omikami', 'Déesse du soleil, considérée comme l’ancêtre de la famille impériale.'],
-    ko: ['아마테라스 오미카미', '태양을 다스리는 여신으로, 황실의 조상신으로 여겨집니다.'],
+    en: ['Amaterasu Omikami', 'A goddess likened to the sun, regarded as the ancestral deity of the imperial family.'],
+    zh: ['天照大御神', '常被比喻為太陽的女神，被視為皇室的祖神。'],
+    es: ['Amaterasu Omikami', 'Diosa comparada con el sol, considerada la antepasada de la familia imperial.'],
+    fr: ['Amaterasu Omikami', 'Déesse comparée au soleil, considérée comme l’ancêtre de la famille impériale.'],
+    ko: ['아마테라스 오미카미', '태양에 비유되는 여신으로, 황실의 조상신으로 여겨집니다.'],
   },
   izanagi: {
     en: ['Izanagi no Mikoto', 'Said to have given birth to the Japanese islands together with Izanami.'],
@@ -335,11 +335,11 @@ export const deityText: Record<string, Record<DeityTextLang, [string, string]>> 
     ko: ['안토쿠 천황', '단노우라 전투에서 어린 나이에 세상을 떠난 천황입니다.'],
   },
   sutoku: {
-    en: ['Emperor Sutoku', 'The emperor exiled to Sanuki after the Hogen Rebellion.'],
-    zh: ['崇德天皇', '保元之亂後被流放到讚岐的天皇。'],
-    es: ['Emperador Sutoku', 'Emperador desterrado a Sanuki tras la rebelión Hogen.'],
-    fr: ['Empereur Sutoku', 'Empereur exilé à Sanuki après la rébellion de Hogen.'],
-    ko: ['스토쿠 천황', '호겐의 난 이후 사누키로 옮겨진 천황입니다.'],
+    en: ['Emperor Sutoku', 'The 75th emperor. After abdicating, he was defeated in the Hogen Rebellion and exiled to Sanuki.'],
+    zh: ['崇德天皇', '第75代天皇。退位後在保元之亂中落敗，被流放到讚岐。'],
+    es: ['Emperador Sutoku', 'Emperador número 75. Tras abdicar, fue derrotado en la rebelión Hogen y desterrado a Sanuki.'],
+    fr: ['Empereur Sutoku', '75e empereur. Après son abdication, vaincu lors de la rébellion de Hogen, il fut exilé à Sanuki.'],
+    ko: ['스토쿠 천황', '제75대 천황. 양위 후 호겐의 난에서 패해 사누키로 유배되었습니다.'],
   },
   hideyoshi: {
     en: ['Toyotomi Hideyoshi', 'The Sengoku-period warlord who unified Japan.'],

@@ -27,7 +27,7 @@ export interface Deity {
 }
 
 export const deities: Deity[] = [
-  { id: 'amaterasu', name: '天照大御神', reading: 'あまてらすおおみかみ', kind: 'myth', lineage: '神明', role: '太陽をつかさどる女神。皇室の祖先神とされます。', match: /^(天照(大|皇)|天照坐|大日[孁霎靈]|天疎向津|撞賢木)/, insight: 'ise-jingu' },
+  { id: 'amaterasu', name: '天照大御神', reading: 'あまてらすおおみかみ', kind: 'myth', lineage: '神明', role: '太陽にもたとえられる女神。皇室の祖先神とされます。', match: /^(天照(大|皇)|天照坐|大日[孁霎靈]|天疎向津|撞賢木)/, insight: 'ise-jingu' },
   { id: 'okuninushi', name: '大国主命', reading: 'おおくにぬしのみこと', kind: 'myth', lineage: '出雲', role: '国造りの神。縁結びの神としても知られます。', match: /大国主|大己貴|大穴牟遅|大那牟遅|大穴持|大名持|八千矛|顕国玉/, insight: 'izumo-taisha' },
   { id: 'susanoo', name: '素戔嗚尊', reading: 'すさのおのみこと', kind: 'myth', role: '天照大御神の弟神。八岐大蛇を退治した神話で知られます。', match: /須佐之男|須佐能|素[戔盞]嗚|素戔男|素佐之男|牛頭天王/ },
   { id: 'izanagi', name: '伊弉諾尊', reading: 'いざなぎのみこと', kind: 'myth', role: '伊弉冉尊とともに国生みをしたと伝わる神です。', match: /伊[弉邪射耶]那?[諾]|伊[邪射耶]那[岐伎]/ },
@@ -64,7 +64,7 @@ export const deities: Deity[] = [
   { id: 'kumano-fusumi', name: '熊野夫須美大神', reading: 'くまのふすみのおおかみ', kind: 'myth', lineage: '熊野', role: '熊野三山で祀られる神です。', match: /熊野[夫牟]須美/ },
   { id: 'ketsumiko', name: '家都美御子大神', reading: 'けつみみこのおおかみ', kind: 'myth', lineage: '熊野', role: '熊野三山で祀られる神です。', match: /家都美?御子/ },
   { id: 'hayatama', name: '熊野速玉大神', reading: 'くまのはやたまのおおかみ', kind: 'myth', lineage: '熊野', role: '熊野三山で祀られる神です。', match: /熊野速玉|^速玉之?男/ },
-  { id: 'sutoku', name: '崇徳天皇', reading: 'すとくてんのう', kind: 'imperial', role: '保元の乱ののち、讃岐に移された天皇です。', match: /崇徳(天皇|上皇)/ },
+  { id: 'sutoku', name: '崇徳天皇', reading: 'すとくてんのう', kind: 'imperial', role: '第75代天皇。譲位後、保元の乱に敗れて讃岐に流されました。', match: /崇徳(天皇|上皇)/ },
   { id: 'jimmu', name: '神武天皇', reading: 'じんむてんのう', kind: 'imperial', role: '初代の天皇と伝えられます。', match: /神武天皇|神日本磐余/ },
   { id: 'yamatotakeru', name: '日本武尊', reading: 'やまとたけるのみこと', kind: 'imperial', role: '各地の遠征の伝説で知られる皇子です。', match: /日本武|倭建|大和武/ },
   { id: 'chuai', name: '仲哀天皇', reading: 'ちゅうあいてんのう', kind: 'imperial', lineage: '八幡', role: '第14代天皇。神功皇后の夫、応神天皇の父とされます。', match: /仲哀|帯中[津日]|足仲彦/ },
