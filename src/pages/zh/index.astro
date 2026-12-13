@@ -10,7 +10,7 @@ import { getImage } from 'astro:assets';
 import { updates } from '../../data/updates';
 import { getPublished } from '../../lib/content';
 import AmazonPicks from '../../components/AmazonPicks.astro';
-import VisitChecklist from '../../components/VisitChecklist.astro';
+import HomeSanpaiGuide from '../../components/HomeSanpaiGuide.astro';
 
 const shrines = await getPublished('shrinesZh');
 const newest = [...shrines].sort((a, b) => a.data.order - b.data.order).slice(0, 6);
@@ -258,88 +258,7 @@ const featuredPrefectures = [
     <AmazonPicks set="home" />
   </section>
 
-  <section id="guide" class="bg-shrine-indigo py-16 text-shrine-paper">
-    <div class="mx-auto max-w-6xl px-4 sm:px-6">
-      <h2 class="font-serif-jp text-xl font-bold sm:text-2xl">新手參拜指南</h2>
-      <p class="mt-1 text-sm text-shrine-paper/70">
-        禮儀作法可能因地區或神社略有不同，但只要掌握以下基本流程，就能安心參拜。不必想得太複雜，最重要的是心懷對神明的感謝之意。
-      </p>
-
-      <div class="mt-8 overflow-hidden rounded-2xl bg-black/20 shadow-lg">
-        <div class="aspect-video w-full">
-          <iframe
-            class="h-full w-full"
-            src="https://www.youtube.com/embed/RKWpIV8rUT8"
-            title="参拝の心と形（参拜的心與形）"
-            loading="lazy"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowfullscreen
-          ></iframe>
-        </div>
-        <p class="bg-black/20 px-4 py-2 text-xs text-shrine-paper/70">
-          影片來自<a href="https://www.youtube.com/@jinjahoncho6712" target="_blank" rel="noopener noreferrer" class="underline hover:text-shrine-paper">神社本廳官方頻道</a>——「參拝の心と形」（日文影片）。
-          <a href="https://www.youtube.com/watch?v=RKWpIV8rUT8" target="_blank" rel="noopener noreferrer" class="ml-2 whitespace-nowrap underline hover:text-shrine-paper">▶ 在 YouTube 開啟</a>
-        </p>
-      </div>
-
-      <div class="mt-8 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
-        <div class="rounded-2xl bg-white/5 p-6">
-          <p class="font-serif-jp text-3xl font-bold text-shrine-gold">01</p>
-          <h3 class="mt-2 font-bold">於鳥居前行禮</h3>
-          <p class="mt-2 text-sm text-shrine-paper/80">
-            鳥居標誌著神域與俗世的界線，可想像成神明居所的大門。穿過鳥居前先輕輕行一禮。參道正中央被認為是神明的通道，因此稍微靠邊行走較為禮貌。
-          </p>
-        </div>
-        <div class="rounded-2xl bg-white/5 p-6">
-          <p class="font-serif-jp text-3xl font-bold text-shrine-gold">02</p>
-          <h3 class="mt-2 font-bold">於手水舍淨身</h3>
-          <p class="mt-2 text-sm text-shrine-paper/80">
-            用杓子舀水，先洗左手，再洗右手。接著將水倒入左手掌心漱口。最後將杓子豎起，讓剩餘的水沿柄流下清洗杓柄——這是留給下一位參拜者的貼心禮節。
-          </p>
-        </div>
-        <div class="rounded-2xl bg-white/5 p-6">
-          <p class="font-serif-jp text-3xl font-bold text-shrine-gold">03</p>
-          <h3 class="mt-2 font-bold">投賽錢、搖鈴</h3>
-          <p class="mt-2 text-sm text-shrine-paper/80">
-            輕輕將硬幣投入賽錢箱，若設有鈴鐺則搖響它。鈴聲一方面向神明宣告自己的到來，另一方面也被認為具有驅散邪氣的作用。
-          </p>
-        </div>
-        <div class="rounded-2xl bg-white/5 p-6">
-          <p class="font-serif-jp text-3xl font-bold text-shrine-gold">04</p>
-          <h3 class="mt-2 font-bold">二拜二拍手一拜</h3>
-          <p class="mt-2 text-sm text-shrine-paper/80">
-            深深鞠躬兩次，在胸前拍手兩次，再深深鞠躬一次。拍手之後，靜靜在心中表達謝意或許下心願（部分神社如出雲大社的作法略有不同）。
-          </p>
-        </div>
-        <div class="rounded-2xl bg-white/5 p-6">
-          <p class="font-serif-jp text-3xl font-bold text-shrine-gold">05</p>
-          <h3 class="mt-2 font-bold">在社務所領取御朱印</h3>
-          <p class="mt-2 text-sm text-shrine-paper/80">
-            參拜完成後，可以在社務所領取御朱印（參拜印記）或御守（護身符）。每一份御朱印都有獨特的印章與手寫墨跡，是絕佳的參拜紀念——若想收集，建議準備一本御朱印帳。
-          </p>
-        </div>
-        <div class="rounded-2xl bg-white/5 p-6">
-          <p class="font-serif-jp text-3xl font-bold text-shrine-gold">06</p>
-          <h3 class="mt-2 font-bold">離開前再次回頭行禮</h3>
-          <p class="mt-2 text-sm text-shrine-paper/80">
-            穿過鳥居離開前，習慣上會回頭望向本殿方向再行一禮，作為此次參拜的最後致謝。
-          </p>
-        </div>
-      </div>
-
-      <VisitChecklist />
-
-      <div class="mt-10 rounded-2xl border border-shrine-gold/30 bg-white/5 p-6 text-center">
-        <p class="text-sm text-shrine-paper/80">鳥居的走法、手水與拜禮的禮儀，我們用照片與插圖做了詳細的解說。</p>
-        <div class="mt-4 flex flex-col items-center justify-center gap-3 sm:flex-row sm:flex-wrap sm:gap-x-6 sm:gap-y-3">
-          <a href="/zh/guides/jinja-sanpai-guide/" class="inline-block rounded-full bg-shrine-gold px-6 py-2.5 text-sm font-bold text-shrine-ink transition hover:opacity-90">閱讀「第一次參拜神社指南」 →</a>
-          <a href="/zh/guides/goshuin-nyumon/" class="text-sm text-shrine-paper/80 underline hover:text-shrine-paper">想了解御朱印的領取方式，請看「御朱印入門指南」 →</a>
-          <a href="/zh/guides/goshuincho-erabikata/" class="text-sm text-shrine-paper/80 underline hover:text-shrine-paper">想挑選御朱印帳，請看「御朱印帳的選擇方式」 →</a>
-        </div>
-      </div>
-    </div>
-  </section>
+  <HomeSanpaiGuide />
 
   <!-- About Shrines & Kami -->
   <section id="shinto" class="bg-white py-16">

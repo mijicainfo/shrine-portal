@@ -4,6 +4,8 @@ description: "Pour votre première visite dans un sanctuaire japonais : comment 
 publishDate: 2026-11-21
 ---
 
+Pour le seul résumé ou la liste à vérifier avant de partir, voyez [La visite en un coup d’œil](/fr/#guide) sur la page d’accueil. Cet article détaille chaque étape, photos à l’appui.
+
 ## Le déroulement d’une visite au sanctuaire (pour les débutants)
 
 Une visite au sanctuaire se compose de 6 étapes. Il n’y a pas de règle compliquée : il suffit de retenir l’enchaînement **« s’incliner à l’entrée », « se purifier les mains », « prier avec des révérences et des battements de mains », « s’incliner de nouveau en repartant »**.
@@ -27,8 +29,8 @@ Les usages varient légèrement d’un sanctuaire à l’autre. Dans ce cas, **s
 Le torii marque la frontière entre le domaine des dieux et le monde de tous les jours. L’Office national du tourisme japonais (JNTO) indique que l’usage d’origine est de s’incliner une fois devant le torii avant d’entrer.
 
 <figure class="not-prose my-8">
-<img src="/images/guides/sanpai-guide/torii.webp" alt="Un torii en pierre et l’allée qui le prolonge" width="1000" height="667" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25 shadow-sm" />
-<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">Un torii et l’allée d’accès (Soja Daijingu, Echizen, Fukui)<br />Photo : <a href="https://commons.wikimedia.org/wiki/File:Soja_Daijingu_Echizen_torii_2023.jpg" target="_blank" rel="noopener noreferrer" class="underline">Kumatan69</a> / <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener noreferrer" class="underline">CC BY-SA 4.0</a> (Wikimedia Commons)</figcaption>
+<img src="/images/guides/sanpai-guide/torii-sakura.webp" alt="Un torii vermillon et des cerisiers en fleurs, l’allée au fond" width="1000" height="750" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25 shadow-sm" />
+<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">Torii et cerisiers en fleurs (sanctuaire Ujigami, Uji, Kyoto)<br />Photo : <a href="https://commons.wikimedia.org/wiki/File:Cherry_blossoms_and_Torii,_Ujigami_Shrine,_Kyoto_-_Apr_5,_2020.jpg" target="_blank" rel="noopener noreferrer" class="underline">Yousuke</a> / <a href="https://creativecommons.org/licenses/by-sa/2.0" target="_blank" rel="noopener noreferrer" class="underline">CC BY-SA 2.0</a> (Wikimedia Commons)</figcaption>
 </figure>
 
 La base de données de textes explicatifs multilingues de l’Agence du tourisme du Japon (explication du Hakusan Hime Jinja) précise elle aussi que le torii est l’entrée du sanctuaire, un passage du monde profane vers un lieu sacré, et qu’on exprime son respect en s’inclinant une fois avant de le franchir.
@@ -38,8 +40,8 @@ La base de données de textes explicatifs multilingues de l’Agence du tourisme
 Le chemin qui part du torii et mène vers le honden (le pavillon principal) s’appelle le sando. La base de données de l’Agence du tourisme du Japon (Hakusan Hime Jinja) indique que le centre du sando est considéré comme le passage des dieux, et invite donc à marcher sur le côté. Le JNTO explique de même qu’il est d’usage de ne pas franchir le torii pile au milieu, de face, mais de passer un peu à gauche ou à droite.
 
 <figure class="not-prose my-8">
-<img src="/images/guides/sanpai-guide/sando.webp" alt="Une allée bordée de lanternes de pierre" width="1000" height="750" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25 shadow-sm" />
-<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">Allée bordée de lanternes de pierre (Arashiyama Taki Shrine, Kyoto)<br />Photo : <a href="https://commons.wikimedia.org/wiki/File:Sando_and_stone_lanterns_of_Arashiyama_Taki_Shrine.JPG" target="_blank" rel="noopener noreferrer" class="underline">そらみみ</a> / <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener noreferrer" class="underline">CC BY-SA 4.0</a> (Wikimedia Commons)</figcaption>
+<img src="/images/guides/sanpai-guide/sando-kirishima-toro.webp" alt="Une allée droite sous les grands arbres, avec des lanternes vermillon" width="1000" height="750" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25 shadow-sm" />
+<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">Allée aux lanternes vermillon (Kirishima Jingu, Kirishima, Kagoshima)<br />Photo : <a href="https://commons.wikimedia.org/wiki/File:Sando_to_Kirishima-jing%C5%AB_(Kirishima,_Kagoshima)_VLux5_hdsr_05.jpg" target="_blank" rel="noopener noreferrer" class="underline">Hyppolyte de Saint-Rambert</a> / <a href="https://creativecommons.org/licenses/by/4.0" target="_blank" rel="noopener noreferrer" class="underline">CC BY 4.0</a> (Wikimedia Commons)</figcaption>
 </figure>
 
 L’Ise Jingu demande de marcher à gauche au Geku et à droite au Naiku. Il arrive ainsi que des sanctuaires aient leurs propres règles.
@@ -49,8 +51,8 @@ L’Ise Jingu demande de marcher à gauche au Geku et à droite au Naiku. Il arr
 Au « temizuya » (aussi appelé « chozuya »), situé le long du sando, on se purifie les mains et la bouche avant la prière. L’Ise Jingu explique que se laver les mains et la bouche est un rite simplifié du misogi (purification par l’eau).
 
 <figure class="not-prose my-8">
-<img src="/images/guides/sanpai-guide/temizuya.webp" alt="Un temizuya avec des louches alignées" width="1000" height="750" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25 shadow-sm" />
-<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">Un temizuya avec ses louches (Kasuga Shrine, Nerima, Tokyo)<br />Photo : <a href="https://commons.wikimedia.org/wiki/File:Kasuga-jinja_purification_basin_2023-08-03.jpg" target="_blank" rel="noopener noreferrer" class="underline">Asanagi</a> / CC0 (Wikimedia Commons)</figcaption>
+<img src="/images/guides/sanpai-guide/temizuya-kimono.webp" alt="Deux personnes en kimono se purifient à un temizuya au toit moussu" width="1000" height="663" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25 shadow-sm" />
+<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">Des visiteurs au temizuya (Kyoto)<br />Photo : <a href="https://commons.wikimedia.org/wiki/File:Yasaka_jinja_in_2018.jpg" target="_blank" rel="noopener noreferrer" class="underline">Charles W Clark</a> / <a href="https://creativecommons.org/licenses/by/2.0" target="_blank" rel="noopener noreferrer" class="underline">CC BY 2.0</a> (Wikimedia Commons)</figcaption>
 </figure>
 
 La marche à suivre indiquée officiellement par l’Ise Jingu comporte les 5 étapes suivantes.
@@ -79,8 +81,8 @@ Le Kitano Tenmangu indique à peu près la même marche à suivre, et précise q
 Devant le haiden, on dépose son offrande d’argent (saisen), puis on prie. Le principe de base est le « nihai nihakushu ippai » (deux révérences, deux battements de mains, une révérence) : deux révérences profondes, deux battements de mains, puis, pour finir, une révérence profonde.
 
 <figure class="not-prose my-8">
-<img src="/images/guides/sanpai-guide/haiden.webp" alt="Un haiden avec corde sacrée et cordon de cloche, et un tronc d’offrandes" width="1000" height="750" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25 shadow-sm" />
-<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">Un haiden et son tronc d’offrandes (Idate Shrine)<br />Photo : <a href="https://commons.wikimedia.org/wiki/File:Haiden_of_Idate-jinja_shrine.JPG" target="_blank" rel="noopener noreferrer" class="underline">Bachstelze</a> / <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener noreferrer" class="underline">CC BY-SA 3.0</a> (Wikimedia Commons)</figcaption>
+<img src="/images/guides/sanpai-guide/haiden-fushimi.webp" alt="Une salle de prière vermillon ornée d’une corde sacrée et de bandelettes de papier, avec des visiteurs" width="1000" height="681" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25 shadow-sm" />
+<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">Salle de prière vermillon (haiden intérieur du Fushimi Inari Taisha, Kyoto)<br />Photo : <a href="https://commons.wikimedia.org/wiki/File:Kyoto_Fushimi_Inari-taisha_Nai-haiden_4.jpg" target="_blank" rel="noopener noreferrer" class="underline">Zairon</a> / <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener noreferrer" class="underline">CC BY-SA 4.0</a> (Wikimedia Commons)</figcaption>
 </figure>
 
 <figure class="not-prose my-8">
@@ -110,25 +112,44 @@ Dans sa foire aux questions officielle, l’Izumo Taisha explique que l’usage 
 
 En cas de doute, le plus sûr est de **suivre les panneaux et les indications du sanctuaire**.
 
+<figure class="not-prose my-8">
+<div class="aspect-video w-full overflow-hidden rounded-2xl border border-shrine-gold/25">
+<iframe class="h-full w-full" src="https://www.youtube.com/embed/RKWpIV8rUT8" title="Comment prier dans un sanctuaire : l'esprit et la forme du culte" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">Vidéo de la <a href="https://www.youtube.com/@jinjahoncho6712" target="_blank" rel="noopener noreferrer" class="underline">chaîne officielle du Jinja Honcho (Association des sanctuaires shinto)</a> — « L'esprit et la forme du culte » (en japonais). <a href="https://www.youtube.com/watch?v=RKWpIV8rUT8" target="_blank" rel="noopener noreferrer" class="underline">▶ Ouvrir sur YouTube</a></figcaption>
+</figure>
+
 ## 5. Au torii de sortie aussi, s’incliner
 
 La base de données de l’Agence du tourisme du Japon (Hakusan Hime Jinja) invite, en repartant, à se retourner une fois sorti du torii et à s’incliner de nouveau pour exprimer son respect.
 
-## La différence entre un sanctuaire et un temple
-
-Le Japon compte des sanctuaires et des temples. Ce qu’on y vénère et la manière d’y prier diffèrent. Le JNTO l’explique ainsi.
-
-- **Entrée :** l’entrée d’un sanctuaire est un torii, celle d’un temple est un sanmon (porte de montagne).
-- **Religion :** le sanctuaire relève du shinto, le temple du bouddhisme.
-- **Manière de prier :** au sanctuaire, on frappe dans les mains. Au temple, on ne frappe pas dans les mains (on joint les mains en silence).
-- **Encens :** dans beaucoup de temples, on dépose une offrande, on prend des bâtons d’encens, et on éteint la flamme en l’éventant de la main (on ne souffle pas dessus).
-
 <figure class="not-prose my-8">
-<img src="/images/guides/sanpai-guide/temple.webp" alt="Une porte de temple à deux étages" width="1000" height="545" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25 shadow-sm" />
-<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">Porte d’un temple (Tofuku-ji, Kyoto)<br />Photo : <a href="https://commons.wikimedia.org/wiki/File:Tofukuji-Sanmon-M9589.jpg" target="_blank" rel="noopener noreferrer" class="underline">Fg2</a> / Public domain (Wikimedia Commons)</figcaption>
+<img src="/images/guides/sanpai-guide/torii-sunset.webp" alt="Un grand torii sur le ciel du soir et des silhouettes sur le rivage" width="1000" height="750" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25 shadow-sm" />
+<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">Le grand torii au crépuscule (sanctuaire d’Itsukushima, Hatsukaichi, Hiroshima)<br />Photo : <a href="https://commons.wikimedia.org/wiki/File:Itsukushima-jinja_torii_at_sunset.jpg" target="_blank" rel="noopener noreferrer" class="underline">Bernard Gagnon</a> / <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener noreferrer" class="underline">CC BY-SA 3.0</a> (Wikimedia Commons)</figcaption>
 </figure>
 
-Nous n’avons pas pu trouver d’explication officielle comparant ces usages à ceux des temples taïwanais. Ce guide ne présente que ce qui a pu être vérifié dans les informations officielles.
+## La différence entre un sanctuaire et un temple
+
+La différence fondamentale tient à **la foi dont relève le lieu**. Un sanctuaire relève du **shintô**, la religion autochtone du Japon, et honore les **kami**. Un temple relève du **bouddhisme**, né en Inde et arrivé au Japon par la Chine et la péninsule coréenne, et honore le **Bouddha**.
+
+| | Sanctuaire | Temple |
+|---|---|---|
+| **Foi** | Shintô (autochtone du Japon) | Bouddhisme (arrivé au VIe siècle) |
+| **Qui est honoré** | Les kami (la nature, les dieux des mythes, des personnages historiques…) | Bouddhas et bodhisattvas |
+| **Devant quoi on prie** | Le sanctuaire principal. L’objet sacré où réside le kami ne se voit généralement pas | La statue du pavillon principal (honzon) |
+| **Qui y officie** | Des prêtres shintô (shinshoku) | Des moines bouddhistes (soryo) |
+| **Occasions associées** | Première visite du nouveau-né, Shichi-Go-San, mariages shintô | Funérailles, offices commémoratifs, visites au cimetière |
+| **À l’entrée** | Un torii | Une porte sanmon |
+| **Comment prier** | Deux saluts, deux claquements, un salut | Joindre les paumes (sans claquer) |
+
+### Pourquoi se ressemblent-ils autant ?
+
+Pendant des siècles, le Japon a vénéré ensemble les kami et le Bouddha, une fusion appelée shinbutsu shugo, et certains sanctuaires abritaient des temples dans leur enceinte. L’ordonnance de séparation de 1868, première année de l’ère Meiji, les a officiellement distingués, mais certains sanctuaires et temples restent aujourd’hui encore côte à côte.
+
+<figure class="not-prose my-8">
+<img src="/images/guides/sanpai-guide/temple-nanzenji.webp" alt="Une grande porte de temple à deux étages entourée de feuillages d’automne" width="1000" height="708" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25 shadow-sm" />
+<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">Porte d’un temple en automne (Nanzen-ji, Kyoto)<br />Photo : <a href="https://commons.wikimedia.org/wiki/File:Nanzen-ji,_Kyoto_-_Nanzenji7340.jpg" target="_blank" rel="noopener noreferrer" class="underline">lumoplank</a> / CC0 (Wikimedia Commons)</figcaption>
+</figure>
 
 ## Le savoir-vivre dans l’enceinte
 

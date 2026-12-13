@@ -4,6 +4,8 @@ description: "給第一次參拜日本神社的人。依據伊勢的神宮、明
 publishDate: 2026-11-21
 ---
 
+只想確認流程，或出發前檢查攜帶物品的人，請看首頁的「[參拜流程快速看](/zh/#guide)」。本文則附照片詳細解說。
+
 ## 神社參拜的流程（給第一次參拜的人）
 
 神社的參拜，大致分為6個步驟。沒有困難的規定，只要掌握<strong>「入口處一鞠躬」「清潔雙手」「以鞠躬與拍手參拜」「回程時也一鞠躬」</strong>這個流程就可以了。
@@ -27,8 +29,8 @@ publishDate: 2026-11-21
 鳥居是區分神明的領域與平常世界的分界。日本政府觀光局（JNTO）介紹，在鳥居前先鞠躬一次再進入，是原本的禮儀。
 
 <figure class="not-prose my-8">
-<img src="/images/guides/sanpai-guide/torii.webp" alt="石造鳥居與其後延伸的參道" width="1000" height="667" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25 shadow-sm" />
-<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">鳥居與參道（總社大神宮，福井縣越前市）<br />照片：<a href="https://commons.wikimedia.org/wiki/File:Soja_Daijingu_Echizen_torii_2023.jpg" target="_blank" rel="noopener noreferrer" class="underline">Kumatan69</a>／<a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener noreferrer" class="underline">CC BY-SA 4.0</a>（Wikimedia Commons）</figcaption>
+<img src="/images/guides/sanpai-guide/torii-sakura.webp" alt="朱紅色鳥居與盛開的櫻花，後方是參道" width="1000" height="750" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25 shadow-sm" />
+<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">鳥居與櫻花（宇治上神社，京都府宇治市）<br />照片：<a href="https://commons.wikimedia.org/wiki/File:Cherry_blossoms_and_Torii,_Ujigami_Shrine,_Kyoto_-_Apr_5,_2020.jpg" target="_blank" rel="noopener noreferrer" class="underline">Yousuke</a>／<a href="https://creativecommons.org/licenses/by-sa/2.0" target="_blank" rel="noopener noreferrer" class="underline">CC BY-SA 2.0</a>（Wikimedia Commons）</figcaption>
 </figure>
 
 觀光廳的多語言解說文資料庫（白山比咩神社的解說）也說明，鳥居是神社的入口，是從世俗世界通往神聖場所的通道，進入之前先鞠躬一次以表敬意。
@@ -38,8 +40,8 @@ publishDate: 2026-11-21
 從鳥居通往本殿的道路，稱為參道。觀光廳的資料庫（白山比咩神社）介紹，參道的中央被認為是神明的通道，因此請靠邊行走。JNTO也說明，習慣上不從鳥居的正中央正面穿過，而是稍微靠向左右其中一側通過。
 
 <figure class="not-prose my-8">
-<img src="/images/guides/sanpai-guide/sando.webp" alt="石燈籠排列至深處的參道" width="1000" height="750" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25 shadow-sm" />
-<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">排列著石燈籠的參道（嵐山瀧神社，京都）<br />照片：<a href="https://commons.wikimedia.org/wiki/File:Sando_and_stone_lanterns_of_Arashiyama_Taki_Shrine.JPG" target="_blank" rel="noopener noreferrer" class="underline">そらみみ</a>／<a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener noreferrer" class="underline">CC BY-SA 4.0</a>（Wikimedia Commons）</figcaption>
+<img src="/images/guides/sanpai-guide/sando-kirishima-toro.webp" alt="穿過樹林的筆直參道與朱紅色燈籠" width="1000" height="750" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25 shadow-sm" />
+<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">立著朱紅色燈籠的參道（霧島神宮，鹿兒島縣霧島市）<br />照片：<a href="https://commons.wikimedia.org/wiki/File:Sando_to_Kirishima-jing%C5%AB_(Kirishima,_Kagoshima)_VLux5_hdsr_05.jpg" target="_blank" rel="noopener noreferrer" class="underline">Hyppolyte de Saint-Rambert</a>／<a href="https://creativecommons.org/licenses/by/4.0" target="_blank" rel="noopener noreferrer" class="underline">CC BY 4.0</a>（Wikimedia Commons）</figcaption>
 </figure>
 
 伊勢的神宮請大家配合，外宮靠左側通行，內宮靠右側通行。像這樣，有些神社設有自己的規定。
@@ -49,8 +51,8 @@ publishDate: 2026-11-21
 在參道途中的「手水舍（てみずや・ちょうずや）」，參拜前要清潔手與口。伊勢的神宮說明，洗淨手與口，是將禊（みそぎ）簡化後的儀式。
 
 <figure class="not-prose my-8">
-<img src="/images/guides/sanpai-guide/temizuya.webp" alt="擺放著木杓的手水舍" width="1000" height="750" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25 shadow-sm" />
-<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">手水舍，擺放著木杓（春日神社，東京都練馬區）<br />照片：<a href="https://commons.wikimedia.org/wiki/File:Kasuga-jinja_purification_basin_2023-08-03.jpg" target="_blank" rel="noopener noreferrer" class="underline">Asanagi</a>／CC0（Wikimedia Commons）</figcaption>
+<img src="/images/guides/sanpai-guide/temizuya-kimono.webp" alt="兩位穿和服的人在長滿青苔屋頂的手水舍淨手" width="1000" height="663" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25 shadow-sm" />
+<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">在手水舍淨手的參拜者（京都）<br />照片：<a href="https://commons.wikimedia.org/wiki/File:Yasaka_jinja_in_2018.jpg" target="_blank" rel="noopener noreferrer" class="underline">Charles W Clark</a>／<a href="https://creativecommons.org/licenses/by/2.0" target="_blank" rel="noopener noreferrer" class="underline">CC BY 2.0</a>（Wikimedia Commons）</figcaption>
 </figure>
 
 伊勢的神宮官方介紹的步驟，共有以下5個。
@@ -79,8 +81,8 @@ publishDate: 2026-11-21
 在拜殿前，先奉上賽錢，再進行參拜。基本是「二拜二拍手一拜（にはいにはくしゅいっぱい）」。深深鞠躬2次、拍手2次，最後再深深鞠躬1次。
 
 <figure class="not-prose my-8">
-<img src="/images/guides/sanpai-guide/haiden.webp" alt="掛有注連繩與鈴繩的拜殿，以及賽錢箱" width="1000" height="750" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25 shadow-sm" />
-<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">拜殿與賽錢箱（伊達神社）<br />照片：<a href="https://commons.wikimedia.org/wiki/File:Haiden_of_Idate-jinja_shrine.JPG" target="_blank" rel="noopener noreferrer" class="underline">Bachstelze</a>／<a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener noreferrer" class="underline">CC BY-SA 3.0</a>（Wikimedia Commons）</figcaption>
+<img src="/images/guides/sanpai-guide/haiden-fushimi.webp" alt="掛著注連繩與紙垂的朱紅色拜殿，以及前來參拜的人們" width="1000" height="681" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25 shadow-sm" />
+<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">朱紅色的拜殿（伏見稻荷大社內拜殿，京都市）<br />照片：<a href="https://commons.wikimedia.org/wiki/File:Kyoto_Fushimi_Inari-taisha_Nai-haiden_4.jpg" target="_blank" rel="noopener noreferrer" class="underline">Zairon</a>／<a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener noreferrer" class="underline">CC BY-SA 4.0</a>（Wikimedia Commons）</figcaption>
 </figure>
 
 <figure class="not-prose my-8">
@@ -110,25 +112,44 @@ publishDate: 2026-11-21
 
 不確定時，**配合該神社的告示或介紹**，是最可靠的做法。
 
+<figure class="not-prose my-8">
+<div class="aspect-video w-full overflow-hidden rounded-2xl border border-shrine-gold/25">
+<iframe class="h-full w-full" src="https://www.youtube.com/embed/RKWpIV8rUT8" title="参拝の心と形（参拜的心與形）" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">影片來自<a href="https://www.youtube.com/@jinjahoncho6712" target="_blank" rel="noopener noreferrer" class="underline">神社本廳官方頻道</a>——「參拝の心と形」（日文影片）。 <a href="https://www.youtube.com/watch?v=RKWpIV8rUT8" target="_blank" rel="noopener noreferrer" class="underline">▶ 在 YouTube 開啟</a></figcaption>
+</figure>
+
 ## 5. 回程經過鳥居時，也要鞠躬
 
 觀光廳的資料庫（白山比咩神社）介紹，回程走出鳥居之後，請回頭再鞠躬一次，以表敬意。
 
-## 神社與寺院的差別
-
-日本有神社與寺院，所供奉的對象與禮儀都不同。JNTO作了如下說明。
-
-- **入口：** 神社的入口是鳥居，寺院的入口是山門。
-- **宗教：** 神社是神道，寺院是佛教。
-- **參拜的禮儀：** 在神社要拍手。在寺院不拍手（安靜地合掌）。
-- **線香：** 在許多寺院，投入香油錢後可請領線香，火要用手搧熄（不用嘴巴吹熄）。
-
 <figure class="not-prose my-8">
-<img src="/images/guides/sanpai-guide/temple.webp" alt="寺院的二層山門" width="1000" height="545" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25 shadow-sm" />
-<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">寺院的山門（東福寺，京都）<br />照片：<a href="https://commons.wikimedia.org/wiki/File:Tofukuji-Sanmon-M9589.jpg" target="_blank" rel="noopener noreferrer" class="underline">Fg2</a>／Public domain（Wikimedia Commons）</figcaption>
+<img src="/images/guides/sanpai-guide/torii-sunset.webp" alt="晚霞下的大鳥居與海灘上行人的剪影" width="1000" height="750" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25 shadow-sm" />
+<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">黃昏的大鳥居（嚴島神社，廣島縣廿日市市）<br />照片：<a href="https://commons.wikimedia.org/wiki/File:Itsukushima-jinja_torii_at_sunset.jpg" target="_blank" rel="noopener noreferrer" class="underline">Bernard Gagnon</a>／<a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener noreferrer" class="underline">CC BY-SA 3.0</a>（Wikimedia Commons）</figcaption>
 </figure>
 
-至於與台灣的廟宇有什麼不同，我們沒有找到官方所做的比較說明，因此本指南並未進行比較。本指南只介紹能在官方介紹中確認的內容。
+## 神社與寺院的差別
+
+最根本的差別，在於**它屬於哪一種信仰**。神社屬於日本自古就有的**神道**，供奉**神明**。寺院屬於**佛教**——佛教起源於印度，經中國與朝鮮半島傳入日本——供奉**佛**。
+
+| | 神社 | 寺院 |
+|---|---|---|
+| **信仰** | 神道（日本固有的信仰） | 佛教（6世紀傳入） |
+| **供奉的對象** | 神明（自然、神話中的神、歷史人物等） | 佛（如來、菩薩等） |
+| **參拜的對象** | 本殿。神明寄宿的「御神體」通常看不到 | 本堂的佛像（本尊） |
+| **服事的人** | 神職（神主） | 僧侶（和尚） |
+| **關係密切的儀式** | 新生兒首次參拜、七五三、神前婚禮等 | 喪禮、法事、掃墓等 |
+| **入口的標誌** | 鳥居 | 山門 |
+| **參拜方式** | 二拜二拍手一拜（要拍手） | 合掌（不拍手） |
+
+### 為什麼看起來很像？
+
+日本有很長一段時間同時信仰神與佛，稱為「神佛習合」，有些神社境內也有寺院。1868年（明治元年）的神佛分離令在制度上把兩者分開，但至今仍有神社與寺院相鄰而立。
+
+<figure class="not-prose my-8">
+<img src="/images/guides/sanpai-guide/temple-nanzenji.webp" alt="紅葉環繞的兩層屋頂大山門" width="1000" height="708" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25 shadow-sm" />
+<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">紅葉中的寺院山門（南禪寺，京都市）<br />照片：<a href="https://commons.wikimedia.org/wiki/File:Nanzen-ji,_Kyoto_-_Nanzenji7340.jpg" target="_blank" rel="noopener noreferrer" class="underline">lumoplank</a>／CC0（Wikimedia Commons）</figcaption>
+</figure>
 
 ## 境內的禮儀
 

@@ -38,3 +38,9 @@ body {
   --font-serif-jp: "Noto Serif KR", "Noto Serif JP", serif;
   --font-sans-jp: "Noto Sans KR", "Noto Sans JP", sans-serif;
 }
+
+/* 見出しへのリンク（#…）で、固定ヘッダーの下に見出しが隠れないようにする */
+:is(h2, h3)[id],
+#guide {
+  scroll-margin-top: 6rem;
+}

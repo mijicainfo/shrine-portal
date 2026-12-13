@@ -4,6 +4,8 @@ description: "A guide for first-time visitors to Japanese shrines: how to pass t
 publishDate: 2026-11-21
 ---
 
+For just the outline, or a packing checklist before you go, see [Shrine Visit at a Glance](/en/#guide) on our top page. This article explains each step in detail, with photos.
+
 ## The Flow of a Shrine Visit (for First-Timers)
 
 A shrine visit can be divided into six steps. There are no difficult rules. If you remember the flow of **"bow at the entrance," "purify your hands," "pray with bows and claps," and "bow again on the way out,"** you will be fine.
@@ -27,8 +29,8 @@ Fine points of etiquette differ from shrine to shrine. In that case, **please fo
 A torii is the boundary between the realm of the kami and the everyday world. The Japan National Tourism Organization (JNTO) explains that the proper etiquette is to bow once in front of the torii before entering.
 
 <figure class="not-prose my-8">
-<img src="/images/guides/sanpai-guide/torii.webp" alt="A stone torii with an approach path beyond it" width="1000" height="667" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25 shadow-sm" />
-<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">A torii and the approach (Soja Daijingu, Echizen, Fukui)<br />Photo: <a href="https://commons.wikimedia.org/wiki/File:Soja_Daijingu_Echizen_torii_2023.jpg" target="_blank" rel="noopener noreferrer" class="underline">Kumatan69</a> / <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener noreferrer" class="underline">CC BY-SA 4.0</a> (Wikimedia Commons)</figcaption>
+<img src="/images/guides/sanpai-guide/torii-sakura.webp" alt="A vermilion torii and cherry blossoms, with the approach beyond" width="1000" height="750" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25 shadow-sm" />
+<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">Torii and cherry blossoms (Ujigami Shrine, Uji, Kyoto)<br />Photo: <a href="https://commons.wikimedia.org/wiki/File:Cherry_blossoms_and_Torii,_Ujigami_Shrine,_Kyoto_-_Apr_5,_2020.jpg" target="_blank" rel="noopener noreferrer" class="underline">Yousuke</a> / <a href="https://creativecommons.org/licenses/by-sa/2.0" target="_blank" rel="noopener noreferrer" class="underline">CC BY-SA 2.0</a> (Wikimedia Commons)</figcaption>
 </figure>
 
 The Japan Tourism Agency's multilingual commentary database (the commentary on Shirayama Hime Jinja) also explains that the torii is the entrance to a shrine and a passage from the secular world to a sacred place, and that you show respect by bowing once before passing through.
@@ -38,8 +40,8 @@ The Japan Tourism Agency's multilingual commentary database (the commentary on S
 The path that leads from the torii toward the main hall is the sando. The Japan Tourism Agency database (Shirayama Hime Jinja) advises walking toward the edge, because the center of the sando is said to be the path of the kami. JNTO also explains that it is the custom not to pass through the middle of a torii head-on, but to go through slightly to the left or right.
 
 <figure class="not-prose my-8">
-<img src="/images/guides/sanpai-guide/sando.webp" alt="A shrine approach lined with stone lanterns" width="1000" height="750" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25 shadow-sm" />
-<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">An approach lined with stone lanterns (Arashiyama Taki Shrine, Kyoto)<br />Photo: <a href="https://commons.wikimedia.org/wiki/File:Sando_and_stone_lanterns_of_Arashiyama_Taki_Shrine.JPG" target="_blank" rel="noopener noreferrer" class="underline">そらみみ</a> / <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener noreferrer" class="underline">CC BY-SA 4.0</a> (Wikimedia Commons)</figcaption>
+<img src="/images/guides/sanpai-guide/sando-kirishima-toro.webp" alt="A straight approach through tall trees, with vermilion lanterns" width="1000" height="750" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25 shadow-sm" />
+<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">An approach with vermilion lanterns (Kirishima Jingu, Kirishima, Kagoshima)<br />Photo: <a href="https://commons.wikimedia.org/wiki/File:Sando_to_Kirishima-jing%C5%AB_(Kirishima,_Kagoshima)_VLux5_hdsr_05.jpg" target="_blank" rel="noopener noreferrer" class="underline">Hyppolyte de Saint-Rambert</a> / <a href="https://creativecommons.org/licenses/by/4.0" target="_blank" rel="noopener noreferrer" class="underline">CC BY 4.0</a> (Wikimedia Commons)</figcaption>
 </figure>
 
 Ise Jingu asks visitors to walk on the left side at the Geku (Outer Shrine) and on the right side at the Naiku (Inner Shrine). In this way, some shrines have their own rules.
@@ -49,8 +51,8 @@ Ise Jingu asks visitors to walk on the left side at the Geku (Outer Shrine) and 
 At the "temizuya" (also read "chozuya"), the water basin along the sando, you purify your hands and mouth before praying. Ise Jingu explains that washing your hands and mouth is a simplified form of misogi, a purification rite.
 
 <figure class="not-prose my-8">
-<img src="/images/guides/sanpai-guide/temizuya.webp" alt="A temizuya with ladles laid out" width="1000" height="750" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25 shadow-sm" />
-<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">A temizuya with ladles (Kasuga Shrine, Nerima, Tokyo)<br />Photo: <a href="https://commons.wikimedia.org/wiki/File:Kasuga-jinja_purification_basin_2023-08-03.jpg" target="_blank" rel="noopener noreferrer" class="underline">Asanagi</a> / CC0 (Wikimedia Commons)</figcaption>
+<img src="/images/guides/sanpai-guide/temizuya-kimono.webp" alt="Two people in kimono purifying their hands at a moss-roofed temizuya" width="1000" height="663" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25 shadow-sm" />
+<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">Visitors at a temizuya (Kyoto)<br />Photo: <a href="https://commons.wikimedia.org/wiki/File:Yasaka_jinja_in_2018.jpg" target="_blank" rel="noopener noreferrer" class="underline">Charles W Clark</a> / <a href="https://creativecommons.org/licenses/by/2.0" target="_blank" rel="noopener noreferrer" class="underline">CC BY 2.0</a> (Wikimedia Commons)</figcaption>
 </figure>
 
 Ise Jingu officially gives the following five steps.
@@ -79,8 +81,8 @@ Kitano Tenmangu gives almost the same steps, and adds that you must not put the 
 In front of the haiden (worship hall), you make an offering and then pray. The basic form is "nihai nihakushu ippai (bow twice, clap twice, bow once)": two deep bows, two claps, and finally one deep bow.
 
 <figure class="not-prose my-8">
-<img src="/images/guides/sanpai-guide/haiden.webp" alt="A haiden with a sacred rope and bell rope, and an offering box" width="1000" height="750" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25 shadow-sm" />
-<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">A haiden and offering box (Idate Shrine)<br />Photo: <a href="https://commons.wikimedia.org/wiki/File:Haiden_of_Idate-jinja_shrine.JPG" target="_blank" rel="noopener noreferrer" class="underline">Bachstelze</a> / <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener noreferrer" class="underline">CC BY-SA 3.0</a> (Wikimedia Commons)</figcaption>
+<img src="/images/guides/sanpai-guide/haiden-fushimi.webp" alt="A vermilion worship hall hung with a sacred rope and paper streamers, with visitors in front" width="1000" height="681" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25 shadow-sm" />
+<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">A vermilion worship hall (inner haiden of Fushimi Inari Taisha, Kyoto)<br />Photo: <a href="https://commons.wikimedia.org/wiki/File:Kyoto_Fushimi_Inari-taisha_Nai-haiden_4.jpg" target="_blank" rel="noopener noreferrer" class="underline">Zairon</a> / <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener noreferrer" class="underline">CC BY-SA 4.0</a> (Wikimedia Commons)</figcaption>
 </figure>
 
 <figure class="not-prose my-8">
@@ -110,25 +112,44 @@ The official Q&A of Izumo Taisha says that the common form is "nirei nihakushu i
 
 When in doubt, **following the signs and guidance of that shrine** is the surest way.
 
+<figure class="not-prose my-8">
+<div class="aspect-video w-full overflow-hidden rounded-2xl border border-shrine-gold/25">
+<iframe class="h-full w-full" src="https://www.youtube.com/embed/RKWpIV8rUT8" title="How to Worship at a Shrine: The Spirit and Form of Worship" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">Video by the <a href="https://www.youtube.com/@jinjahoncho6712" target="_blank" rel="noopener noreferrer" class="underline">Jinja Honcho (Association of Shinto Shrines) official channel</a> — "The Spirit and Form of Worship" (in Japanese). <a href="https://www.youtube.com/watch?v=RKWpIV8rUT8" target="_blank" rel="noopener noreferrer" class="underline">▶ Open on YouTube</a></figcaption>
+</figure>
+
 ## 5. Bow Again at the Torii on Your Way Out
 
 The Japan Tourism Agency database (Shirayama Hime Jinja) advises that after you pass out through the torii on your way home, you turn around and bow once more to show respect.
 
-## The Difference Between Shrines and Temples
-
-Japan has both shrines and temples. What they enshrine and their etiquette are different. JNTO explains as follows.
-
-- **Entrance:** The entrance of a shrine is a torii; the entrance of a temple is a sanmon (temple gate).
-- **Religion:** A shrine is Shinto; a temple is Buddhist.
-- **Etiquette for praying:** At a shrine, you clap your hands. At a temple, you do not clap (you quietly put your palms together).
-- **Incense:** At many temples, you put in an offering, take incense sticks, and put out the flame by fanning it with your hand (not by blowing on it).
-
 <figure class="not-prose my-8">
-<img src="/images/guides/sanpai-guide/temple.webp" alt="A two-story temple gate" width="1000" height="545" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25 shadow-sm" />
-<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">A temple gate (Tofuku-ji, Kyoto)<br />Photo: <a href="https://commons.wikimedia.org/wiki/File:Tofukuji-Sanmon-M9589.jpg" target="_blank" rel="noopener noreferrer" class="underline">Fg2</a> / Public domain (Wikimedia Commons)</figcaption>
+<img src="/images/guides/sanpai-guide/torii-sunset.webp" alt="A great torii against an evening sky, with silhouettes of people on the shore" width="1000" height="750" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25 shadow-sm" />
+<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">The great torii at dusk (Itsukushima Shrine, Hatsukaichi, Hiroshima)<br />Photo: <a href="https://commons.wikimedia.org/wiki/File:Itsukushima-jinja_torii_at_sunset.jpg" target="_blank" rel="noopener noreferrer" class="underline">Bernard Gagnon</a> / <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener noreferrer" class="underline">CC BY-SA 3.0</a> (Wikimedia Commons)</figcaption>
 </figure>
 
-We could not find an official explanation that compares these with Taiwanese temples (miao). This guide introduces only what could be confirmed in official guidance.
+## The Difference Between Shrines and Temples
+
+The fundamental difference is **which faith the place belongs to**. A shrine belongs to **Shinto**, Japan’s long-standing indigenous faith, and enshrines **kami**. A temple belongs to **Buddhism**, which began in India and reached Japan by way of China and the Korean Peninsula, and enshrines **Buddhas**.
+
+| | Shrine | Temple |
+|---|---|---|
+| **Faith** | Shinto (indigenous to Japan) | Buddhism (arrived in the 6th century) |
+| **Who is enshrined** | Kami (nature, deities of myth, historical figures and more) | Buddhas and bodhisattvas |
+| **What you face** | The main sanctuary. The sacred object in which the kami dwells is usually not seen | The statue in the main hall (honzon) |
+| **Who serves there** | Shinto priests (shinshoku) | Buddhist monks (soryo) |
+| **Closely linked occasions** | Baby’s first shrine visit, Shichi-Go-San, shrine weddings | Funerals, memorial services, visiting graves |
+| **At the entrance** | Torii gate | Sanmon gate |
+| **How to pray** | Two bows, two claps, one bow | Press your palms together (no clapping) |
+
+### Why do they look so alike?
+
+For many centuries Japan worshipped kami and Buddhas together, a blending known as shinbutsu shugo, and some shrines had temples on their grounds. The separation order of 1868, the first year of the Meiji era, officially divided the two, yet some shrines and temples still stand side by side today.
+
+<figure class="not-prose my-8">
+<img src="/images/guides/sanpai-guide/temple-nanzenji.webp" alt="A large two-storied temple gate surrounded by autumn leaves" width="1000" height="708" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25 shadow-sm" />
+<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">A temple gate in autumn (Nanzen-ji, Kyoto)<br />Photo: <a href="https://commons.wikimedia.org/wiki/File:Nanzen-ji,_Kyoto_-_Nanzenji7340.jpg" target="_blank" rel="noopener noreferrer" class="underline">lumoplank</a> / CC0 (Wikimedia Commons)</figcaption>
+</figure>
 
 ## Etiquette in the Grounds
 

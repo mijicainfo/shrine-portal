@@ -10,7 +10,7 @@ import { getImage } from 'astro:assets';
 import { updates } from '../../data/updates';
 import { getPublished } from '../../lib/content';
 import AmazonPicks from '../../components/AmazonPicks.astro';
-import VisitChecklist from '../../components/VisitChecklist.astro';
+import HomeSanpaiGuide from '../../components/HomeSanpaiGuide.astro';
 
 const shrines = await getPublished('shrinesEn');
 const newest = [...shrines].sort((a, b) => a.data.order - b.data.order).slice(0, 6);
@@ -257,88 +257,7 @@ const featuredPrefectures = [
     <AmazonPicks set="home" />
   </section>
 
-  <section id="guide" class="bg-shrine-indigo py-16 text-shrine-paper">
-    <div class="mx-auto max-w-6xl px-4 sm:px-6">
-      <h2 class="font-serif-jp text-xl font-bold sm:text-2xl">Beginner's Visiting Guide</h2>
-      <p class="mt-1 text-sm text-shrine-paper/70">
-        Etiquette can vary slightly by region and shrine, but knowing this basic flow will put you at ease. Don't overthink it — the important thing is a sense of gratitude toward the kami.
-      </p>
-
-      <div class="mt-8 overflow-hidden rounded-2xl bg-black/20 shadow-lg">
-        <div class="aspect-video w-full">
-          <iframe
-            class="h-full w-full"
-            src="https://www.youtube.com/embed/RKWpIV8rUT8"
-            title="How to Worship at a Shrine: The Spirit and Form of Worship"
-            loading="lazy"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowfullscreen
-          ></iframe>
-        </div>
-        <p class="bg-black/20 px-4 py-2 text-xs text-shrine-paper/70">
-          Video by the <a href="https://www.youtube.com/@jinjahoncho6712" target="_blank" rel="noopener noreferrer" class="underline hover:text-shrine-paper">Jinja Honcho (Association of Shinto Shrines) official channel</a> — "The Spirit and Form of Worship" (in Japanese).
-          <a href="https://www.youtube.com/watch?v=RKWpIV8rUT8" target="_blank" rel="noopener noreferrer" class="ml-2 whitespace-nowrap underline hover:text-shrine-paper">▶ Open on YouTube</a>
-        </p>
-      </div>
-
-      <div class="mt-8 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
-        <div class="rounded-2xl bg-white/5 p-6">
-          <p class="font-serif-jp text-3xl font-bold text-shrine-gold">01</p>
-          <h3 class="mt-2 font-bold">Bow before the torii gate</h3>
-          <p class="mt-2 text-sm text-shrine-paper/80">
-            The torii marks the boundary between the sacred and the everyday world — think of it as the front door to the kami's home. Give a light bow before passing through. The center of the approach path is considered the kami's own route, so it's more polite to walk slightly to one side.
-          </p>
-        </div>
-        <div class="rounded-2xl bg-white/5 p-6">
-          <p class="font-serif-jp text-3xl font-bold text-shrine-gold">02</p>
-          <h3 class="mt-2 font-bold">Purify yourself at the temizuya</h3>
-          <p class="mt-2 text-sm text-shrine-paper/80">
-            Scoop water with the ladle, rinse your left hand, then your right. Pour water into your left hand and rinse your mouth. Finally, tilt the ladle upright so the remaining water rinses the handle — a small courtesy for the next visitor.
-          </p>
-        </div>
-        <div class="rounded-2xl bg-white/5 p-6">
-          <p class="font-serif-jp text-3xl font-bold text-shrine-gold">03</p>
-          <h3 class="mt-2 font-bold">Offer a coin and ring the bell</h3>
-          <p class="mt-2 text-sm text-shrine-paper/80">
-            Quietly place a coin in the offertory box and ring the bell if there is one. The sound is said both to announce your visit to the kami and to ward off negative influences.
-          </p>
-        </div>
-        <div class="rounded-2xl bg-white/5 p-6">
-          <p class="font-serif-jp text-3xl font-bold text-shrine-gold">04</p>
-          <h3 class="mt-2 font-bold">Two bows, two claps, one bow</h3>
-          <p class="mt-2 text-sm text-shrine-paper/80">
-            Bow deeply twice, clap twice at chest height, then bow deeply once more. After clapping, silently offer your thanks and any wishes (a few shrines, such as Izumo Taisha, follow a different form).
-          </p>
-        </div>
-        <div class="rounded-2xl bg-white/5 p-6">
-          <p class="font-serif-jp text-3xl font-bold text-shrine-gold">05</p>
-          <h3 class="mt-2 font-bold">Receive a goshuin at the shrine office</h3>
-          <p class="mt-2 text-sm text-shrine-paper/80">
-            After paying your respects, you can receive a goshuin (seal stamp) or omamori (charm) at the shrine office. Each goshuin features a unique stamp and hand-brushed calligraphy, making a wonderful memento — bring a goshuincho (stamp book) if you'd like to collect them.
-          </p>
-        </div>
-        <div class="rounded-2xl bg-white/5 p-6">
-          <p class="font-serif-jp text-3xl font-bold text-shrine-gold">06</p>
-          <h3 class="mt-2 font-bold">Turn and bow again as you leave</h3>
-          <p class="mt-2 text-sm text-shrine-paper/80">
-            As you exit through the torii gate, it's a polite custom to turn back toward the main hall and offer one more bow — a final gesture of gratitude for your visit.
-          </p>
-        </div>
-      </div>
-
-      <VisitChecklist />
-
-      <div class="mt-10 rounded-2xl border border-shrine-gold/30 bg-white/5 p-6 text-center">
-        <p class="text-sm text-shrine-paper/80">How to pass through a torii, purify at the temizuya, and worship at the haiden — explained in detail with photos and illustrations.</p>
-        <div class="mt-4 flex flex-col items-center justify-center gap-3 sm:flex-row sm:flex-wrap sm:gap-x-6 sm:gap-y-3">
-          <a href="/en/guides/jinja-sanpai-guide/" class="inline-block rounded-full bg-shrine-gold px-6 py-2.5 text-sm font-bold text-shrine-ink transition hover:opacity-90">Read the first-time shrine visit guide →</a>
-          <a href="/en/guides/goshuin-nyumon/" class="text-sm text-shrine-paper/80 underline hover:text-shrine-paper">How to receive goshuin: Goshuin for Beginners →</a>
-          <a href="/en/guides/goshuincho-erabikata/" class="text-sm text-shrine-paper/80 underline hover:text-shrine-paper">Choosing a goshuin book: our guide →</a>
-        </div>
-      </div>
-    </div>
-  </section>
+  <HomeSanpaiGuide />
 
   <!-- About Shrines & Kami -->
   <section id="shinto" class="bg-white py-16">

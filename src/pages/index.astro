@@ -10,7 +10,7 @@ import { getImage } from 'astro:assets';
 import { updates } from '../data/updates';
 import { getPublished } from '../lib/content';
 import AmazonPicks from '../components/AmazonPicks.astro';
-import VisitChecklist from '../components/VisitChecklist.astro';
+import HomeSanpaiGuide from '../components/HomeSanpaiGuide.astro';
 
 const shrines = await getPublished('shrines');
 const newest = [...shrines].sort((a, b) => a.data.order - b.data.order).slice(0, 6);
@@ -257,88 +257,7 @@ const featuredPrefectures = [
     <AmazonPicks set="home" />
   </section>
 
-  <section id="guide" class="bg-shrine-indigo py-16 text-shrine-paper">
-    <div class="mx-auto max-w-6xl px-4 sm:px-6">
-      <h2 class="font-serif-jp text-xl font-bold sm:text-2xl">はじめての参拝ガイド</h2>
-      <p class="mt-1 text-sm text-shrine-paper/70">
-        参拝の作法には地域や神社によって細かな違いもありますが、まずはこの流れを覚えておけば安心です。難しく考えすぎず、神様への感謝の気持ちを込めてお参りしましょう。
-      </p>
-
-      <div class="mt-8 overflow-hidden rounded-2xl bg-black/20 shadow-lg">
-        <div class="aspect-video w-full">
-          <iframe
-            class="h-full w-full"
-            src="https://www.youtube.com/embed/RKWpIV8rUT8"
-            title="参拝の作法【参拝の心とかたち】"
-            loading="lazy"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowfullscreen
-          ></iframe>
-        </div>
-        <p class="bg-black/20 px-4 py-2 text-xs text-shrine-paper/70">
-          動画：<a href="https://www.youtube.com/@jinjahoncho6712" target="_blank" rel="noopener noreferrer" class="underline hover:text-shrine-paper">神社本庁 公式チャンネル</a>「参拝の作法【参拝の心とかたち】」
-          <a href="https://www.youtube.com/watch?v=RKWpIV8rUT8" target="_blank" rel="noopener noreferrer" class="ml-2 whitespace-nowrap underline hover:text-shrine-paper">▶ YouTubeで開く</a>
-        </p>
-      </div>
-
-      <div class="mt-8 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
-        <div class="rounded-2xl bg-white/5 p-6">
-          <p class="font-serif-jp text-3xl font-bold text-shrine-gold">01</p>
-          <h3 class="mt-2 font-bold">鳥居の前で一礼</h3>
-          <p class="mt-2 text-sm text-shrine-paper/80">
-            鳥居は神域と俗世を分ける結界であり、神様の家の玄関にあたります。くぐる前に軽く一礼を。また、参道の中央（正中）は神様の通り道とされるため、少し端に寄って歩くとより丁寧です。
-          </p>
-        </div>
-        <div class="rounded-2xl bg-white/5 p-6">
-          <p class="font-serif-jp text-3xl font-bold text-shrine-gold">02</p>
-          <h3 class="mt-2 font-bold">手水舎で心身を清める</h3>
-          <p class="mt-2 text-sm text-shrine-paper/80">
-            柄杓で水をすくい、左手→右手の順に清めたら、左手に水を受けて口をすすぎます。最後に柄杓を立てて残った水で柄を洗い流すと、次に使う人への心配りにもなります。
-          </p>
-        </div>
-        <div class="rounded-2xl bg-white/5 p-6">
-          <p class="font-serif-jp text-3xl font-bold text-shrine-gold">03</p>
-          <h3 class="mt-2 font-bold">お賽銭を納めて鈴を鳴らす</h3>
-          <p class="mt-2 text-sm text-shrine-paper/80">
-            静かにお賽銭を入れ、鈴があれば鳴らします。鈴の音には、自分の参拝を神様に知らせるとともに、邪気を払う意味もあるといわれています。
-          </p>
-        </div>
-        <div class="rounded-2xl bg-white/5 p-6">
-          <p class="font-serif-jp text-3xl font-bold text-shrine-gold">04</p>
-          <h3 class="mt-2 font-bold">二礼二拍手一礼</h3>
-          <p class="mt-2 text-sm text-shrine-paper/80">
-            深いお辞儀を2回、胸の高さで拍手を2回、最後にもう一度深いお辞儀を1回。拍手のあとに、日頃の感謝と願いごとを静かに心の中で伝えるとよいでしょう（出雲大社など一部の神社は作法が異なります）。
-          </p>
-        </div>
-        <div class="rounded-2xl bg-white/5 p-6">
-          <p class="font-serif-jp text-3xl font-bold text-shrine-gold">05</p>
-          <h3 class="mt-2 font-bold">授与所で御朱印をいただく</h3>
-          <p class="mt-2 text-sm text-shrine-paper/80">
-            参拝を終えたら、授与所で御朱印やお守りをいただくことができます。御朱印は神社ごとに異なる印と墨書きが特徴で、参拝の記念になります。事前に御朱印帳を用意しておきましょう。
-          </p>
-        </div>
-        <div class="rounded-2xl bg-white/5 p-6">
-          <p class="font-serif-jp text-3xl font-bold text-shrine-gold">06</p>
-          <h3 class="mt-2 font-bold">鳥居を出たら振り返って一礼</h3>
-          <p class="mt-2 text-sm text-shrine-paper/80">
-            境内を出る際、鳥居をくぐったところで社殿の方向へ向き直り、一礼するのも丁寧な習わしです。訪れた神社への感謝を込めて締めくくりましょう。
-          </p>
-        </div>
-      </div>
-
-      <VisitChecklist />
-
-      <div class="mt-10 rounded-2xl border border-shrine-gold/30 bg-white/5 p-6 text-center">
-        <p class="text-sm text-shrine-paper/80">鳥居のくぐり方、手水、拝礼の作法を、写真とイラストでくわしく解説しています。</p>
-        <div class="mt-4 flex flex-col items-center justify-center gap-3 sm:flex-row sm:flex-wrap sm:gap-x-6 sm:gap-y-3">
-          <a href="/guides/jinja-sanpai-guide/" class="inline-block rounded-full bg-shrine-gold px-6 py-2.5 text-sm font-bold text-shrine-ink transition hover:opacity-90">はじめての神社参拝ガイドを読む →</a>
-          <a href="/guides/goshuin-nyumon/" class="text-sm text-shrine-paper/80 underline hover:text-shrine-paper">御朱印のいただき方は「御朱印入門ガイド」で →</a>
-          <a href="/guides/goshuincho-erabikata/" class="text-sm text-shrine-paper/80 underline hover:text-shrine-paper">御朱印帳の選び方は「御朱印帳の選び方」ガイドで →</a>
-        </div>
-      </div>
-    </div>
-  </section>
+  <HomeSanpaiGuide />
 
   <!-- 神社と神様について -->
   <section id="shinto" class="bg-white py-16">

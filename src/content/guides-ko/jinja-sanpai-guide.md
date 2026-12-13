@@ -4,6 +4,8 @@ description: "처음으로 일본 신사를 참배하는 분을 위해 도리이
 publishDate: 2026-11-21
 ---
 
+순서만 확인하거나 출발 전에 준비물을 체크하려면 첫 화면의 「[한눈에 보는 참배 순서](/ko/#guide)」를 보세요. 이 글에서는 사진과 함께 자세히 설명합니다.
+
 ## 신사 참배의 흐름(처음 가시는 분께)
 
 신사 참배는 크게 6단계입니다. 어려운 규칙은 없으며, <strong>'입구에서 한 번 절하기', '손 정화하기', '절과 박수로 참배하기', '돌아갈 때도 한 번 절하기'</strong>의 흐름만 기억하면 충분합니다.
@@ -27,8 +29,8 @@ publishDate: 2026-11-21
 도리이는 신의 영역과 일상 세계를 가르는 경계입니다. 일본정부관광국(JNTO)은 도리이 앞에서 한 번 절하고 들어가는 것이 본래의 작법이라고 안내하고 있습니다.
 
 <figure class="not-prose my-8">
-<img src="/images/guides/sanpai-guide/torii.webp" alt="돌 도리이와 그 안쪽으로 이어지는 참도" width="1000" height="667" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25 shadow-sm" />
-<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">도리이와 참도(소자 다이진구, 후쿠이현 에치젠시)<br />사진: <a href="https://commons.wikimedia.org/wiki/File:Soja_Daijingu_Echizen_torii_2023.jpg" target="_blank" rel="noopener noreferrer" class="underline">Kumatan69</a> / <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener noreferrer" class="underline">CC BY-SA 4.0</a> (Wikimedia Commons)</figcaption>
+<img src="/images/guides/sanpai-guide/torii-sakura.webp" alt="주홍색 도리이와 만개한 벚꽃, 안쪽으로 이어지는 참배길" width="1000" height="750" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25 shadow-sm" />
+<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">도리이와 벚꽃(우지가미 신사, 교토부 우지시)<br />사진: <a href="https://commons.wikimedia.org/wiki/File:Cherry_blossoms_and_Torii,_Ujigami_Shrine,_Kyoto_-_Apr_5,_2020.jpg" target="_blank" rel="noopener noreferrer" class="underline">Yousuke</a> / <a href="https://creativecommons.org/licenses/by-sa/2.0" target="_blank" rel="noopener noreferrer" class="underline">CC BY-SA 2.0</a> (Wikimedia Commons)</figcaption>
 </figure>
 
 관광청의 다언어 해설문 데이터베이스(Hakusan Hime Jinja 해설)도 도리이는 신사의 입구이며 세속의 세계에서 성스러운 장소로 이어지는 통로로, 지나가기 전에 한 번 절하여 경의를 표한다고 설명하고 있습니다.
@@ -38,8 +40,8 @@ publishDate: 2026-11-21
 도리이에서 본전(本殿) 쪽으로 이어지는 길이 참도입니다. 관광청의 데이터베이스(Hakusan Hime Jinja)는 참도의 한가운데는 신이 지나는 길로 여겨지므로 가장자리로 붙어서 걷도록 안내하고 있습니다. JNTO도 도리이의 한가운데를 정면으로 지나지 말고, 조금 좌우 어느 한쪽으로 붙어서 지나가는 것이 관례라고 설명하고 있습니다.
 
 <figure class="not-prose my-8">
-<img src="/images/guides/sanpai-guide/sando.webp" alt="돌등롱이 안쪽까지 늘어선 참도" width="1000" height="750" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25 shadow-sm" />
-<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">돌등롱이 늘어선 참도(아라시야마 다키 신사, 교토)<br />사진: <a href="https://commons.wikimedia.org/wiki/File:Sando_and_stone_lanterns_of_Arashiyama_Taki_Shrine.JPG" target="_blank" rel="noopener noreferrer" class="underline">そらみみ</a> / <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener noreferrer" class="underline">CC BY-SA 4.0</a> (Wikimedia Commons)</figcaption>
+<img src="/images/guides/sanpai-guide/sando-kirishima-toro.webp" alt="숲속으로 곧게 뻗은 참배길과 주홍색 등롱" width="1000" height="750" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25 shadow-sm" />
+<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">주홍색 등롱이 서 있는 참배길(기리시마 신궁, 가고시마현 기리시마시)<br />사진: <a href="https://commons.wikimedia.org/wiki/File:Sando_to_Kirishima-jing%C5%AB_(Kirishima,_Kagoshima)_VLux5_hdsr_05.jpg" target="_blank" rel="noopener noreferrer" class="underline">Hyppolyte de Saint-Rambert</a> / <a href="https://creativecommons.org/licenses/by/4.0" target="_blank" rel="noopener noreferrer" class="underline">CC BY 4.0</a> (Wikimedia Commons)</figcaption>
 </figure>
 
 Ise Jingu는 외궁(게쿠)은 좌측통행, 내궁(나이쿠)은 우측통행에 협조해 달라고 안내하고 있습니다. 이처럼 신사에 따라 정해진 규칙이 있는 경우도 있습니다.
@@ -49,8 +51,8 @@ Ise Jingu는 외궁(게쿠)은 좌측통행, 내궁(나이쿠)은 우측통행�
 참도 중간에 있는 '데미즈야(手水舎, 데미즈샤)'에서는 참배하기 전에 손과 입을 정화합니다. Ise Jingu는 손과 입을 씻어 정화하는 것은 미소기(禊)를 간략화한 의식이라고 설명하고 있습니다.
 
 <figure class="not-prose my-8">
-<img src="/images/guides/sanpai-guide/temizuya.webp" alt="국자가 놓인 데미즈야" width="1000" height="750" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25 shadow-sm" />
-<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">국자가 놓인 데미즈야(가스가 신사, 도쿄도 네리마구)<br />사진: <a href="https://commons.wikimedia.org/wiki/File:Kasuga-jinja_purification_basin_2023-08-03.jpg" target="_blank" rel="noopener noreferrer" class="underline">Asanagi</a> / CC0 (Wikimedia Commons)</figcaption>
+<img src="/images/guides/sanpai-guide/temizuya-kimono.webp" alt="이끼 낀 지붕의 데미즈야에서 기모노 차림의 두 사람이 손을 씻는 모습" width="1000" height="663" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25 shadow-sm" />
+<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">데미즈야에서 손을 씻는 참배객(교토)<br />사진: <a href="https://commons.wikimedia.org/wiki/File:Yasaka_jinja_in_2018.jpg" target="_blank" rel="noopener noreferrer" class="underline">Charles W Clark</a> / <a href="https://creativecommons.org/licenses/by/2.0" target="_blank" rel="noopener noreferrer" class="underline">CC BY 2.0</a> (Wikimedia Commons)</figcaption>
 </figure>
 
 Ise Jingu가 공식적으로 안내하는 순서는 다음 5단계입니다.
@@ -79,8 +81,8 @@ Kitano Tenmangu도 거의 같은 순서를 안내한 뒤, 국자에 직접 입�
 하이덴 앞에서는 사이센을 넣은 다음에 참배합니다. 기본은 '니하이 니하쿠슈 잇파이(二拝二拍手一拝, 두 번 절, 두 번 박수, 한 번 절)'입니다. 깊은 절을 2번, 박수를 2번 치고, 마지막으로 깊은 절을 1번 합니다.
 
 <figure class="not-prose my-8">
-<img src="/images/guides/sanpai-guide/haiden.webp" alt="시메나와와 방울줄이 있는 하이덴과 새전함" width="1000" height="750" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25 shadow-sm" />
-<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">하이덴과 새전함(이다테 신사)<br />사진: <a href="https://commons.wikimedia.org/wiki/File:Haiden_of_Idate-jinja_shrine.JPG" target="_blank" rel="noopener noreferrer" class="underline">Bachstelze</a> / <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener noreferrer" class="underline">CC BY-SA 3.0</a> (Wikimedia Commons)</figcaption>
+<img src="/images/guides/sanpai-guide/haiden-fushimi.webp" alt="금줄과 흰 종이 장식을 두른 주홍색 배전과 참배객들" width="1000" height="681" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25 shadow-sm" />
+<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">주홍색 배전(후시미이나리타이샤 내배전, 교토시)<br />사진: <a href="https://commons.wikimedia.org/wiki/File:Kyoto_Fushimi_Inari-taisha_Nai-haiden_4.jpg" target="_blank" rel="noopener noreferrer" class="underline">Zairon</a> / <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener noreferrer" class="underline">CC BY-SA 4.0</a> (Wikimedia Commons)</figcaption>
 </figure>
 
 <figure class="not-prose my-8">
@@ -110,25 +112,44 @@ Izumo Taisha의 공식 Q&A는 일반적으로는 '니레이 니하쿠슈 이치�
 
 헷갈릴 때는 **그 신사의 게시나 안내에 맞추는 것**이 가장 확실합니다.
 
+<figure class="not-prose my-8">
+<div class="aspect-video w-full overflow-hidden rounded-2xl border border-shrine-gold/25">
+<iframe class="h-full w-full" src="https://www.youtube.com/embed/RKWpIV8rUT8" title="신사 참배 방법: 참배의 마음가짐과 형식" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">영상 제공: <a href="https://www.youtube.com/@jinjahoncho6712" target="_blank" rel="noopener noreferrer" class="underline">진자혼초(신사본청) 공식 채널</a> — "참배의 마음가짐과 형식"(일본어 영상). <a href="https://www.youtube.com/watch?v=RKWpIV8rUT8" target="_blank" rel="noopener noreferrer" class="underline">▶ YouTube에서 열기</a></figcaption>
+</figure>
+
 ## 5. 돌아가는 길의 도리이에서도 절하기
 
 관광청의 데이터베이스(Hakusan Hime Jinja)는 돌아가는 길에 도리이를 나선 뒤 뒤돌아서서 다시 한번 절하여 경의를 표하도록 안내하고 있습니다.
 
-## 신사와 절의 차이
-
-일본에는 신사와 절이 있습니다. 모시는 대상도 작법도 다릅니다. JNTO는 다음과 같이 설명하고 있습니다.
-
-- **입구:** 신사의 입구는 도리이, 절의 입구는 산몬(山門)입니다.
-- **종교:** 신사는 신도(神道), 절은 불교입니다.
-- **참배 작법:** 신사에서는 박수를 칩니다. 절에서는 박수를 치지 않습니다(조용히 두 손을 모읍니다).
-- **향:** 많은 절에서는 사이센을 넣고 향을 구해 불을 붙이며, 불은 손으로 부채질하여 끕니다(입으로 불어 끄지 않습니다).
-
 <figure class="not-prose my-8">
-<img src="/images/guides/sanpai-guide/temple.webp" alt="2층 구조의 절 산문" width="1000" height="545" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25 shadow-sm" />
-<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">절의 산문(도후쿠지, 교토)<br />사진: <a href="https://commons.wikimedia.org/wiki/File:Tofukuji-Sanmon-M9589.jpg" target="_blank" rel="noopener noreferrer" class="underline">Fg2</a> / Public domain (Wikimedia Commons)</figcaption>
+<img src="/images/guides/sanpai-guide/torii-sunset.webp" alt="노을 진 하늘을 배경으로 한 대형 도리이와 해변을 걷는 사람들의 실루엣" width="1000" height="750" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25 shadow-sm" />
+<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">해 질 녘의 대형 도리이(이쓰쿠시마 신사, 히로시마현 하쓰카이치시)<br />사진: <a href="https://commons.wikimedia.org/wiki/File:Itsukushima-jinja_torii_at_sunset.jpg" target="_blank" rel="noopener noreferrer" class="underline">Bernard Gagnon</a> / <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener noreferrer" class="underline">CC BY-SA 3.0</a> (Wikimedia Commons)</figcaption>
 </figure>
 
-대만의 묘(廟)와 어떻게 다른지를 공식적으로 비교한 설명은 확인하지 못했습니다. 이 가이드에서는 공식 안내로 확인할 수 있었던 내용만 소개합니다.
+## 신사와 절의 차이
+
+가장 근본적인 차이는 **어떤 신앙의 장소인가**입니다. 신사는 일본에 예부터 있어 온 <strong>신토(神道)</strong>의 장소로, <strong>신(가미)</strong>을 모십니다. 절은 인도에서 시작되어 중국과 한반도를 거쳐 일본에 전해진 <strong>불교</strong>의 장소로, <strong>부처</strong>를 모십니다.
+
+| | 신사 | 절 |
+|---|---|---|
+| **신앙** | 신토(일본 고유의 신앙) | 불교(6세기에 전래) |
+| **모시는 대상** | 신(자연, 신화 속의 신, 역사 인물 등) | 부처(여래·보살 등) |
+| **참배하는 곳** | 본전. 신이 깃든 「고신타이(御神体)」는 보통 볼 수 없습니다 | 본당의 불상(본존) |
+| **섬기는 사람** | 신직(간누시) | 승려(스님) |
+| **관련 깊은 행사** | 아기의 첫 참배, 시치고산, 신전 결혼식 등 | 장례, 법회, 성묘 등 |
+| **입구의 표지** | 도리이 | 산문(山門) |
+| **참배 방법** | 두 번 절, 두 번 손뼉, 한 번 절 | 합장(손뼉은 치지 않음) |
+
+### 왜 비슷해 보일까요?
+
+일본에서는 오랫동안 신과 부처를 함께 믿는 「신불습합(神仏習合)」이 이어져, 신사 경내에 절이 있기도 했습니다. 1868년(메이지 원년)의 신불분리령으로 신사와 절은 제도상 나뉘었지만, 지금도 나란히 서 있는 곳이 있습니다.
+
+<figure class="not-prose my-8">
+<img src="/images/guides/sanpai-guide/temple-nanzenji.webp" alt="단풍에 둘러싸인 이층 지붕의 큰 산문" width="1000" height="708" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25 shadow-sm" />
+<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">단풍과 절의 산문(난젠지, 교토시)<br />사진: <a href="https://commons.wikimedia.org/wiki/File:Nanzen-ji,_Kyoto_-_Nanzenji7340.jpg" target="_blank" rel="noopener noreferrer" class="underline">lumoplank</a> / CC0 (Wikimedia Commons)</figcaption>
+</figure>
 
 ## 경내의 매너
 

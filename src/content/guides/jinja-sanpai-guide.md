@@ -4,6 +4,8 @@ description: "はじめて日本の神社に参拝する方へ。鳥居のくぐ
 publishDate: 2026-11-21
 ---
 
+流れだけ確認したい方や、出かける前の持ち物をチェックしたい方は、トップページの「[参拝の流れ 早わかり](/#guide)」もどうぞ。この記事では、写真つきでくわしく解説します。
+
 ## 神社参拝の流れ（はじめての方へ）
 
 神社の参拝は、大きく分けて6つの手順です。むずかしい決まりはなく、<strong>「入口で一礼」「手を清める」「お辞儀と拍手でお参りする」「帰りにも一礼」</strong>の流れをおさえれば大丈夫です。
@@ -27,8 +29,8 @@ publishDate: 2026-11-21
 鳥居は、神様の領域と、ふだんの世界を分ける境目です。日本政府観光局（JNTO）は、鳥居の前で一度お辞儀をして入るのが、本来の作法だと案内しています。
 
 <figure class="not-prose my-8">
-<img src="/images/guides/sanpai-guide/torii.webp" alt="石の鳥居と、その奥へ続く参道" width="1000" height="667" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25 shadow-sm" />
-<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">鳥居と参道（総社大神宮、福井県越前市）<br />写真：<a href="https://commons.wikimedia.org/wiki/File:Soja_Daijingu_Echizen_torii_2023.jpg" target="_blank" rel="noopener noreferrer" class="underline">Kumatan69</a>／<a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener noreferrer" class="underline">CC BY-SA 4.0</a>（Wikimedia Commons）</figcaption>
+<img src="/images/guides/sanpai-guide/torii-sakura.webp" alt="朱色の鳥居と満開の桜、奥へ続く参道" width="1000" height="750" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25 shadow-sm" />
+<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">鳥居と桜（宇治上神社、京都府宇治市）<br />写真：<a href="https://commons.wikimedia.org/wiki/File:Cherry_blossoms_and_Torii,_Ujigami_Shrine,_Kyoto_-_Apr_5,_2020.jpg" target="_blank" rel="noopener noreferrer" class="underline">Yousuke</a>／<a href="https://creativecommons.org/licenses/by-sa/2.0" target="_blank" rel="noopener noreferrer" class="underline">CC BY-SA 2.0</a>（Wikimedia Commons）</figcaption>
 </figure>
 
 観光庁の多言語解説文データベース（白山比咩神社の解説）も、鳥居は神社の入口で、世俗の世界から聖なる場所への通路であり、くぐる前に一度お辞儀をして敬意を表す、と説明しています。
@@ -38,8 +40,8 @@ publishDate: 2026-11-21
 鳥居から本殿のほうへ続く道が、参道です。観光庁のデータベース（白山比咩神社）は、参道の中央は神様の通り道とされているので、端に寄って歩くよう案内しています。JNTOも、鳥居の真ん中を正面からくぐらず、少し左右どちらかに寄って通るのが、ならわしだと説明しています。
 
 <figure class="not-prose my-8">
-<img src="/images/guides/sanpai-guide/sando.webp" alt="石灯籠が奥まで並ぶ参道" width="1000" height="750" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25 shadow-sm" />
-<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">石灯籠が並ぶ参道（嵐山瀧神社、京都）<br />写真：<a href="https://commons.wikimedia.org/wiki/File:Sando_and_stone_lanterns_of_Arashiyama_Taki_Shrine.JPG" target="_blank" rel="noopener noreferrer" class="underline">そらみみ</a>／<a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener noreferrer" class="underline">CC BY-SA 4.0</a>（Wikimedia Commons）</figcaption>
+<img src="/images/guides/sanpai-guide/sando-kirishima-toro.webp" alt="木立の中をまっすぐ伸びる参道と、朱色の灯籠" width="1000" height="750" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25 shadow-sm" />
+<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">朱色の灯籠が立つ参道（霧島神宮、鹿児島県霧島市）<br />写真：<a href="https://commons.wikimedia.org/wiki/File:Sando_to_Kirishima-jing%C5%AB_(Kirishima,_Kagoshima)_VLux5_hdsr_05.jpg" target="_blank" rel="noopener noreferrer" class="underline">Hyppolyte de Saint-Rambert</a>／<a href="https://creativecommons.org/licenses/by/4.0" target="_blank" rel="noopener noreferrer" class="underline">CC BY 4.0</a>（Wikimedia Commons）</figcaption>
 </figure>
 
 伊勢の神宮は、外宮は左側通行、内宮は右側通行にご協力ください、と案内しています。このように、神社によって決まりがあることもあります。
@@ -49,8 +51,8 @@ publishDate: 2026-11-21
 参道の途中にある「手水舎（てみずや・ちょうずや）」では、参拝の前に、手と口を清めます。伊勢の神宮は、手や口を洗い清めることは、禊（みそぎ）を簡単にした儀式だと説明しています。
 
 <figure class="not-prose my-8">
-<img src="/images/guides/sanpai-guide/temizuya.webp" alt="柄杓が並ぶ手水舎" width="1000" height="750" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25 shadow-sm" />
-<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">手水舎。柄杓が並んでいます（春日神社、東京都練馬区）<br />写真：<a href="https://commons.wikimedia.org/wiki/File:Kasuga-jinja_purification_basin_2023-08-03.jpg" target="_blank" rel="noopener noreferrer" class="underline">Asanagi</a>／CC0（Wikimedia Commons）</figcaption>
+<img src="/images/guides/sanpai-guide/temizuya-kimono.webp" alt="苔むした屋根の手水舎で、着物姿の二人が手を清めている" width="1000" height="663" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25 shadow-sm" />
+<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">手水舎で清める参拝者（京都）<br />写真：<a href="https://commons.wikimedia.org/wiki/File:Yasaka_jinja_in_2018.jpg" target="_blank" rel="noopener noreferrer" class="underline">Charles W Clark</a>／<a href="https://creativecommons.org/licenses/by/2.0" target="_blank" rel="noopener noreferrer" class="underline">CC BY 2.0</a>（Wikimedia Commons）</figcaption>
 </figure>
 
 伊勢の神宮が公式に案内している手順は、次の5つです。
@@ -79,8 +81,8 @@ publishDate: 2026-11-21
 拝殿の前では、賽銭を納めてから、お参りをします。基本は、「二拝二拍手一拝（にはいにはくしゅいっぱい）」です。深いお辞儀を2回、拍手を2回、最後に深いお辞儀を1回します。
 
 <figure class="not-prose my-8">
-<img src="/images/guides/sanpai-guide/haiden.webp" alt="しめ縄と鈴緒のある拝殿と、賽銭箱" width="1000" height="750" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25 shadow-sm" />
-<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">拝殿と賽銭箱（伊達神社）<br />写真：<a href="https://commons.wikimedia.org/wiki/File:Haiden_of_Idate-jinja_shrine.JPG" target="_blank" rel="noopener noreferrer" class="underline">Bachstelze</a>／<a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener noreferrer" class="underline">CC BY-SA 3.0</a>（Wikimedia Commons）</figcaption>
+<img src="/images/guides/sanpai-guide/haiden-fushimi.webp" alt="しめ縄と紙垂を飾った朱色の拝殿と、参拝する人々" width="1000" height="681" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25 shadow-sm" />
+<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">朱色の拝殿（伏見稲荷大社の内拝殿、京都市）<br />写真：<a href="https://commons.wikimedia.org/wiki/File:Kyoto_Fushimi_Inari-taisha_Nai-haiden_4.jpg" target="_blank" rel="noopener noreferrer" class="underline">Zairon</a>／<a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener noreferrer" class="underline">CC BY-SA 4.0</a>（Wikimedia Commons）</figcaption>
 </figure>
 
 <figure class="not-prose my-8">
@@ -110,25 +112,44 @@ publishDate: 2026-11-21
 
 迷ったときは、**その神社の掲示や案内に合わせる**のが、いちばん確かです。
 
+<figure class="not-prose my-8">
+<div class="aspect-video w-full overflow-hidden rounded-2xl border border-shrine-gold/25">
+<iframe class="h-full w-full" src="https://www.youtube.com/embed/RKWpIV8rUT8" title="参拝の作法【参拝の心とかたち】" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">動画：<a href="https://www.youtube.com/@jinjahoncho6712" target="_blank" rel="noopener noreferrer" class="underline">神社本庁 公式チャンネル</a>「参拝の作法【参拝の心とかたち】」 <a href="https://www.youtube.com/watch?v=RKWpIV8rUT8" target="_blank" rel="noopener noreferrer" class="underline">▶ YouTubeで開く</a></figcaption>
+</figure>
+
 ## 5. 帰りの鳥居でも、お辞儀を
 
 観光庁のデータベース（白山比咩神社）は、帰りに鳥居を出たあと、振り返ってもう一度お辞儀をして、敬意を表すよう案内しています。
 
-## 神社とお寺の違い
-
-日本には、神社とお寺があります。祀るものも、作法も違います。JNTOは、次のように説明しています。
-
-- **入口:** 神社の入口は鳥居、お寺の入口は山門です。
-- **宗教:** 神社は神道、お寺は仏教です。
-- **お参りの作法:** 神社では拍手を打ちます。お寺では、拍手はしません（静かに手を合わせます）。
-- **線香:** 多くのお寺では、お賽銭を入れて線香を求め、火は、手であおいで消します（口で吹き消しません）。
-
 <figure class="not-prose my-8">
-<img src="/images/guides/sanpai-guide/temple.webp" alt="お寺の二重の山門" width="1000" height="545" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25 shadow-sm" />
-<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">お寺の山門（東福寺、京都）<br />写真：<a href="https://commons.wikimedia.org/wiki/File:Tofukuji-Sanmon-M9589.jpg" target="_blank" rel="noopener noreferrer" class="underline">Fg2</a>／Public domain（Wikimedia Commons）</figcaption>
+<img src="/images/guides/sanpai-guide/torii-sunset.webp" alt="夕焼けの空を背にした大鳥居と、浜を歩く人々の影" width="1000" height="750" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25 shadow-sm" />
+<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">夕暮れの大鳥居（厳島神社、広島県廿日市市）<br />写真：<a href="https://commons.wikimedia.org/wiki/File:Itsukushima-jinja_torii_at_sunset.jpg" target="_blank" rel="noopener noreferrer" class="underline">Bernard Gagnon</a>／<a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener noreferrer" class="underline">CC BY-SA 3.0</a>（Wikimedia Commons）</figcaption>
 </figure>
 
-台湾の廟とどう違うのかを、公式に比べた説明は、確認できませんでした。このガイドでは、公式の案内で確認できたことだけを紹介します。
+## 神社とお寺の違い
+
+いちばんの違いは、**どの信仰の場所か**です。神社は、日本に古くからある**神道**の場所で、**神様**をお祀りします。お寺は、インドで生まれ、中国や朝鮮半島を経て日本に伝わった**仏教**の場所で、**仏様**をお祀りします。
+
+| | 神社 | お寺 |
+|---|---|---|
+| **信仰** | 神道（日本古来の信仰） | 仏教（6世紀に伝来） |
+| **お祀りするもの** | 神様（自然、神話の神々、歴史上の人物など） | 仏様（如来や菩薩など） |
+| **拝む先** | 本殿。神様が宿る「御神体」は、ふつう目にできません | 本堂の仏像（本尊） |
+| **お仕えする人** | 神職（神主） | 僧侶（お坊さん） |
+| **関わりの深い行事** | お宮参り、七五三、神前結婚式など | 葬儀、法事、お墓参りなど |
+| **入口の目印** | 鳥居 | 山門 |
+| **お参りの作法** | 二拝二拍手一拝（拍手を打つ） | 合掌（拍手はしない） |
+
+### 似て見えるのはなぜ？
+
+日本では長いあいだ、神様と仏様をいっしょに信仰する「神仏習合」が続き、神社の中にお寺があることもありました。1868年（明治元年）の神仏分離令で、神社とお寺は制度上分けられましたが、今も隣り合って建っているところがあります。
+
+<figure class="not-prose my-8">
+<img src="/images/guides/sanpai-guide/temple-nanzenji.webp" alt="紅葉に囲まれた、二重の屋根の大きな山門" width="1000" height="708" loading="lazy" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25 shadow-sm" />
+<figcaption class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">お寺の山門と紅葉（南禅寺、京都市）<br />写真：<a href="https://commons.wikimedia.org/wiki/File:Nanzen-ji,_Kyoto_-_Nanzenji7340.jpg" target="_blank" rel="noopener noreferrer" class="underline">lumoplank</a>／CC0（Wikimedia Commons）</figcaption>
+</figure>
 
 ## 境内のマナー
 

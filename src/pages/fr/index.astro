@@ -10,7 +10,7 @@ import { getImage } from 'astro:assets';
 import { updates } from '../../data/updates';
 import { getPublished } from '../../lib/content';
 import AmazonPicks from '../../components/AmazonPicks.astro';
-import VisitChecklist from '../../components/VisitChecklist.astro';
+import HomeSanpaiGuide from '../../components/HomeSanpaiGuide.astro';
 
 const shrines = await getPublished('shrinesFr');
 const newest = [...shrines].sort((a, b) => a.data.order - b.data.order).slice(0, 6);
@@ -258,88 +258,7 @@ const featuredPrefectures = [
     <AmazonPicks set="home" />
   </section>
 
-  <section id="guide" class="bg-shrine-indigo py-16 text-shrine-paper">
-    <div class="mx-auto max-w-6xl px-4 sm:px-6">
-      <h2 class="font-serif-jp text-xl font-bold sm:text-2xl">Guide de Visite pour Débutants</h2>
-      <p class="mt-1 text-sm text-shrine-paper/70">
-        L'étiquette peut varier légèrement selon la région et le sanctuaire, mais connaître ce déroulement de base vous mettra à l'aise. Ne vous inquiétez pas trop des détails — l'important est le sentiment de gratitude envers les kami.
-      </p>
-
-      <div class="mt-8 overflow-hidden rounded-2xl bg-black/20 shadow-lg">
-        <div class="aspect-video w-full">
-          <iframe
-            class="h-full w-full"
-            src="https://www.youtube.com/embed/RKWpIV8rUT8"
-            title="Comment prier dans un sanctuaire : l'esprit et la forme du culte"
-            loading="lazy"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowfullscreen
-          ></iframe>
-        </div>
-        <p class="bg-black/20 px-4 py-2 text-xs text-shrine-paper/70">
-          Vidéo de la <a href="https://www.youtube.com/@jinjahoncho6712" target="_blank" rel="noopener noreferrer" class="underline hover:text-shrine-paper">chaîne officielle du Jinja Honcho (Association des sanctuaires shinto)</a> — « L'esprit et la forme du culte » (en japonais).
-          <a href="https://www.youtube.com/watch?v=RKWpIV8rUT8" target="_blank" rel="noopener noreferrer" class="ml-2 whitespace-nowrap underline hover:text-shrine-paper">▶ Ouvrir sur YouTube</a>
-        </p>
-      </div>
-
-      <div class="mt-8 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
-        <div class="rounded-2xl bg-white/5 p-6">
-          <p class="font-serif-jp text-3xl font-bold text-shrine-gold">01</p>
-          <h3 class="mt-2 font-bold">Inclinez-vous devant le torii</h3>
-          <p class="mt-2 text-sm text-shrine-paper/80">
-            Le torii marque la frontière entre le sacré et le monde ordinaire — voyez-le comme la porte d'entrée de la demeure des kami. Inclinez-vous légèrement avant de le franchir. Le centre de l'allée est considéré comme le passage réservé aux kami eux-mêmes, il est donc plus poli de marcher légèrement sur le côté.
-          </p>
-        </div>
-        <div class="rounded-2xl bg-white/5 p-6">
-          <p class="font-serif-jp text-3xl font-bold text-shrine-gold">02</p>
-          <h3 class="mt-2 font-bold">Purifiez-vous au temizuya</h3>
-          <p class="mt-2 text-sm text-shrine-paper/80">
-            Puisez de l'eau avec la louche, rincez votre main gauche, puis votre main droite. Versez de l'eau dans votre main gauche et rincez-vous la bouche. Enfin, inclinez la louche à la verticale pour que le reste de l'eau rince le manche — une petite marque de courtoisie envers le visiteur suivant.
-          </p>
-        </div>
-        <div class="rounded-2xl bg-white/5 p-6">
-          <p class="font-serif-jp text-3xl font-bold text-shrine-gold">03</p>
-          <h3 class="mt-2 font-bold">Déposez une pièce et faites sonner la cloche</h3>
-          <p class="mt-2 text-sm text-shrine-paper/80">
-            Déposez discrètement une pièce dans le tronc des offrandes et faites sonner la cloche s'il y en a une. Le son est censé à la fois annoncer votre visite aux kami et repousser les influences négatives.
-          </p>
-        </div>
-        <div class="rounded-2xl bg-white/5 p-6">
-          <p class="font-serif-jp text-3xl font-bold text-shrine-gold">04</p>
-          <h3 class="mt-2 font-bold">Deux révérences, deux battements de mains, une révérence</h3>
-          <p class="mt-2 text-sm text-shrine-paper/80">
-            Inclinez-vous profondément deux fois, frappez deux fois dans vos mains à hauteur de poitrine, puis inclinez-vous profondément une dernière fois. Après avoir applaudi, exprimez silencieusement votre gratitude et vos vœux (certains sanctuaires, comme Izumo Taisha, suivent une forme différente).
-          </p>
-        </div>
-        <div class="rounded-2xl bg-white/5 p-6">
-          <p class="font-serif-jp text-3xl font-bold text-shrine-gold">05</p>
-          <h3 class="mt-2 font-bold">Recevez un goshuin au bureau du sanctuaire</h3>
-          <p class="mt-2 text-sm text-shrine-paper/80">
-            Après avoir présenté vos respects, vous pouvez recevoir un goshuin (tampon calligraphié) ou un omamori (amulette) au bureau du sanctuaire. Chaque goshuin comporte un tampon unique et une calligraphie tracée à la main, ce qui en fait un merveilleux souvenir — apportez un goshuincho (carnet de tampons) si vous souhaitez les collectionner.
-          </p>
-        </div>
-        <div class="rounded-2xl bg-white/5 p-6">
-          <p class="font-serif-jp text-3xl font-bold text-shrine-gold">06</p>
-          <h3 class="mt-2 font-bold">Retournez-vous et inclinez-vous à nouveau en partant</h3>
-          <p class="mt-2 text-sm text-shrine-paper/80">
-            En franchissant le torii pour sortir, il est de coutume de se retourner vers le bâtiment principal et d'offrir une dernière révérence — un ultime geste de gratitude pour votre visite.
-          </p>
-        </div>
-      </div>
-
-      <VisitChecklist />
-
-      <div class="mt-10 rounded-2xl border border-shrine-gold/30 bg-white/5 p-6 text-center">
-        <p class="text-sm text-shrine-paper/80">Comment franchir le torii, se purifier au temizuya et prier au haiden : tout est expliqué en détail, en photos et en illustrations.</p>
-        <div class="mt-4 flex flex-col items-center justify-center gap-3 sm:flex-row sm:flex-wrap sm:gap-x-6 sm:gap-y-3">
-          <a href="/fr/guides/jinja-sanpai-guide/" class="inline-block rounded-full bg-shrine-gold px-6 py-2.5 text-sm font-bold text-shrine-ink transition hover:opacity-90">Lire le guide de la première visite au sanctuaire →</a>
-          <a href="/fr/guides/goshuin-nyumon/" class="text-sm text-shrine-paper/80 underline hover:text-shrine-paper">Pour recevoir un goshuin : Guide d’initiation au goshuin →</a>
-          <a href="/fr/guides/goshuincho-erabikata/" class="text-sm text-shrine-paper/80 underline hover:text-shrine-paper">Choisir son goshuincho : notre guide →</a>
-        </div>
-      </div>
-    </div>
-  </section>
+  <HomeSanpaiGuide />
 
   <!-- About Shrines & Kami -->
   <section id="shinto" class="bg-white py-16">

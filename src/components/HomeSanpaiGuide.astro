@@ -1,0 +1,194 @@
+---
+// トップページ #guide「参拝の流れ 早わかり」（6言語）。
+// 役割分担: ここは流れの要点と出かける前のチェックだけ。くわしい作法・写真・動画は
+// 特集記事 /guides/jinja-sanpai-guide/ に置き、各ステップから該当の見出しへ案内する。
+import { render } from 'astro:content';
+import VisitChecklist from './VisitChecklist.astro';
+import { getPublishedEntry } from '../lib/content';
+
+type Lang = 'ja' | 'en' | 'zh' | 'es' | 'fr' | 'ko';
+const supportedLangs: Lang[] = ['en', 'zh', 'es', 'fr', 'ko'];
+const lang: Lang = supportedLangs.includes(Astro.currentLocale as Lang) ? (Astro.currentLocale as Lang) : 'ja';
+const base = lang === 'ja' ? '' : `/${lang}`;
+const collection = { ja: 'guides', en: 'guidesEn', zh: 'guidesZh', es: 'guidesEs', fr: 'guidesFr', ko: 'guidesKo' }[lang];
+
+// 記事の見出しへのリンクは、見出しの順番から作る（言語ごとに見出しの文字が違うため）。
+// h2 の並び: 0=流れ, 1=鳥居, 2=参道, 3=手水, 4=拝殿, 5=帰りの鳥居
+const article = await getPublishedEntry(collection as any, 'jinja-sanpai-guide');
+const articleUrl = `${base}/guides/jinja-sanpai-guide/`;
+const h2 = article ? (await render(article)).headings.filter((h) => h.depth === 2) : [];
+const to = (i: number) => (h2[i] ? `${articleUrl}#${h2[i].slug}` : articleUrl);
+const stepSection = [1, 2, 3, 4, 4, 5];
+
+interface Text {
+  title: string;
+  lead: string;
+  read: string;
+  more: string;
+  steps: [string, string][];
+  boxHeading: string;
+  boxLead: string;
+  points: string[];
+  goshuin: string;
+  goshuincho: string;
+}
+
+const allText: Record<Lang, Text> = {
+  ja: {
+    title: '参拝の流れ 早わかり',
+    lead: 'まずは6つの流れだけ。写真つきのくわしい手順や、神社ごとの作法の違いは「はじめての神社参拝ガイド」で解説しています。',
+    read: 'くわしいガイドを読む（写真・動画つき）',
+    more: 'くわしく見る',
+    steps: [
+      ['鳥居の前で一礼', 'くぐる前に軽くお辞儀をします。'],
+      ['参道は端を歩く', '真ん中は避けて進みます。'],
+      ['手水舎で清める', '手と口を清めます。'],
+      ['お賽銭を納める', '静かに納め、鈴があれば鳴らします。'],
+      ['二拝二拍手一拝', 'お辞儀2回、拍手2回、お辞儀1回。違う作法の神社もあります。'],
+      ['帰りも一礼', '鳥居を出たら向き直って一礼します。'],
+    ],
+    boxHeading: 'はじめての神社参拝ガイドでわかること',
+    boxLead: '「正しいやり方を知っておきたい」という方は、こちらをご覧ください。',
+    points: ['手水の5つの手順（写真・イラストつき）', '拝礼の動きと、拍手の数が違う神社', '神社とお寺の違い', '服装・撮影などの境内のマナー', 'お守り・絵馬・おみくじのこと', 'よくある質問（お賽銭の金額など）'],
+    goshuin: '御朱印のいただき方は「御朱印入門ガイド」で',
+    goshuincho: '御朱印帳の選び方は「御朱印帳の選び方」ガイドで',
+  },
+  en: {
+    title: 'Shrine Visit at a Glance',
+    lead: 'Just the six steps first. Photos, detailed instructions and how customs differ between shrines are in the Beginner’s Shrine Visit Guide.',
+    read: 'Read the full guide (with photos and video)',
+    more: 'Details',
+    steps: [
+      ['Bow at the torii', 'Give a light bow before passing through.'],
+      ['Keep to the side', 'Avoid the middle of the approach.'],
+      ['Purify at the temizuya', 'Rinse your hands and mouth.'],
+      ['Make an offering', 'Place your coin quietly and ring the bell if there is one.'],
+      ['Two bows, two claps, one bow', 'Some shrines follow a different custom.'],
+      ['Bow as you leave', 'After the torii, turn back and bow once.'],
+    ],
+    boxHeading: 'What the full guide covers',
+    boxLead: 'If you want to get it right, read this next.',
+    points: ['The five steps of temizu, with illustrations', 'How to bow and clap, and shrines that differ', 'How shrines and temples differ', 'Manners on the grounds: dress, photos and more', 'Omamori, ema and omikuji', 'Common questions, such as how much to offer'],
+    goshuin: 'How to receive goshuin: Goshuin for Beginners',
+    goshuincho: 'Choosing a stamp book: our goshuincho guide',
+  },
+  zh: {
+    title: '參拜流程快速看',
+    lead: '先記住6個步驟即可。附照片的詳細做法，以及各神社作法的差異，請看「新手神社參拜指南」。',
+    read: '閱讀詳細指南（附照片與影片）',
+    more: '詳細說明',
+    steps: [
+      ['在鳥居前一鞠躬', '穿過之前輕輕行禮。'],
+      ['走參道兩側', '避開正中央前進。'],
+      ['在手水舍淨身', '清潔雙手與口。'],
+      ['投入香油錢', '輕輕投入，有鈴就搖鈴。'],
+      ['二拜二拍手一拜', '鞠躬2次、拍手2次、再鞠躬1次。有些神社作法不同。'],
+      ['離開時再鞠躬', '走出鳥居後轉身一鞠躬。'],
+    ],
+    boxHeading: '詳細指南的內容',
+    boxLead: '想了解正確做法的人，請接著閱讀。',
+    points: ['手水的5個步驟（附插圖）', '拜禮動作，以及拍手次數不同的神社', '神社與寺院的差別', '服裝、攝影等境內禮儀', '御守、繪馬、御神籤', '常見問題（例如香油錢金額）'],
+    goshuin: '御朱印的領取方式請看「御朱印入門指南」',
+    goshuincho: '御朱印帳的挑選請看「御朱印帳的挑選方法」',
+  },
+  es: {
+    title: 'La visita en un vistazo',
+    lead: 'Primero, solo los seis pasos. Las fotos, las instrucciones detalladas y las diferencias entre santuarios están en la guía para tu primera visita.',
+    read: 'Leer la guía completa (con fotos y vídeo)',
+    more: 'Ver detalles',
+    steps: [
+      ['Inclínate ante el torii', 'Una leve reverencia antes de cruzar.'],
+      ['Camina por un lado', 'Evita el centro del camino de acceso.'],
+      ['Purifícate en el temizuya', 'Enjuaga manos y boca.'],
+      ['Haz tu ofrenda', 'Deposita la moneda con calma y toca la campana si la hay.'],
+      ['Dos reverencias, dos palmadas, una reverencia', 'Algunos santuarios siguen otra costumbre.'],
+      ['Inclínate al salir', 'Tras el torii, gírate y haz una reverencia.'],
+    ],
+    boxHeading: 'Qué encontrarás en la guía completa',
+    boxLead: 'Si quieres hacerlo bien, sigue por aquí.',
+    points: ['Los cinco pasos del temizu, con ilustraciones', 'Cómo inclinarse y dar palmadas, y santuarios distintos', 'En qué se diferencian santuarios y templos', 'Normas del recinto: vestimenta, fotos y más', 'Omamori, ema y omikuji', 'Preguntas frecuentes, como cuánto ofrecer'],
+    goshuin: 'Cómo recibir el goshuin: guía de introducción',
+    goshuincho: 'Cómo elegir un libro de goshuin',
+  },
+  fr: {
+    title: 'La visite en un coup d’œil',
+    lead: 'D’abord les six étapes. Les photos, les gestes en détail et les différences entre sanctuaires se trouvent dans le guide de la première visite.',
+    read: 'Lire le guide complet (photos et vidéo)',
+    more: 'En détail',
+    steps: [
+      ['Saluez au torii', 'Une légère inclinaison avant de passer.'],
+      ['Marchez sur le côté', 'Évitez le milieu de l’allée.'],
+      ['Purifiez-vous au temizuya', 'Rincez-vous les mains et la bouche.'],
+      ['Faites votre offrande', 'Déposez la pièce doucement et sonnez la cloche s’il y en a une.'],
+      ['Deux saluts, deux claquements, un salut', 'Certains sanctuaires suivent un autre usage.'],
+      ['Saluez en partant', 'Après le torii, retournez-vous et inclinez-vous.'],
+    ],
+    boxHeading: 'Ce que contient le guide complet',
+    boxLead: 'Pour bien faire, poursuivez ici.',
+    points: ['Les cinq étapes du temizu, illustrées', 'Les saluts et claquements, et les sanctuaires qui diffèrent', 'Sanctuaire et temple : les différences', 'Le savoir-vivre : tenue, photos, etc.', 'Omamori, ema et omikuji', 'Questions fréquentes, dont le montant de l’offrande'],
+    goshuin: 'Recevoir un goshuin : guide d’initiation',
+    goshuincho: 'Choisir son carnet de goshuin',
+  },
+  ko: {
+    title: '한눈에 보는 참배 순서',
+    lead: '먼저 6가지 순서만 확인하세요. 사진이 있는 자세한 방법과 신사마다 다른 예절은 「처음 가는 신사 참배 가이드」에서 설명합니다.',
+    read: '자세한 가이드 읽기(사진·영상)',
+    more: '자세히 보기',
+    steps: [
+      ['도리이 앞에서 절하기', '지나가기 전에 가볍게 절합니다.'],
+      ['참배길은 가장자리로', '가운데를 피해 걷습니다.'],
+      ['데미즈야에서 정화', '손과 입을 씻습니다.'],
+      ['새전 올리기', '조용히 넣고, 방울이 있으면 울립니다.'],
+      ['두 번 절, 두 번 손뼉, 한 번 절', '예법이 다른 신사도 있습니다.'],
+      ['돌아갈 때도 절', '도리이를 나와 돌아서서 한 번 절합니다.'],
+    ],
+    boxHeading: '자세한 가이드에서 알 수 있는 것',
+    boxLead: '바른 방법을 알고 싶다면 이어서 읽어 보세요.',
+    points: ['데미즈의 5단계(일러스트 포함)', '절과 손뼉 동작, 손뼉 횟수가 다른 신사', '신사와 절의 차이', '복장·촬영 등 경내 매너', '오마모리·에마·오미쿠지', '자주 묻는 질문(새전 금액 등)'],
+    goshuin: '고슈인 받는 방법은 「고슈인 입문 가이드」',
+    goshuincho: '고슈인초 고르는 법 가이드',
+  },
+};
+const t = allText[lang];
+---
+
+<section id="guide" class="bg-shrine-indigo py-16 text-shrine-paper">
+  <div class="mx-auto max-w-6xl px-4 sm:px-6" data-link-block="home-sanpai">
+    <h2 class="font-serif-jp text-xl font-bold sm:text-2xl">{t.title}</h2>
+    <p class="mt-1 text-sm text-shrine-paper/70">{t.lead}</p>
+    <a href={articleUrl} class="mt-4 inline-block rounded-full bg-shrine-gold px-6 py-2.5 text-sm font-bold text-shrine-ink transition hover:opacity-90">{t.read} →</a>
+
+    <ol class="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      {t.steps.map(([title, text], i) => (
+        <li class="list-none">
+          <a href={to(stepSection[i])} class="flex h-full flex-col rounded-2xl bg-white/5 p-5 transition hover:bg-white/10">
+            <span class="font-serif-jp text-2xl font-bold text-shrine-gold">{String(i + 1).padStart(2, '0')}</span>
+            <span class="mt-1 font-bold">{title}</span>
+            <span class="mt-1 text-sm text-shrine-paper/80">{text}</span>
+            <span class="mt-auto pt-3 text-xs font-bold text-shrine-gold">{t.more} →</span>
+          </a>
+        </li>
+      ))}
+    </ol>
+
+    <div class="mt-10 rounded-2xl border border-shrine-gold/40 bg-white p-5 text-shrine-ink shadow-lg sm:p-6">
+      <h3 class="font-serif-jp text-lg font-bold sm:text-xl">{t.boxHeading}</h3>
+      <p class="mt-1 text-sm text-shrine-ink-soft">{t.boxLead}</p>
+      <ul class="mt-4 grid gap-x-6 gap-y-2 text-sm md:grid-cols-2">
+        {t.points.map((p) => (
+          <li class="flex gap-2"><span class="text-shrine-vermillion" aria-hidden="true">✓</span><span>{p}</span></li>
+        ))}
+      </ul>
+      <div class="mt-5 text-center">
+        <a href={articleUrl} class="inline-block rounded-full bg-shrine-vermillion px-8 py-3 text-sm font-bold text-white transition hover:opacity-90">{t.read} →</a>
+      </div>
+    </div>
+
+    <VisitChecklist />
+
+    <div class="mt-6 flex flex-col items-center justify-center gap-3 text-sm sm:flex-row sm:flex-wrap sm:gap-x-6">
+      <a href={`${base}/guides/goshuin-nyumon/`} class="text-shrine-paper/80 underline hover:text-shrine-paper">{t.goshuin} →</a>
+      <a href={`${base}/guides/goshuincho-erabikata/`} class="text-shrine-paper/80 underline hover:text-shrine-paper">{t.goshuincho} →</a>
+    </div>
+  </div>
+</section>

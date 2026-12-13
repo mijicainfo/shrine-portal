@@ -1,5 +1,5 @@
 /**
- * 「はじめての参拝ガイド」（トップページ #guide）の、参拝スタイル別の持ち物・マナーチェックの内容。
+ * 「参拝の流れ 早わかり」（トップページ #guide）の、参拝スタイル別の持ち物・マナーチェックの内容。
  * 表示は src/components/VisitChecklist.astro。作法は同じセクションの6ステップと食い違わないようにする。
  */
 import type { Lang } from '../lib/content';
