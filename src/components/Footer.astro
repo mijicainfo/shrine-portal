@@ -1,6 +1,6 @@
 ---
-import SocialLinks from './SocialLinks.astro';
 import BrandMark from './BrandMark.astro';
+import { siteMenu } from '../data/siteMenu';
 
 type Lang = 'ja' | 'en' | 'zh' | 'es' | 'fr' | 'ko';
 const supportedLangs: Lang[] = ['en', 'zh', 'es', 'fr', 'ko'];
@@ -8,188 +8,8 @@ const lang: Lang = supportedLangs.includes(Astro.currentLocale as Lang) ? (Astro
 const base = lang === 'ja' ? '' : `/${lang}`;
 const brandName = lang === 'ja' || lang === 'zh' || lang === 'ko' ? '神社 The Pantheon' : 'Shrine The Pantheon';
 
-const linkColumns = {
-  ja: [
-    {
-      title: '神社を探す',
-      links: [
-        { href: `${base}/shrines/`, label: '神社一覧・検索' },
-        { href: `${base}/#prefectures`, label: '都道府県から探す' },
-        { href: `${base}/#benefits`, label: 'ご利益から探す' },
-        { href: `${base}/mypage/`, label: 'マイページ（お気に入り・参拝記録）' },
-      ],
-    },
-    {
-      title: '参拝ガイド',
-      links: [
-        { href: `${base}/#guide`, label: '参拝の流れ 早わかり' },
-        { href: `${base}/#shinto`, label: '神社と神様について' },
-        { href: `${base}/deities/`, label: '御祭神ガイド' },
-        { href: `${base}/glossary/`, label: '用語集' },
-        { href: `${base}/travel/`, label: '旅行先から探す' },
-        { href: `${base}/calendar/2027/`, label: '開運カレンダー2027' },
-        { href: `${base}/calendar/2027/rokuyo/`, label: '六曜カレンダー2027' },
-      ],
-    },
-    {
-      title: 'お参りの授与品',
-      links: [
-        { href: `${base}/items/`, label: '授与品ガイド' },
-        { href: `${base}/kamidana/`, label: '神棚の祀り方' },
-      ],
-    },
-  ],
-  en: [
-    {
-      title: 'Find Shrines',
-      links: [
-        { href: `${base}/shrines/`, label: 'Browse & Search Shrines' },
-        { href: `${base}/#prefectures`, label: 'Search by Prefecture' },
-        { href: `${base}/#benefits`, label: 'Search by Blessing' },
-        { href: `${base}/mypage/`, label: 'My Page (Favorites & Visits)' },
-      ],
-    },
-    {
-      title: 'Visiting Guide',
-      links: [
-        { href: `${base}/#guide`, label: 'Shrine Visit at a Glance' },
-        { href: `${base}/#shinto`, label: 'About Shrines & Kami' },
-        { href: `${base}/deities/`, label: 'Guide to the Kami' },
-        { href: `${base}/glossary/`, label: 'Glossary' },
-        { href: `${base}/travel/`, label: 'Find by Destination' },
-        { href: `${base}/calendar/2027/`, label: 'Auspicious Days Calendar 2027' },
-        { href: `${base}/calendar/2027/rokuyo/`, label: 'Rokuyo Calendar 2027' },
-      ],
-    },
-    {
-      title: 'Amulets & Charms',
-      links: [
-        { href: `${base}/items/`, label: 'Amulets & Charms Guide' },
-        { href: `${base}/kamidana/`, label: 'Home Altar (Kamidana) Guide' },
-      ],
-    },
-  ],
-  zh: [
-    {
-      title: '尋找神社',
-      links: [
-        { href: `${base}/shrines/`, label: '瀏覽與搜尋神社' },
-        { href: `${base}/#prefectures`, label: '依都道府縣搜尋' },
-        { href: `${base}/#benefits`, label: '依御利益搜尋' },
-        { href: `${base}/mypage/`, label: '我的頁面（收藏與參拜紀錄）' },
-      ],
-    },
-    {
-      title: '參拜指南',
-      links: [
-        { href: `${base}/#guide`, label: '參拜流程快速看' },
-        { href: `${base}/#shinto`, label: '關於神社與神明' },
-        { href: `${base}/deities/`, label: '御祭神導覽' },
-        { href: `${base}/glossary/`, label: '用語集' },
-        { href: `${base}/travel/`, label: '依旅遊地點尋找' },
-        { href: `${base}/calendar/2027/`, label: '2027開運日曆' },
-        { href: `${base}/calendar/2027/rokuyo/`, label: '2027六曜日曆' },
-      ],
-    },
-    {
-      title: '御守與授與品',
-      links: [
-        { href: `${base}/items/`, label: '御守與授與品指南' },
-        { href: `${base}/kamidana/`, label: '神棚供奉指南' },
-      ],
-    },
-  ],
-  es: [
-    {
-      title: 'Buscar Santuarios',
-      links: [
-        { href: `${base}/shrines/`, label: 'Explorar y Buscar Santuarios' },
-        { href: `${base}/#prefectures`, label: 'Buscar por Prefectura' },
-        { href: `${base}/#benefits`, label: 'Buscar por Bendición' },
-        { href: `${base}/mypage/`, label: 'Mi Página (Favoritos y Visitas)' },
-      ],
-    },
-    {
-      title: 'Guía de Visita',
-      links: [
-        { href: `${base}/#guide`, label: 'La visita en un vistazo' },
-        { href: `${base}/#shinto`, label: 'Sobre los Santuarios y los Kami' },
-        { href: `${base}/deities/`, label: 'Guía de los Kami' },
-        { href: `${base}/glossary/`, label: 'Glosario' },
-        { href: `${base}/travel/`, label: 'Buscar por destino' },
-        { href: `${base}/calendar/2027/`, label: 'Calendario de días propicios 2027' },
-        { href: `${base}/calendar/2027/rokuyo/`, label: 'Calendario de rokuyō 2027' },
-      ],
-    },
-    {
-      title: 'Amuletos y Talismanes',
-      links: [
-        { href: `${base}/items/`, label: 'Guía de Amuletos y Talismanes' },
-        { href: `${base}/kamidana/`, label: 'Guía del Altar Doméstico (Kamidana)' },
-      ],
-    },
-  ],
-  fr: [
-    {
-      title: 'Trouver un Sanctuaire',
-      links: [
-        { href: `${base}/shrines/`, label: 'Parcourir et Rechercher des Sanctuaires' },
-        { href: `${base}/#prefectures`, label: 'Rechercher par Préfecture' },
-        { href: `${base}/#benefits`, label: 'Rechercher par Bénédiction' },
-        { href: `${base}/mypage/`, label: 'Ma Page (Favoris et Visites)' },
-      ],
-    },
-    {
-      title: 'Guide de Visite',
-      links: [
-        { href: `${base}/#guide`, label: 'La visite en un coup d’œil' },
-        { href: `${base}/#shinto`, label: 'À propos des Sanctuaires et des Kami' },
-        { href: `${base}/deities/`, label: 'Guide des Kami' },
-        { href: `${base}/glossary/`, label: 'Glossaire' },
-        { href: `${base}/travel/`, label: 'Chercher par destination' },
-        { href: `${base}/calendar/2027/`, label: 'Calendrier des jours fastes 2027' },
-        { href: `${base}/calendar/2027/rokuyo/`, label: 'Calendrier des rokuyō 2027' },
-      ],
-    },
-    {
-      title: 'Amulettes et Porte-bonheur',
-      links: [
-        { href: `${base}/items/`, label: 'Guide des Amulettes et Porte-bonheur' },
-        { href: `${base}/kamidana/`, label: "Guide de l'Autel Domestique (Kamidana)" },
-      ],
-    },
-  ],
-  ko: [
-    {
-      title: '신사 찾기',
-      links: [
-        { href: `${base}/shrines/`, label: '신사 목록・검색' },
-        { href: `${base}/#prefectures`, label: '지역(현)별로 찾기' },
-        { href: `${base}/#benefits`, label: '가호별로 찾기' },
-        { href: `${base}/mypage/`, label: '마이페이지 (즐겨찾기 & 참배 기록)' },
-      ],
-    },
-    {
-      title: '참배 가이드',
-      links: [
-        { href: `${base}/#guide`, label: '한눈에 보는 참배 순서' },
-        { href: `${base}/#shinto`, label: '신사와 신(가미)에 대하여' },
-        { href: `${base}/deities/`, label: '신(가미) 가이드' },
-        { href: `${base}/glossary/`, label: '용어집' },
-        { href: `${base}/travel/`, label: '여행지로 찾기' },
-        { href: `${base}/calendar/2027/`, label: '2027 개운 캘린더' },
-        { href: `${base}/calendar/2027/rokuyo/`, label: '2027 로쿠요 캘린더' },
-      ],
-    },
-    {
-      title: '오마모리 가이드',
-      links: [
-        { href: `${base}/items/`, label: '오마모리 가이드' },
-        { href: `${base}/kamidana/`, label: '가정 신단(가미다나) 안내' },
-      ],
-    },
-  ],
-}[lang];
+const menu = siteMenu[lang];
+const columns = menu.footer.map((g) => ({ title: g.title, links: g.links.map((l) => ({ href: `${base}${l.href}`, label: l.label })) }));
 
 const t = {
   ja: {
@@ -272,19 +92,22 @@ const languageLinks: { href: string; label: string }[] = [
 
 <footer class="mt-24 bg-shrine-indigo-dark py-12 text-shrine-paper">
   <div class="mx-auto max-w-6xl px-4 sm:px-6">
-    <div class="grid grid-cols-2 gap-8 sm:grid-cols-4">
-      <div class="col-span-2 sm:col-span-1">
+    <div class="grid grid-cols-2 gap-8 md:grid-cols-4 lg:grid-cols-5">
+      <div class="col-span-2 md:col-span-4 lg:col-span-1">
         <a href={`${base}/`} class="flex items-center gap-2 font-serif-jp text-lg font-bold">
           <BrandMark class="h-7 w-7 shrink-0" />
           {brandName}
         </a>
         <p class="mt-2 text-sm text-shrine-paper/70">{t.tagline}</p>
         <div class="mt-4">
-          <SocialLinks />
+          <a href={menu.x.href} target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-full bg-white px-4 py-2.5 text-xs font-bold text-shrine-indigo-dark transition hover:bg-shrine-gold">
+              <svg viewBox="0 0 24 24" class="h-4 w-4 shrink-0" fill="currentColor" aria-hidden="true"><path d="M18.3 3H21l-6.4 7.3L22 21h-6.1l-4.8-6.3L5.6 21H3l6.9-7.9L2 3h6.3l4.3 5.8L18.3 3zm-1 16h1.7L7.8 4.9H6l11.3 14.1z" /></svg>
+              {menu.x.follow}
+            </a>
         </div>
       </div>
 
-      {linkColumns.map((column) => (
+      {columns.map((column) => (
         <div>
           <p class="text-xs font-bold tracking-wide text-shrine-gold">{column.title}</p>
           <ul class="mt-3 space-y-2 text-sm text-shrine-paper/80">
