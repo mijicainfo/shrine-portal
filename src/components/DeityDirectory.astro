@@ -1,0 +1,338 @@
+---
+// 御祭神ガイド（6言語）: 神様ごとの一覧と、検索・絞り込み。
+// 神様のまとめ方は日本語版の神社データが正本。表示する神社名・地名は各言語の神社データを使う。
+import { getImage } from 'astro:assets';
+import { getPublished } from '../lib/content';
+import { deities, deityKindLabels, deityLineages, splitDeityEntry, findDeity, deityOrder } from '../data/deityMaster';
+import { deityText } from '../data/deityText';
+import { deityUi, deityKindText, deityLineageText } from '../data/deityUi';
+import { deityInsights } from '../data/deityInsights';
+import { deityInsightsEn } from '../data/deityInsights.en';
+import { deityInsightsZh } from '../data/deityInsights.zh';
+import { deityInsightsEs } from '../data/deityInsights.es';
+import { deityInsightsFr } from '../data/deityInsights.fr';
+import { deityInsightsKo } from '../data/deityInsights.ko';
+import { benefitCategories, matchesBenefitCategory } from '../data/benefitCategories';
+import { regions, getRegionId } from '../data/regions';
+
+type Lang = 'ja' | 'en' | 'zh' | 'es' | 'fr' | 'ko';
+const supported: Lang[] = ['en', 'zh', 'es', 'fr', 'ko'];
+const lang: Lang = supported.includes(Astro.currentLocale as Lang) ? (Astro.currentLocale as Lang) : 'ja';
+const base = lang === 'ja' ? '' : `/${lang}`;
+const collection = { ja: 'shrines', en: 'shrinesEn', zh: 'shrinesZh', es: 'shrinesEs', fr: 'shrinesFr', ko: 'shrinesKo' }[lang];
+const insights = { ja: deityInsights, en: deityInsightsEn, zh: deityInsightsZh, es: deityInsightsEs, fr: deityInsightsFr, ko: deityInsightsKo }[lang];
+const regionName = { ja: 'nameJa', en: 'nameEn', zh: 'nameZh', es: 'nameEs', fr: 'nameFr', ko: 'nameKo' }[lang] as 'nameJa';
+const ui = deityUi[lang];
+
+const jaShrines = (await getPublished('shrines')).sort((a, b) => a.data.order - b.data.order);
+const local = new Map((await getPublished(collection as any)).map((s: any) => [s.id as string, s]));
+const shrines = jaShrines.filter((s) => local.has(s.id));
+const en = new Map((await getPublished('shrinesEn')).map((s) => [s.id, s]));
+
+type Row = { id: string; name: string; search: string; prefecture: string; region: string; benefits: string[] };
+const rows = new Map<string, Row>(
+  shrines.map((s) => {
+    const l = local.get(s.id)!;
+    // 都道府県の表記は言語ごとに揺れがあるので、日本語・中国語以外は英語版のローマ字にそろえる
+    const prefecture = lang === 'ja' || lang === 'zh' ? l.data.prefecture : en.get(s.id)!.data.prefecture.replace(/\s*Prefecture$/i, '');
+    return [
+      s.id,
+      {
+        id: s.id,
+        name: l.data.name,
+        search: [l.data.name, l.data.kana, prefecture, l.data.prefecture, l.data.city, s.data.name, s.data.kana, s.data.prefecture, s.data.city].join(' '),
+        prefecture,
+        region: getRegionId(prefecture, lang) ?? '',
+        benefits: benefitCategories.filter((c) => matchesBenefitCategory(s.data.benefits ?? [], c)).map((c) => c.id),
+      },
+    ];
+  }),
+);
+
+// 各言語の表記から、かっこ書き（入れ子も）や補足を除く
+const plain = (s: string) => {
+  let out = s;
+  for (let prev = ''; prev !== out; ) {
+    prev = out;
+    out = out.replace(/\s*[（(〔［\[][^（(〔［\[）)〕］\]]*[）)〕］\]]/g, '');
+  }
+  const cut = out.replace(/[（(〔［\[].*$/, '').replace(/\s+—.*$/, '').trim();
+  // かっこが崩れた表記は使わない（日本語の名前で表示する）
+  return /[）)]/.test(cut) ? '' : cut;
+};
+const key = (s: string) => s.toLowerCase().replace(/[\s\-・]/g, '');
+
+const main = new Map(deities.map((d) => [d.id, { shrineIds: new Set<string>(), aliases: new Set<string>(), localAliases: new Map<string, string>() }]));
+const others = new Map<string, { name: string; sub: string; shrineIds: Set<string> }>();
+const addOther = (name: string, sub: string, shrineId: string) => {
+  const o = others.get(key(name)) ?? { name, sub, shrineIds: new Set<string>() };
+  o.shrineIds.add(shrineId);
+  o.sub ||= sub;
+  others.set(key(name), o);
+};
+for (const s of shrines) {
+  const jaList = s.data.deities as string[];
+  const localList = local.get(s.id)!.data.deities as string[];
+  // 並びが日本語版と同じときだけ、同じ位置の表記を対応させる
+  const aligned = lang !== 'ja' && localList.length === jaList.length;
+  jaList.forEach((raw, i) => {
+    const parts = splitDeityEntry(raw);
+    const localName = aligned ? plain(localList[i]) : '';
+    const unmatched = parts.filter((p) => !findDeity(p.name));
+    for (const { name, reading } of parts) {
+      const d = findDeity(name);
+      if (d) {
+        const hit = main.get(d.id)!;
+        hit.shrineIds.add(s.id);
+        hit.aliases.add(name);
+        if (localName && parts.length === 1) hit.localAliases.set(key(localName), localName);
+      } else if (localName && unmatched.length === parts.length) {
+        addOther(localName, name, s.id);
+      } else {
+        addOther(name, lang === 'ja' ? reading : '', s.id);
+      }
+    }
+  });
+}
+
+const rank = (id: string) => (deityOrder.indexOf(id) + 1 || deityOrder.length + 1);
+const cards = await Promise.all(
+  deities
+    .map((d) => ({ deity: d, ...main.get(d.id)! }))
+    .filter((c) => c.shrineIds.size > 0)
+    .sort((a, b) => rank(a.deity.id) - rank(b.deity.id))
+    .map(async (c) => {
+      const d = c.deity;
+      const list = [...c.shrineIds].map((id) => rows.get(id)!);
+      // 代表の写真: 解説のある神社、なければ一覧の先頭の神社
+      const cover =
+        shrines.find((s) => s.id === d.insight && s.data.image) ?? shrines.find((s) => c.shrineIds.has(s.id) && s.data.image);
+      const thumb = cover?.data.image ? await getImage({ src: cover.data.image, width: 240, height: 240, format: 'webp' }) : undefined;
+      const [name, role] = lang === 'ja' ? [d.name, d.role] : deityText[d.id][lang];
+      // 名前の下の行: 日本語は読み、中国語はローマ字、ほかは日本語の表記
+      const sub = lang === 'ja' ? d.reading : lang === 'zh' ? deityText[d.id].en[0] : d.name;
+      const aliasList =
+        lang === 'ja'
+          ? [...c.aliases].filter((a) => a !== d.name)
+          : [...c.localAliases].filter(([k]) => k !== key(name)).map(([, v]) => v);
+      const nameText = [name, sub, d.name, d.reading, deityText[d.id].en[0], ...c.aliases, ...c.localAliases.values(), d.lineage ? deityLineageText[d.lineage][lang] : ''].join(' ');
+      return {
+        deity: d,
+        name,
+        role,
+        sub,
+        list,
+        aliasList,
+        nameText,
+        coverName: cover ? rows.get(cover.id)!.name : '',
+        thumb,
+        insight: d.insight ? insights[d.insight] : undefined,
+      };
+    }),
+);
+
+const otherList = [...others.values()]
+  .map((o) => ({ name: o.name, sub: o.sub, list: [...o.shrineIds].map((id) => rows.get(id)!) }))
+  .sort((a, b) => b.list.length - a.list.length || a.name.localeCompare(b.name, lang));
+
+const usedBenefits = benefitCategories.filter((c) => [...rows.values()].some((r) => r.benefits.includes(c.id)));
+const usedPrefs = regions.map((r) => ({
+  region: r,
+  prefs: [...new Set([...rows.values()].filter((x) => x.region === r.id).map((x) => x.prefecture))],
+}));
+const selectClass = 'w-full rounded-xl border border-shrine-gold/40 bg-white px-3 py-2 text-sm text-shrine-ink';
+---
+
+<section class="mx-auto max-w-6xl px-4 pt-8 sm:px-6" id="deity-search" data-more={ui.more} data-close={ui.close} data-count={ui.count} data-lang={lang}>
+  <div class="rounded-2xl border border-shrine-gold/40 bg-white p-4 shadow-sm sm:p-6">
+    <label class="block text-sm font-bold text-shrine-ink" for="d-q">{ui.searchLabel}</label>
+    <input id="d-q" type="search" placeholder={ui.placeholder} autocomplete="off" class="mt-1 w-full rounded-xl border border-shrine-gold/40 bg-white px-4 py-3 text-base text-shrine-ink" />
+    <div class="mt-3 grid grid-cols-2 gap-3 md:grid-cols-4">
+      <label class="text-xs font-bold text-shrine-ink-soft">{ui.benefit}
+        <select id="d-benefit" class={selectClass}>
+          <option value="">{ui.all}</option>
+          {usedBenefits.map((c) => <option value={c.id}>{c.label[lang]}</option>)}
+        </select>
+      </label>
+      <label class="text-xs font-bold text-shrine-ink-soft">{ui.area}
+        <select id="d-area" class={selectClass}>
+          <option value="">{ui.nationwide}</option>
+          {usedPrefs.map(({ region, prefs }) => (
+            <optgroup label={region[regionName]}>
+              <option value={`r:${region.id}`}>{ui.wholeRegion.replace('{r}', region[regionName])}</option>
+              {prefs.map((p) => <option value={`p:${p}`}>{p}</option>)}
+            </optgroup>
+          ))}
+        </select>
+      </label>
+      <label class="text-xs font-bold text-shrine-ink-soft">{ui.kind}
+        <select id="d-kind" class={selectClass}>
+          <option value="">{ui.all}</option>
+          {Object.keys(deityKindLabels).map((v) => <option value={v}>{deityKindText[v as keyof typeof deityKindLabels][lang]}</option>)}
+        </select>
+      </label>
+      <label class="text-xs font-bold text-shrine-ink-soft">{ui.lineage}
+        <select id="d-lineage" class={selectClass}>
+          <option value="">{ui.all}</option>
+          {deityLineages.map((l) => <option value={l}>{deityLineageText[l][lang]}</option>)}
+        </select>
+      </label>
+    </div>
+    <div class="mt-3 flex items-center justify-between gap-3">
+      <p id="d-count" class="text-sm font-bold text-shrine-ink" aria-live="polite"></p>
+      <button id="d-reset" type="button" class="text-sm text-shrine-vermillion underline">{ui.reset}</button>
+    </div>
+    <p class="mt-1 text-xs text-shrine-ink-soft">{ui.note}</p>
+  </div>
+</section>
+
+<section class="mx-auto max-w-6xl px-4 py-8 sm:px-6">
+  <p id="d-empty" hidden class="rounded-2xl bg-white p-6 text-center text-sm text-shrine-ink-soft">{ui.empty}</p>
+  <p class="mb-4 text-xs text-shrine-ink-soft">{ui.order}</p>
+  <div class="grid grid-cols-1 items-start gap-6 lg:grid-cols-2">
+    {cards.map(({ deity, name, role, sub, list, aliasList, nameText, thumb, coverName, insight }) => (
+      <article class="d-card rounded-2xl border border-shrine-gold/25 bg-white p-5 shadow-sm" data-kind={deity.kind} data-lineage={deity.lineage ?? ''} data-name={nameText} data-text={`${nameText} ${deityKindText[deity.kind][lang]}`}>
+        <div class="flex gap-4">
+          {thumb && (
+            <figure class="w-20 shrink-0 sm:w-24">
+              <img src={thumb.src} alt={coverName} width="240" height="240" loading="lazy" decoding="async" class="aspect-square w-full rounded-xl object-cover" />
+              <figcaption class="mt-1 text-center text-[10px] leading-tight text-shrine-ink-soft">{coverName}</figcaption>
+            </figure>
+          )}
+          <div class="min-w-0">
+            <p class="text-xs font-medium tracking-wide text-shrine-vermillion">{deityKindText[deity.kind][lang]}{deity.lineage && `・${deityLineageText[deity.lineage][lang]}`}</p>
+            <h2 class="mt-0.5 font-serif-jp text-lg font-bold text-shrine-ink">{name}</h2>
+            <p class="text-xs text-shrine-ink-soft">{sub}</p>
+            <p class="mt-2 text-sm leading-relaxed text-shrine-ink-soft">{role}</p>
+          </div>
+        </div>
+        {aliasList.length > 0 && (
+          <p class="mt-2 text-xs leading-relaxed text-shrine-ink-soft">{ui.alias}{aliasList.slice(0, 5).join(ui.sep)}{aliasList.length > 5 && ui.andMore}</p>
+        )}
+        {insight && (
+          <details class="mt-3 rounded-xl bg-shrine-vermillion-light p-3 text-sm">
+            <summary class="cursor-pointer font-bold text-shrine-vermillion-dark">{insight.chant ? ui.detailsChant : ui.details}</summary>
+            <p class="mt-2 leading-relaxed text-shrine-ink-soft">{insight.description}</p>
+            {insight.chant && (
+              <Fragment>
+                <p class="mt-3 text-xs font-bold text-shrine-vermillion-dark">{insight.chant.title}</p>
+                <p class="mt-1 font-serif-jp text-base font-bold text-shrine-ink">{insight.chant.text}</p>
+                <p class="mt-1 text-xs leading-relaxed text-shrine-ink-soft">{insight.chant.note}</p>
+              </Fragment>
+            )}
+          </details>
+        )}
+        <p class="mt-4 text-xs font-bold text-shrine-ink">{ui.shrinesBefore}<span class="d-n">{list.length}</span>{ui.shrinesAfter}</p>
+        <ul class="mt-2 flex flex-wrap gap-2">
+          {list.map((r) => (
+            <li class="d-shrine" data-region={r.region} data-pref={r.prefecture} data-benefits={r.benefits.join(' ')} data-text={r.search}>
+              <a href={`${base}/shrines/${r.id}/`} class="inline-block rounded-full border border-shrine-gold/40 px-3 py-1 text-xs text-shrine-ink hover:border-shrine-vermillion hover:text-shrine-vermillion">{r.name}<span class="ml-1 text-shrine-ink-soft">{r.prefecture}</span></a>
+            </li>
+          ))}
+        </ul>
+        <button type="button" class="d-more mt-2 text-xs font-bold text-shrine-vermillion underline" hidden></button>
+      </article>
+    ))}
+  </div>
+
+  <details id="d-others" class="mt-8 rounded-2xl border border-shrine-gold/25 bg-white p-5">
+    <summary class="cursor-pointer font-serif-jp text-base font-bold text-shrine-ink">{ui.others}（<span id="d-others-n">{otherList.length}</span>）</summary>
+    <ul class="mt-4 grid gap-x-6 gap-y-3 sm:grid-cols-2 lg:grid-cols-3">
+      {otherList.map((o) => (
+        <li class="d-other text-sm" data-text={`${o.name} ${o.sub}`}>
+          <p class="font-bold text-shrine-ink">{o.name}{o.sub && <span class="ml-1 text-xs font-normal text-shrine-ink-soft">{o.sub}</span>}</p>
+          <ul>
+            {o.list.map((r) => (
+              <li class="d-shrine" data-region={r.region} data-pref={r.prefecture} data-benefits={r.benefits.join(' ')} data-text={r.search}>
+                <a href={`${base}/shrines/${r.id}/`} class="text-xs text-shrine-vermillion underline">{r.name}（{r.prefecture}）</a>
+              </li>
+            ))}
+          </ul>
+        </li>
+      ))}
+    </ul>
+  </details>
+
+  <details class="mt-4 rounded-2xl border border-shrine-gold/25 bg-white p-5">
+    <summary class="cursor-pointer font-serif-jp text-base font-bold text-shrine-ink">{ui.chantTitle}</summary>
+    <p class="mt-2 text-sm leading-relaxed text-shrine-ink-soft">{ui.chantText}</p>
+  </details>
+</section>
+
+<script>
+  const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
+  const q = $<HTMLInputElement>('d-q');
+  const benefit = $<HTMLSelectElement>('d-benefit');
+  const area = $<HTMLSelectElement>('d-area');
+  const kind = $<HTMLSelectElement>('d-kind');
+  const lineage = $<HTMLSelectElement>('d-lineage');
+  const LIMIT = 6;
+  const root = $('deity-search').dataset;
+
+  // ひらがな・カタカナを区別せずに探せるようにする
+  // アクセント記号とハイフンの有無も区別しない
+  const norm = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').normalize('NFKC').toLowerCase().replace(/-/g, ' ').replace(/[ァ-ヶ]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0x60));
+
+  const shrineRows = (el: Element) =>
+    [...el.querySelectorAll<HTMLElement>('.d-shrine')].map((li) => ({ li, text: norm(li.dataset.text ?? ''), benefits: (li.dataset.benefits ?? '').split(' '), region: li.dataset.region, pref: li.dataset.pref }));
+  const cards = [...document.querySelectorAll<HTMLElement>('.d-card')].map((el) => ({
+    el, text: norm(el.dataset.text ?? ''), name: norm(el.dataset.name ?? ''), rows: shrineRows(el), open: false,
+    n: el.querySelector('.d-n') as HTMLElement, more: el.querySelector('.d-more') as HTMLButtonElement,
+  }));
+  const others = [...document.querySelectorAll<HTMLElement>('.d-other')].map((el) => ({ el, text: norm(el.dataset.text ?? ''), rows: shrineRows(el) }));
+
+  function update() {
+    const words = norm(q.value).split(/\s+/).filter(Boolean);
+    const [areaType, areaValue] = area.value.split(':');
+    const matchRows = (nameText: string, rows: ReturnType<typeof shrineRows>) =>
+      rows.filter((r) =>
+        (!benefit.value || r.benefits.includes(benefit.value)) &&
+        (!areaType || (areaType === 'r' ? r.region === areaValue : r.pref === areaValue)) &&
+        words.every((w) => nameText.includes(w) || r.text.includes(w)));
+
+    let gods = 0;
+    const found = new Set<string>();
+    const take = (rows: ReturnType<typeof shrineRows>) => rows.forEach((r) => found.add(r.li.querySelector('a')!.getAttribute('href')!));
+
+    for (const c of cards) {
+      const ok = (!kind.value || c.el.dataset.kind === kind.value) && (!lineage.value || c.el.dataset.lineage === lineage.value);
+      const hits = ok ? matchRows(c.text, c.rows) : [];
+      c.el.hidden = hits.length === 0;
+      // 神様の名前に当たったものを先に出す（神社名や地名だけの一致はあと）
+      c.el.style.order = words.length && words.every((w) => c.name.includes(w)) ? '-1' : '';
+      const shown = new Set(c.open ? hits : hits.slice(0, LIMIT));
+      for (const r of c.rows) r.li.hidden = !shown.has(r);
+      c.n.textContent = String(hits.length);
+      c.more.hidden = hits.length <= LIMIT;
+      c.more.textContent = c.open ? root.close! : root.more!.replace('{n}', String(hits.length - LIMIT));
+      if (hits.length) { gods++; take(hits); }
+    }
+
+    let rest = 0;
+    for (const o of others) {
+      // 種類・系統を選んだときは、分類のある主な神様だけを出す
+      const hits = !kind.value && !lineage.value ? matchRows(o.text, o.rows) : [];
+      o.el.hidden = hits.length === 0;
+      for (const r of o.rows) r.li.hidden = !hits.includes(r);
+      if (hits.length) { rest++; take(hits); }
+    }
+    $('d-others-n').textContent = String(rest);
+    $('d-others').hidden = rest === 0;
+    // 主な神様に当たらず、そのほかにだけ当たるときは開いて見せる
+    if (words.length && gods === 0 && rest > 0) ($('d-others') as HTMLDetailsElement).open = true;
+    $('d-count').textContent = root.count!.replace('{g}', String(gods + rest)).replace('{s}', String(found.size));
+    $('d-empty').hidden = gods + rest > 0;
+  }
+
+  for (const c of cards) c.more.addEventListener('click', () => { c.open = !c.open; update(); });
+  q.addEventListener('input', update);
+  for (const s of [benefit, area, kind, lineage]) s.addEventListener('change', update);
+  $('d-reset').addEventListener('click', () => {
+    q.value = '';
+    for (const s of [benefit, area, kind, lineage]) s.value = '';
+    for (const c of cards) c.open = false;
+    update();
+  });
+  q.value = new URLSearchParams(location.search).get('q') ?? '';
+  update();
+</script>
