@@ -148,3 +148,22 @@ function initInternalLinkTracking() {
 }
 
 initInternalLinkTracking();
+
+/**
+ * 当サイトの公式X（@shrine2026）へのクリック。どこのボタンが押されたかを link_block で見る
+ * （header / mobile-menu / footer / x-follow=神社ページと特集記事の下の案内）。
+ * 各神社の公式Xへのリンクは数えない。
+ */
+function initOfficialXTracking() {
+  document.addEventListener('click', (e) => {
+    const link = (e.target as HTMLElement | null)?.closest?.('a');
+    if (!link || link.href.replace(/\/$/, '') !== 'https://x.com/shrine2026') return;
+    const gtag = (window as typeof window & { gtag?: (...args: unknown[]) => void }).gtag;
+    gtag?.('event', 'x_follow_click', {
+      link_block: link.closest('#mobile-menu') ? 'mobile-menu' : detectLinkBlock(link),
+      page_path: window.location.pathname,
+    });
+  });
+}
+
+initOfficialXTracking();
