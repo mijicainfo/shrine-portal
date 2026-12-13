@@ -1,5 +1,5 @@
 ---
-// プロデューサー紹介ページ（/producer/）。各言語の src/pages/**/producer/index.astro から使う。
+// スーパーバイザー紹介ページ（/supervisor/）。各言語の src/pages/**/supervisor/index.astro から使う。
 // 内容は本人の公式サイト（https://satoi.net/）の記載に沿う。写真と就任の公表は本人の許可済み（2026-12-13、運営者確認）。
 import Layout from '../layouts/Layout.astro';
 
@@ -8,7 +8,7 @@ const supportedLangs: Lang[] = ['en', 'zh', 'es', 'fr', 'ko'];
 const lang: Lang = supportedLangs.includes(Astro.currentLocale as Lang) ? (Astro.currentLocale as Lang) : 'ja';
 const base = lang === 'ja' ? '' : `/${lang}`;
 
-const PHOTO = '/images/producer/hashimoto-kei.jpg';
+const PHOTO = '/images/supervisor/hashimoto-kei.jpg';
 const OFFICIAL = 'https://satoi.net/';
 const PROFILE = 'https://satoi.net/profile/';
 
@@ -31,14 +31,14 @@ interface Text {
 
 const allText: Record<Lang, Text> = {
   ja: {
-    title: 'プロデューサー紹介｜陰陽師・橋本慧',
-    description: "陰陽師の橋本慧（はしもと けい）氏が「神社 The Pantheon」のプロデューサーに就任しました。現代の陰陽師の活動と、当サイトをプロデュースする意義を紹介します。",
-    label: 'プロデューサー紹介',
+    title: 'スーパーバイザー紹介｜陰陽師・橋本慧',
+    description: "陰陽師の橋本慧（はしもと けい）氏が「神社 The Pantheon」のスーパーバイザーに就任しました。現代の陰陽師の活動と、当サイトのスーパーバイザーを務める意義を紹介します。",
+    label: 'スーパーバイザー紹介',
     name: '橋本 慧（はしもと けい）',
-    role: '陰陽師／「神社 The Pantheon」プロデューサー',
+    role: '陰陽師／「神社 The Pantheon」スーパーバイザー',
     intro: [
-      'このたび、陰陽師の橋本慧氏が「神社 The Pantheon」のプロデューサーに就任しました。',
-      "当サイトの管理人が橋本氏と出会ってから、10年になります。ひとつひとつの依頼に真摯に向き合い、陰陽道を探究し続ける姿を、身近で見てきました。「神社の魅力を、その奥にある日本の知恵とともに伝えるなら、この人の協力が必要だ」。そんな思いから、今回のプロデューサー就任が実現しました。",
+      'このたび、陰陽師の橋本慧氏が「神社 The Pantheon」のスーパーバイザーに就任しました。',
+      "当サイトの管理人が橋本氏と出会ってから、10年になります。ひとつひとつの依頼に真摯に向き合い、陰陽道を探究し続ける姿を、身近で見てきました。「神社の魅力を、その奥にある日本の知恵とともに伝えるなら、この人の協力が必要だ」。そんな思いから、今回のスーパーバイザー就任が実現しました。",
     ],
     sections: [
       {
@@ -62,11 +62,11 @@ const allText: Record<Lang, Text> = {
         ],
       },
       {
-        h: "橋本氏がプロデュースする意義",
+        h: "橋本氏がスーパーバイザーを務める意義",
         p: [
           "神社へのお参りには、暦の吉日を選ぶこと、方位除けのご祈祷、節分の行事など、陰陽道と重なる考え方が数多くあります。由緒やご利益に加えて、「なぜその日なのか」「なぜその方角なのか」まで知ると、参拝はより味わい深いものになります。",
           "橋本氏は、陰陽道を書物の知識にとどめず、お祓いや地相の修正という現場で実践してきた陰陽師です。実践を重ねてきた人の視点が加わることは、神社を初めて知る人にも、参拝を重ねてきた人にも、新しい気づきをもたらすはずです。",
-          "当サイトは、日本の神社を6つの言語で紹介しています。橋本氏をプロデューサーに迎え、神社の情報とともに、その背景にある日本の暦や方位の考え方を、国内外の読者に分かりやすく届けることを目指します。",
+          "当サイトは、日本の神社を6つの言語で紹介しています。橋本氏をスーパーバイザーに迎え、神社の情報とともに、その背景にある日本の暦や方位の考え方を、国内外の読者に分かりやすく届けることを目指します。",
         ],
       },
     ],
@@ -79,14 +79,14 @@ const allText: Record<Lang, Text> = {
     published: '公開日：2026年12月13日',
   },
   en: {
-    title: 'Our Producer: Kei Hashimoto, Onmyoji',
-    description: "Kei Hashimoto, an onmyoji, has become the producer of \"Shrine The Pantheon\". Read about the work of a modern onmyoji and what it means for this site.",
-    label: 'Our Producer',
+    title: 'Our Supervisor: Kei Hashimoto, Onmyoji',
+    description: "Kei Hashimoto, an onmyoji, has become the supervisor of \"Shrine The Pantheon\". Read about the work of a modern onmyoji and what it means for this site.",
+    label: 'Our Supervisor',
     name: 'Kei Hashimoto (橋本 慧)',
-    role: 'Onmyoji / Producer of "Shrine The Pantheon"',
+    role: 'Onmyoji / Supervisor of "Shrine The Pantheon"',
     intro: [
-      'Kei Hashimoto, an onmyoji (a practitioner of Onmyodo, the Japanese way of yin and yang), has become the producer of "Shrine The Pantheon".',
-      "It has been 10 years since the site’s administrator first met Hashimoto. Over that time, the administrator has seen up close how sincerely Hashimoto faces each request and keeps exploring Onmyodo. \"To convey the appeal of shrines together with the Japanese wisdom that lies behind them, this is the person whose cooperation we need.\" That wish led to this appointment as producer.",
+      'Kei Hashimoto, an onmyoji (a practitioner of Onmyodo, the Japanese way of yin and yang), has become the supervisor of "Shrine The Pantheon".',
+      "It has been 10 years since the site’s administrator first met Hashimoto. Over that time, the administrator has seen up close how sincerely Hashimoto faces each request and keeps exploring Onmyodo. \"To convey the appeal of shrines together with the Japanese wisdom that lies behind them, this is the person whose cooperation we need.\" That wish led to this appointment as supervisor.",
     ],
     sections: [
       {
@@ -110,11 +110,11 @@ const allText: Record<Lang, Text> = {
         ],
       },
       {
-        h: "What it means to have Hashimoto as producer",
+        h: "What it means to have Hashimoto as supervisor",
         p: [
           "Visiting shrines in Japan involves many ideas that overlap with Onmyodo, such as choosing an auspicious day in the calendar, prayers to ward off unlucky directions and the Setsubun rites. Knowing not only a shrine’s history and blessings but also why that day and why that direction makes a visit far richer.",
           "Hashimoto is an onmyoji who has not kept Onmyodo to book learning but has practiced it in the field, through purification rites and the correction of land features. That practitioner’s point of view should offer fresh insight both to people discovering shrines for the first time and to those who have visited many times.",
-          "This site introduces Japan’s shrines in six languages. With Hashimoto as producer, we aim to share with readers in Japan and abroad, in an accessible way, both information on shrines and the Japanese ideas of calendar and direction behind them.",
+          "This site introduces Japan’s shrines in six languages. With Hashimoto as supervisor, we aim to share with readers in Japan and abroad, in an accessible way, both information on shrines and the Japanese ideas of calendar and direction behind them.",
         ],
       },
     ],
@@ -127,14 +127,14 @@ const allText: Record<Lang, Text> = {
     published: 'Published: December 13, 2026',
   },
   zh: {
-    title: '製作人介紹｜陰陽師 橋本慧',
-    description: "陰陽師橋本慧就任「神社 The Pantheon」製作人。本頁介紹這位現代陰陽師的活動，以及由其製作本站的意義。",
-    label: '製作人介紹',
+    title: '督導介紹｜陰陽師 橋本慧',
+    description: "陰陽師橋本慧就任「神社 The Pantheon」督導。本頁介紹這位現代陰陽師的活動，以及其擔任本站督導的意義。",
+    label: '督導介紹',
     name: '橋本 慧（Kei Hashimoto）',
-    role: '陰陽師／「神社 The Pantheon」製作人',
+    role: '陰陽師／「神社 The Pantheon」督導',
     intro: [
-      '陰陽師橋本慧就任「神社 The Pantheon」的製作人。',
-      "本站管理人與橋本氏相識至今已有10年，一路在近處看著橋本氏真誠面對每一件委託、持續探究陰陽道。「若要把神社的魅力，連同其背後的日本智慧一起傳達出去，就需要這個人的協助。」正是這樣的心意，促成了這次的製作人就任。",
+      '陰陽師橋本慧就任「神社 The Pantheon」的督導。',
+      "本站管理人與橋本氏相識至今已有10年，一路在近處看著橋本氏真誠面對每一件委託、持續探究陰陽道。「若要把神社的魅力，連同其背後的日本智慧一起傳達出去，就需要這個人的協助。」正是這樣的心意，促成了這次的督導就任。",
     ],
     sections: [
       {
@@ -158,11 +158,11 @@ const allText: Record<Lang, Text> = {
         ],
       },
       {
-        h: "由橋本氏擔任製作人的意義",
+        h: "由橋本氏擔任督導的意義",
         p: [
           "到神社參拜，包含許多與陰陽道重疊的觀念，例如依曆法挑選吉日、方位除厄的祈禱、節分的儀式等。除了由緒與神明庇佑之外，若能進一步了解「為何是那一天」「為何是那個方位」，參拜會更有深度。",
           "橋本氏不讓陰陽道停留於書本知識，而是在祓禳與地相修正的現場實際運用的陰陽師。加入實踐者的觀點，無論對初次認識神社的人，或已多次參拜的人，都能帶來新的體會。",
-          "本站以6種語言介紹日本神社。邀請橋本氏擔任製作人後，我們期望在提供神社資訊的同時，也將其背後的日本曆法與方位觀念，淺顯易懂地傳達給國內外讀者。",
+          "本站以6種語言介紹日本神社。邀請橋本氏擔任督導後，我們期望在提供神社資訊的同時，也將其背後的日本曆法與方位觀念，淺顯易懂地傳達給國內外讀者。",
         ],
       },
     ],
@@ -175,13 +175,13 @@ const allText: Record<Lang, Text> = {
     published: '發布日期：2026年12月13日',
   },
   es: {
-    title: 'Producción del sitio: Kei Hashimoto, onmyoji',
-    description: "Kei Hashimoto, onmyoji, asume la producción de «Shrine The Pantheon». Conozca la labor de un onmyoji de hoy y lo que aporta a este sitio.",
-    label: 'Producción del sitio',
+    title: 'Supervisión del sitio: Kei Hashimoto, onmyoji',
+    description: "Kei Hashimoto, onmyoji, asume la supervisión de «Shrine The Pantheon». Conozca la labor de un onmyoji de hoy y lo que aporta a este sitio.",
+    label: 'Supervisión del sitio',
     name: 'Kei Hashimoto (橋本 慧)',
-    role: 'Onmyoji / Producción de «Shrine The Pantheon»',
+    role: 'Onmyoji / Supervisión de «Shrine The Pantheon»',
     intro: [
-      'Kei Hashimoto, onmyoji (especialista en Onmyodo, la vía japonesa del yin y el yang), asume la producción de «Shrine The Pantheon».',
+      'Kei Hashimoto, onmyoji (especialista en Onmyodo, la vía japonesa del yin y el yang), asume la supervisión de «Shrine The Pantheon».',
       "Han pasado 10 años desde que la persona que administra este sitio conoció a Hashimoto. En ese tiempo ha visto de cerca la sinceridad con la que atiende cada encargo y cómo sigue explorando el Onmyodo. «Para transmitir el encanto de los santuarios junto con la sabiduría japonesa que hay detrás, necesitamos su colaboración». De ese deseo nace este nombramiento.",
     ],
     sections: [
@@ -206,11 +206,11 @@ const allText: Record<Lang, Text> = {
         ],
       },
       {
-        h: "Qué aporta Hashimoto a la producción",
+        h: "Qué aporta Hashimoto a la supervisión",
         p: [
           "La visita a un santuario en Japón incluye muchas ideas que coinciden con el Onmyodo: elegir un día fasto del calendario, las plegarias contra las direcciones desfavorables o los ritos de Setsubun. Conocer no solo la historia y los favores de un santuario, sino también por qué ese día y por qué esa dirección, hace la visita mucho más rica.",
           "Hashimoto es onmyoji y no ha dejado el Onmyodo en el saber de los libros, sino que lo ha practicado sobre el terreno, en ritos de purificación y correcciones de terrenos. Esa mirada de quien lo practica puede ofrecer nuevas perspectivas tanto a quien descubre los santuarios como a quien los visita desde hace tiempo.",
-          "Este sitio presenta los santuarios de Japón en seis idiomas. Con Hashimoto en la producción, queremos acercar de forma clara a lectores de Japón y del extranjero tanto la información sobre los santuarios como las ideas japonesas del calendario y las direcciones que hay detrás.",
+          "Este sitio presenta los santuarios de Japón en seis idiomas. Con Hashimoto en la supervisión, queremos acercar de forma clara a lectores de Japón y del extranjero tanto la información sobre los santuarios como las ideas japonesas del calendario y las direcciones que hay detrás.",
         ],
       },
     ],
@@ -223,13 +223,13 @@ const allText: Record<Lang, Text> = {
     published: 'Publicado el 13 de diciembre de 2026',
   },
   fr: {
-    title: 'La production du site : Kei Hashimoto, onmyoji',
-    description: "Kei Hashimoto, onmyoji, prend en charge la production de « Shrine The Pantheon ». Découvrez le travail d’un onmyoji d’aujourd’hui et ce qu’il apporte à ce site.",
-    label: 'La production du site',
+    title: 'La supervision du site : Kei Hashimoto, onmyoji',
+    description: "Kei Hashimoto, onmyoji, prend en charge la supervision de « Shrine The Pantheon ». Découvrez le travail d’un onmyoji d’aujourd’hui et ce qu’il apporte à ce site.",
+    label: 'La supervision du site',
     name: 'Kei Hashimoto (橋本 慧)',
-    role: 'Onmyoji / Production de « Shrine The Pantheon »',
+    role: 'Onmyoji / Supervision de « Shrine The Pantheon »',
     intro: [
-      'Kei Hashimoto, onmyoji (spécialiste de l’Onmyodo, la voie japonaise du yin et du yang), prend en charge la production de « Shrine The Pantheon ».',
+      'Kei Hashimoto, onmyoji (spécialiste de l’Onmyodo, la voie japonaise du yin et du yang), prend en charge la supervision de « Shrine The Pantheon ».',
       "Voilà 10 ans que la personne qui administre ce site a rencontré Hashimoto. Elle a pu voir de près avec quelle sincérité chaque demande est traitée et comment se poursuit l’exploration de l’Onmyodo. « Pour faire connaître le charme des sanctuaires avec la sagesse japonaise qui les sous-tend, sa collaboration nous est nécessaire. » De ce souhait est née cette nomination.",
     ],
     sections: [
@@ -254,11 +254,11 @@ const allText: Record<Lang, Text> = {
         ],
       },
       {
-        h: "Ce qu’apporte Hashimoto à la production",
+        h: "Ce qu’apporte Hashimoto à la supervision",
         p: [
           "La visite d’un sanctuaire au Japon fait appel à de nombreuses idées qui rejoignent l’Onmyodo : choisir un jour faste du calendrier, prier pour écarter les directions néfastes, célébrer Setsubun. Connaître l’histoire et les bienfaits d’un sanctuaire, mais aussi pourquoi ce jour et pourquoi cette direction, rend la visite bien plus riche.",
           "Hashimoto est onmyoji et, loin de réduire l’Onmyodo à un savoir livresque, l’a mis en pratique sur le terrain, par des rites de purification et la correction de terrains. Ce regard de praticien peut offrir un éclairage nouveau à qui découvre les sanctuaires comme à qui les fréquente depuis longtemps.",
-          "Ce site présente les sanctuaires du Japon en six langues. Avec Hashimoto à la production, nous souhaitons transmettre clairement, au Japon comme à l’étranger, les informations sur les sanctuaires et les conceptions japonaises du calendrier et des directions qui les accompagnent.",
+          "Ce site présente les sanctuaires du Japon en six langues. Avec Hashimoto à la supervision, nous souhaitons transmettre clairement, au Japon comme à l’étranger, les informations sur les sanctuaires et les conceptions japonaises du calendrier et des directions qui les accompagnent.",
         ],
       },
     ],
@@ -271,14 +271,14 @@ const allText: Record<Lang, Text> = {
     published: 'Publié le 13 décembre 2026',
   },
   ko: {
-    title: '프로듀서 소개｜음양사 하시모토 케이',
-    description: "음양사 하시모토 케이(橋本慧) 씨가 「신사 The Pantheon」의 프로듀서로 취임했습니다. 현대 음양사의 활동과, 이 사이트를 프로듀스하는 의의를 소개합니다.",
-    label: '프로듀서 소개',
+    title: '슈퍼바이저 소개｜음양사 하시모토 케이',
+    description: "음양사 하시모토 케이(橋本慧) 씨가 「신사 The Pantheon」의 슈퍼바이저로 취임했습니다. 현대 음양사의 활동과, 이 사이트의 슈퍼바이저를 맡는 의의를 소개합니다.",
+    label: '슈퍼바이저 소개',
     name: '하시모토 케이 (橋本 慧)',
-    role: '음양사 / 「신사 The Pantheon」 프로듀서',
+    role: '음양사 / 「신사 The Pantheon」 슈퍼바이저',
     intro: [
-      '음양사 하시모토 케이 씨가 「신사 The Pantheon」의 프로듀서로 취임했습니다.',
-      "이 사이트의 관리인이 하시모토 씨를 만난 지 10년이 됩니다. 그동안 의뢰 하나하나에 진지하게 마주하고 음양도를 계속 탐구하는 모습을 가까이에서 지켜봐 왔습니다. 「신사의 매력을 그 안에 담긴 일본의 지혜와 함께 전하려면, 이 사람의 협력이 필요하다」. 그런 바람이 이번 프로듀서 취임으로 이어졌습니다.",
+      '음양사 하시모토 케이 씨가 「신사 The Pantheon」의 슈퍼바이저로 취임했습니다.',
+      "이 사이트의 관리인이 하시모토 씨를 만난 지 10년이 됩니다. 그동안 의뢰 하나하나에 진지하게 마주하고 음양도를 계속 탐구하는 모습을 가까이에서 지켜봐 왔습니다. 「신사의 매력을 그 안에 담긴 일본의 지혜와 함께 전하려면, 이 사람의 협력이 필요하다」. 그런 바람이 이번 슈퍼바이저 취임으로 이어졌습니다.",
     ],
     sections: [
       {
@@ -302,11 +302,11 @@ const allText: Record<Lang, Text> = {
         ],
       },
       {
-        h: "하시모토 씨가 프로듀스하는 의의",
+        h: "하시모토 씨가 슈퍼바이저를 맡는 의의",
         p: [
           "신사 참배에는 역법의 길일 고르기, 방위의 액을 막는 기도, 세쓰분 행사 등 음양도와 겹치는 생각이 많이 담겨 있습니다. 유래와 영험에 더해 「왜 그날인가」 「왜 그 방향인가」까지 알게 되면 참배는 한층 깊어집니다.",
           "하시모토 씨는 음양도를 책 속의 지식에 머물게 하지 않고, 액막이 의식과 지상 바로잡기라는 현장에서 실천해 온 음양사입니다. 실천해 온 사람의 시각이 더해지면, 신사를 처음 접하는 분에게도, 여러 번 참배해 온 분에게도 새로운 깨달음이 될 것입니다.",
-          "이 사이트는 일본의 신사를 6개 언어로 소개합니다. 하시모토 씨를 프로듀서로 맞아, 신사 정보와 함께 그 배경에 있는 일본의 역법과 방위에 대한 생각을 국내외 독자에게 알기 쉽게 전하고자 합니다.",
+          "이 사이트는 일본의 신사를 6개 언어로 소개합니다. 하시모토 씨를 슈퍼바이저로 맞아, 신사 정보와 함께 그 배경에 있는 일본의 역법과 방위에 대한 생각을 국내외 독자에게 알기 쉽게 전하고자 합니다.",
         ],
       },
     ],
