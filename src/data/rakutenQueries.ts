@@ -128,4 +128,6 @@ export const rakutenQueryOverrides: Record<string, string> = {
   "八ツ屋神明社 愛知県大府市": "大府 愛知", // 15件 yatsuya-shinmeisha
   "祐徳稲荷神社 佐賀県鹿島市": "佐賀県", // 28件 yutoku-inari-jinja
   "弓弦羽神社 兵庫県神戸市東灘区": "兵庫県 神戸市", // 29件 yuzuruha-jinja
+  "伊香保神社 群馬県渋川市": "伊香保温泉", // 82件 ikaho-jinja
+  "恋木神社 福岡県筑後市": "筑後 福岡", // 74件 koinoki-jinja
 };

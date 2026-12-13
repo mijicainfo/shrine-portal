@@ -44,6 +44,10 @@ export interface UpdateEntry {
 export const updates: UpdateEntry[] = [
   {
     date: '2026-12-13',
+    shrineSlugs: ['kabushima-jinja', 'ikaho-jinja', 'koinoki-jinja', 'egara-tenjinsha', 'karasawayama-jinja'],
+  },
+  {
+    date: '2026-12-13',
     category: 'other',
     note: {
       ja: '陰陽師・橋本慧氏のプロデューサー就任と紹介ページを公開しました',
@@ -88,9 +92,5 @@ export const updates: UpdateEntry[] = [
   {
     date: '2026-11-30',
     shrineSlugs: ['higashi-fushimi-inari-jinja', 'shinzan-jinja-oga', 'shitaya-jinja', 'hakusan-jinja-tokyo', 'jiyugaoka-kumano-jinja'],
-  },
-  {
-    date: '2026-11-27',
-    shrineSlugs: ['tamashiki-jinja', 'shakujii-hikawa-jinja', 'sanno-jinja-nagasaki', 'takayama-inari-jinja', 'aguchi-jinja'],
   },
 ];
