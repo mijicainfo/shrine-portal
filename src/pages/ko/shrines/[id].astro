@@ -16,6 +16,7 @@ import RelatedShrines from '../../../components/RelatedShrines.astro';
 import VisitPractical from '../../../components/VisitPractical.astro';
 import FeaturedInGuides from '../../../components/FeaturedInGuides.astro';
 import PrepSection from '../../../components/PrepSection.astro';
+import XFollow from '../../../components/XFollow.astro';
 import { Image, getImage } from 'astro:assets';
 import { render } from 'astro:content';
 import { buildShrineDescription, buildShrineStructuredData, buildFaqStructuredData } from '../../../lib/seo';
@@ -130,6 +131,8 @@ const faqStructuredData = data.faq.length > 0 ? buildFaqStructuredData(data.faq)
 
       </div>
 
+
+      <XFollow />
 
       <FeaturedInGuides shrineId={shrine.id} />
       <RelatedShrines shrines={relatedShrines} heading="관련 신사" />

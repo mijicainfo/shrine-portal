@@ -1,0 +1,29 @@
+---
+// 神社ページと特集記事の下に出す、当サイトの公式Xの案内（6言語）。
+// 神社ページには各神社の公式Xが出ることもあるので、当サイトのアカウントだと分かる書き方にする。
+import { siteMenu, type MenuLang } from '../data/siteMenu';
+
+const supportedLangs: MenuLang[] = ['en', 'zh', 'es', 'fr', 'ko'];
+const lang: MenuLang = supportedLangs.includes(Astro.currentLocale as MenuLang) ? (Astro.currentLocale as MenuLang) : 'ja';
+const { x } = siteMenu[lang];
+
+const text = {
+  ja: { title: '神社 The Pantheon の公式X', body: '新しく掲載した神社や特集記事をお知らせしています。' },
+  en: { title: 'Shrine The Pantheon on X', body: 'We post news about newly added shrines and articles.' },
+  zh: { title: '神社 The Pantheon 官方X', body: '在此發布新刊登的神社與精選文章消息。' },
+  es: { title: 'Shrine The Pantheon en X', body: 'Anunciamos los santuarios y artículos nuevos.' },
+  fr: { title: 'Shrine The Pantheon sur X', body: 'Nous y annonçons les nouveaux sanctuaires et articles.' },
+  ko: { title: '神社 The Pantheon 공식 X', body: '새로 올라온 신사와 특집 기사를 알려 드립니다.' },
+}[lang];
+---
+
+<aside class="mt-10 flex flex-col items-center gap-3 rounded-2xl border border-shrine-gold/30 bg-white p-5 text-center sm:flex-row sm:justify-between sm:text-left" data-link-block="x-follow">
+  <div>
+    <p class="font-serif-jp text-base font-bold text-shrine-ink">{text.title}</p>
+    <p class="mt-1 text-xs text-shrine-ink-soft">{text.body}</p>
+  </div>
+  <a href={x.href} target="_blank" rel="noopener noreferrer" class="inline-flex shrink-0 items-center gap-2 rounded-full bg-shrine-ink px-5 py-3 text-sm font-bold text-white no-underline transition hover:bg-shrine-vermillion">
+    <svg viewBox="0 0 24 24" class="h-4 w-4" fill="currentColor" aria-hidden="true"><path d="M18.3 3H21l-6.4 7.3L22 21h-6.1l-4.8-6.3L5.6 21H3l6.9-7.9L2 3h6.3l4.3 5.8L18.3 3zm-1 16h1.7L7.8 4.9H6l11.3 14.1z" /></svg>
+    {x.follow}
+  </a>
+</aside>
