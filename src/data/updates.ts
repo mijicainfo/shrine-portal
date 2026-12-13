@@ -43,16 +43,16 @@ export interface UpdateEntry {
 // translated line per locale (and an optional `href`).
 export const updates: UpdateEntry[] = [
   {
-    date: '2026-12-10',
+    date: '2026-12-13',
     category: 'other',
     note: {
-      ja: '名古屋の羊神社に、未年の授与品と正月三が日の歩行者専用の情報を追加しました',
-      en: 'Added Year of the Sheep charms and New Year pedestrian-only information for Hitsuji Shrine in Nagoya',
-      zh: '在名古屋羊神社頁面新增未年授與品與新年前三天行人專用的資訊',
-      es: 'Añadimos al santuario Hitsuji de Nagoya los amuletos del Año de la Oveja y el acceso peatonal de Año Nuevo',
-      fr: 'Ajout pour le sanctuaire Hitsuji de Nagoya des amulettes de l’année du Mouton et de la zone piétonne du Nouvel An',
-      ko: '나고야 히쓰지 신사에 미년 수여품과 정월 사흘 보행자 전용 정보를 추가했습니다',
-      href: '/shrines/hitsuji-jinja-nagoya/',
+      ja: '陰陽師・橋本慧氏のプロデューサー就任と紹介ページを公開しました',
+      en: 'New page introducing our producer, onmyoji Kei Hashimoto',
+      zh: '公開製作人介紹頁面：陰陽師橋本慧',
+      es: 'Nueva página: el onmyoji Kei Hashimoto, en la producción del sitio',
+      fr: 'Nouvelle page : Kei Hashimoto, onmyoji, à la production du site',
+      ko: '프로듀서로 취임한 음양사 하시모토 케이 씨의 소개 페이지를 공개했습니다',
+      href: '/producer/',
     },
   },
   {
