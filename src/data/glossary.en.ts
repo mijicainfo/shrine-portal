@@ -208,6 +208,14 @@ export const glossaryTermsEn: GlossaryTerm[] = [
       'The standard form of worship at most shrines: two deep bows, two claps, and one final bow. Some shrines follow a different form.',
   },
   {
+    term: 'Kito (Shrine Prayer Ceremony)',
+    icon: '📜',
+    reading: '祈祷 / kitō',
+    category: 'Visiting Etiquette',
+    description:
+      'A ceremony in which a Shinto priest conveys your wish to the kami, also called gokigan or shoden sanpai. You typically apply at the reception desk and pay a fee such as hatsuho-ryo, then enter the shrine building for a purification rite and the reading of a norito prayer, and offer a tamagushi branch. Prayers cover warding off misfortune, safe childbirth, Shichi-Go-San, traffic safety and more; fees and procedures differ by shrine.',
+  },
+  {
     term: 'Hatsuho-ryo',
     icon: '💴',
     reading: '初穂料 / hatsuho-ryō',

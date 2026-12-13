@@ -10,16 +10,11 @@ export const deityInsightsEn: Record<string, DeityInsight> = {
     category: 'Mythological deity (Imperial ancestress, sun goddess)',
     description:
       'Regarded as the supreme deity of Japanese mythology, Amaterasu Omikami is the goddess of the sun. She is known for her covenant with her brother Susanoo and for the "Heavenly Rock Cave" myth in which she hid herself away, and has long been revered as one of the most exalted deities as ancestress of the imperial family.',
-    chant: {
-      title: 'Tokoto no Kami no Ju (the Ten-Syllable Sacred Chant)',
-      text: 'Amaterasu Omikami',
-      note: 'Chanting the deity\'s name as ten syllables, a practice long passed down among Ise\'s Shinto priests.',
-    },
   },
   'izumo-taisha': {
     category: 'Mythological deity (Nation-builder, god of good relationships)',
     description:
-      'Okuninushi is said to have built up the land of Izumo. In Japanese mythology he is best known for rescuing the "White Hare of Inaba" after it was tormented by his brother gods, and for the "Transfer of the Land" myth in which he ceded the realm he ruled to Amaterasu Omikami. He is also venerated as a deity who governs the unseen world and the bonds between people.',
+      'Okuninushi is said to have carried out the building of the nation. In Japanese mythology he is best known for helping the injured "White Hare of Inaba", and for the "Transfer of the Land" myth in which he ceded the country he had built to Amaterasu Omikami. He is also venerated as a deity who governs the unseen world and the bonds between people.',
   },
   'meiji-jingu': {
     category: 'Imperial ancestor deity',
@@ -38,7 +33,7 @@ export const deityInsightsEn: Record<string, DeityInsight> = {
     chant: {
       title: 'Divine title',
       text: 'Tenman Daijizai Tenjin',
-      note: 'The divine title bestowed on Michizane, and the origin of the name "Tenmangu" used by shrines dedicated to him.',
+      note: 'The divine title bestowed on Michizane, who is widely revered as "Tenjin-sama."',
     },
   },
   itsukushima: {
@@ -66,19 +61,14 @@ export const deityInsightsEn: Record<string, DeityInsight> = {
     description:
       'Hachiman Okami is regarded as the divine spirit of the 15th emperor, Ojin. Revered as a god of martial success, he was especially venerated in the age of the samurai, and during the era of syncretic Shinto-Buddhist worship was also known as "Hachiman Daibosatsu."',
     chant: {
-      title: 'Divine title',
+      title: 'Words of prayer',
       text: 'Namu Hachiman Daibosatsu',
-      note: 'A chant that spread during the era of syncretic Shinto-Buddhist worship, said to have been invoked by many warriors, including Minamoto no Yoshitsune, before battle.',
+      note: '"Hachiman Daibosatsu" is a name by which Hachiman Okami was honored in the Buddhist tradition. In the "Fan Target" episode of The Tale of the Heike, Nasu no Yoichi prays "Namu Hachiman Daibosatsu" before loosing his arrow.',
     },
   },
   samuhara: {
-    category: 'Mythological deities (the three creator deities)',
+    category: 'Mythological deities (the three deities of creation)',
     description:
-      'In the Kojiki, these three deities are said to be the very first to appear at the dawn of creation. "Samuhara" serves as a collective sacred character for the three, long passed down as a ward against misfortune.',
-    chant: {
-      title: 'Sacred character',
-      text: 'Samuhara',
-      note: 'Believed to hold the power to ward off misfortune, this special character is said to have once been worn by soldiers heading off to war. The original character cannot be displayed on most computers or smartphones, so it is rendered here in katakana for convenience.',
-    },
+      'Amenominakanushi, Takamimusubi and Kamimusubi are the three deities said in the Kojiki to have appeared first, at the beginning of heaven and earth. Samuhara Shrine enshrines them together as "Samuhara Okami". "Samuhara" is a special character resembling kanji, long handed down as a talisman against misfortune; soldiers leaving for war also carried it as a charm.',
   },
 };

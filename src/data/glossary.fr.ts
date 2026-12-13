@@ -208,6 +208,14 @@ export const glossaryTermsFr: GlossaryTerm[] = [
       'La forme standard de culte dans la plupart des sanctuaires : deux révérences profondes, deux battements de mains, puis une dernière révérence. Certains sanctuaires suivent une forme différente.',
   },
   {
+    term: 'Kito (Cérémonie de prière)',
+    icon: '📜',
+    reading: '祈祷 / kitō',
+    category: 'Étiquette de Visite',
+    description:
+      'Cérémonie au cours de laquelle un prêtre shintô transmet votre souhait aux kami ; on l’appelle aussi gokigan ou shoden sanpai. En général, on en fait la demande à l’accueil en versant une offrande telle que le hatsuho-ryo, puis on entre dans le sanctuaire pour la purification et la lecture du norito, avant d’offrir un rameau tamagushi. On prie contre le mauvais sort, pour un accouchement sans encombre, pour Shichi-Go-San, la sécurité routière, etc. Le montant et les modalités varient selon le sanctuaire.',
+  },
+  {
     term: 'Hatsuho-ryo',
     icon: '💴',
     reading: '初穂料 / hatsuho-ryō',

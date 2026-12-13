@@ -10,16 +10,11 @@ export const deityInsightsEs: Record<string, DeityInsight> = {
     category: 'Deidad mitológica (ancestra imperial, diosa del sol)',
     description:
       'Considerada la deidad suprema de la mitología japonesa, Amaterasu Omikami es la diosa del sol. Es conocida por su pacto con su hermano Susanoo y por el mito de la "Cueva Celestial de Roca", en el que se ocultó del mundo, y ha sido venerada durante siglos como una de las deidades más excelsas, ancestra de la familia imperial.',
-    chant: {
-      title: 'Tokoto no Kami no Ju (el Canto Sagrado de Diez Sílabas)',
-      text: 'Amaterasu Omikami',
-      note: 'Recitar el nombre de la deidad en diez sílabas, una práctica transmitida durante generaciones entre los sacerdotes sintoístas de Ise.',
-    },
   },
   'izumo-taisha': {
     category: 'Deidad mitológica (constructor de la nación, dios de las buenas relaciones)',
     description:
-      'Se dice que Okuninushi construyó la tierra de Izumo. En la mitología japonesa es conocido sobre todo por rescatar a la "Liebre Blanca de Inaba" tras ser atormentada por sus hermanos dioses, y por el mito de la "Cesión de la Tierra", en el que entregó el reino que gobernaba a Amaterasu Omikami. También se le venera como deidad que rige el mundo invisible y los lazos entre las personas.',
+      'Se dice que Okuninushi llevó adelante la construcción del país. En la mitología japonesa es conocido sobre todo por socorrer a la "Liebre Blanca de Inaba", que estaba herida, y por el mito de la "Cesión de la Tierra", en el que entregó a Amaterasu Omikami el país que había construido. También se le venera como deidad que rige el mundo invisible y los lazos entre las personas.',
   },
   'meiji-jingu': {
     category: 'Deidad ancestral imperial',
@@ -38,7 +33,7 @@ export const deityInsightsEs: Record<string, DeityInsight> = {
     chant: {
       title: 'Título divino',
       text: 'Tenman Daijizai Tenjin',
-      note: 'El título divino otorgado a Michizane, origen del nombre "Tenmangu" que llevan los santuarios dedicados a él.',
+      note: 'El título divino otorgado a Michizane, ampliamente venerado como "Tenjin-sama".',
     },
   },
   itsukushima: {
@@ -66,19 +61,14 @@ export const deityInsightsEs: Record<string, DeityInsight> = {
     description:
       'Hachiman Okami es considerado el espíritu divino del 15.º emperador, Ojin. Venerado como dios del éxito militar, fue especialmente reverenciado en la era de los samuráis, y durante el período de sincretismo sintoísta-budista también se le conoció como "Hachiman Daibosatsu".',
     chant: {
-      title: 'Título divino',
+      title: 'Palabras de oración',
       text: 'Namu Hachiman Daibosatsu',
-      note: 'Un canto que se extendió durante el período de sincretismo sintoísta-budista, invocado según la tradición por numerosos guerreros, entre ellos Minamoto no Yoshitsune, antes de la batalla.',
+      note: '"Hachiman Daibosatsu" es el nombre con el que el budismo honraba a Hachiman Okami. En el episodio del "abanico como blanco" del Cantar de Heike, Nasu no Yoichi reza "Namu Hachiman Daibosatsu" antes de disparar su flecha.',
     },
   },
   samuhara: {
-    category: 'Deidades mitológicas (las tres deidades creadoras)',
+    category: 'Deidades mitológicas (las tres deidades de la creación)',
     description:
-      'Según el Kojiki, estas tres deidades fueron las primeras en aparecer en el amanecer de la creación. "Samuhara" funciona como un carácter sagrado colectivo para las tres, transmitido durante generaciones como protección contra la mala suerte.',
-    chant: {
-      title: 'Carácter sagrado',
-      text: 'Samuhara',
-      note: 'Se cree que posee el poder de ahuyentar la mala suerte; este carácter especial habría sido llevado por los soldados que partían a la guerra. El carácter original no puede mostrarse en la mayoría de los ordenadores o teléfonos, por lo que aquí se representa en katakana por comodidad.',
-    },
+      'Amenominakanushi, Takamimusubi y Kamimusubi son las tres deidades que, según el Kojiki, aparecieron primero, en el origen del cielo y la tierra. El santuario Samuhara las venera juntas como "Samuhara Okami". "Samuhara" es un carácter especial parecido a un kanji, transmitido desde antiguo como talismán contra las desgracias; los soldados que partían a la guerra también lo llevaban como amuleto.',
   },
 };

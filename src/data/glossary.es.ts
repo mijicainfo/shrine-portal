@@ -208,6 +208,14 @@ export const glossaryTermsEs: GlossaryTerm[] = [
       'La forma habitual de orar en la mayoría de los santuarios: dos reverencias profundas, dos palmadas y una última reverencia. Algunos santuarios siguen una forma distinta.',
   },
   {
+    term: 'Kito (Ceremonia de oración)',
+    icon: '📜',
+    reading: '祈祷 / kitō',
+    category: 'Etiqueta de Visita',
+    description:
+      'Ceremonia en la que un sacerdote sintoísta transmite tu deseo a los kami; también se llama gokigan o shoden sanpai. Por lo general se solicita en la recepción y se entrega una ofrenda como el hatsuho-ryo; después se entra al santuario para la purificación y la lectura del norito, y se ofrece una rama tamagushi. Hay oraciones contra la mala suerte, por un parto seguro, Shichi-Go-San, seguridad vial y más; el importe y el procedimiento varían según el santuario.',
+  },
+  {
     term: 'Hatsuho-ryo',
     icon: '💴',
     reading: '初穂料 / hatsuho-ryō',
