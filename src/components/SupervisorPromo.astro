@@ -1,0 +1,80 @@
+---
+// トップページ用のスーパーバイザー就任の案内。各言語の src/pages/**/index.astro から使う。
+type Lang = 'ja' | 'en' | 'zh' | 'es' | 'fr' | 'ko';
+const supportedLangs: Lang[] = ['en', 'zh', 'es', 'fr', 'ko'];
+const lang: Lang = supportedLangs.includes(Astro.currentLocale as Lang) ? (Astro.currentLocale as Lang) : 'ja';
+const base = lang === 'ja' ? '' : `/${lang}`;
+
+const text: Record<Lang, { badge: string; title: string; body: string; cta: string; alt: string }> = {
+  ja: {
+    badge: 'スーパーバイザー就任',
+    title: '陰陽師・橋本慧氏がスーパーバイザーに就任しました',
+    body: '暦の吉日や方位など、参拝の背景にある日本の知恵とともに、神社の魅力をお届けすることを目指します。',
+    cta: '紹介ページを見る',
+    alt: '森の道に装束姿で立つ橋本慧氏',
+  },
+  en: {
+    badge: 'Our Supervisor',
+    title: 'Kei Hashimoto, onmyoji, is now our supervisor',
+    body: 'We aim to present shrines together with the Japanese wisdom behind a visit, such as auspicious days and directions.',
+    cta: 'Meet our supervisor',
+    alt: 'Kei Hashimoto in traditional robes, standing on a forest path',
+  },
+  zh: {
+    badge: '督導就任',
+    title: '陰陽師橋本慧就任本站督導',
+    body: '我們期望連同吉日、方位等參拜背後的日本智慧，一起傳達神社的魅力。',
+    cta: '查看介紹頁面',
+    alt: '身著裝束、站在林間道路上的橋本慧',
+  },
+  es: {
+    badge: 'Supervisión del sitio',
+    title: 'El onmyoji Kei Hashimoto asume la supervisión',
+    body: 'Queremos presentar los santuarios junto con el saber japonés que hay detrás de la visita, como los días fastos y las direcciones.',
+    cta: 'Conocer más',
+    alt: 'Kei Hashimoto con vestiduras tradicionales en un camino del bosque',
+  },
+  fr: {
+    badge: 'La supervision du site',
+    title: 'Kei Hashimoto, onmyoji, prend en charge la supervision',
+    body: 'Nous souhaitons présenter les sanctuaires avec la sagesse japonaise qui accompagne la visite : jours fastes, directions.',
+    cta: 'En savoir plus',
+    alt: 'Kei Hashimoto en habit traditionnel sur un chemin forestier',
+  },
+  ko: {
+    badge: '슈퍼바이저 취임',
+    title: '음양사 하시모토 케이 씨가 슈퍼바이저로 취임했습니다',
+    body: '길일과 방위 등 참배의 배경에 있는 일본의 지혜와 함께 신사의 매력을 전하고자 합니다.',
+    cta: '소개 페이지 보기',
+    alt: '장속을 입고 숲길에 서 있는 하시모토 케이 씨',
+  },
+};
+const t = text[lang];
+---
+
+<section class="mx-auto max-w-6xl px-4 pt-8 sm:px-6" aria-labelledby="supervisor-promo-title" data-link-block="supervisor-promo">
+  <a
+    href={`${base}/supervisor/`}
+    class="group flex flex-col items-center gap-4 rounded-3xl bg-shrine-indigo-dark p-5 text-center text-shrine-paper shadow-md transition hover:-translate-y-0.5 hover:shadow-xl sm:flex-row sm:gap-6 sm:text-left"
+  >
+    <span class="block h-28 w-28 shrink-0 overflow-hidden rounded-full border-2 border-shrine-gold sm:h-32 sm:w-32">
+      <img
+        src="/images/supervisor/hashimoto-kei.jpg"
+        alt={t.alt}
+        width="1200"
+        height="630"
+        loading="lazy"
+        class="h-full w-full origin-[49%_72%] scale-[1.7] object-cover"
+      />
+    </span>
+    <span class="block flex-1">
+      <span class="inline-block rounded-full bg-shrine-gold px-3 py-0.5 text-[11px] font-bold text-shrine-indigo-dark">{t.badge}</span>
+      <span id="supervisor-promo-title" class="mt-2 block font-serif-jp text-xl font-bold sm:text-2xl">{t.title}</span>
+      <span class="mt-1 block text-sm leading-relaxed text-shrine-paper/80">{t.body}</span>
+    </span>
+    <span class="inline-flex shrink-0 items-center justify-center gap-2 rounded-full bg-white px-5 py-2.5 text-sm font-bold text-shrine-indigo-dark">
+      {t.cta}
+      <span aria-hidden="true" class="transition group-hover:translate-x-1">→</span>
+    </span>
+  </a>
+</section>
