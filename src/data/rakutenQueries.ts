@@ -130,4 +130,6 @@ export const rakutenQueryOverrides: Record<string, string> = {
   "弓弦羽神社 兵庫県神戸市東灘区": "兵庫県 神戸市", // 29件 yuzuruha-jinja
   "伊香保神社 群馬県渋川市": "伊香保温泉", // 82件 ikaho-jinja
   "恋木神社 福岡県筑後市": "筑後 福岡", // 74件 koinoki-jinja
+  '一言主神社 茨城県常総市': '茨城県 常総市', // 8件 → 10件
+  '千代保稲荷神社 岐阜県海津市': '大垣 岐阜', // 3件 → 50件（隣の大垣市周辺）
 };
