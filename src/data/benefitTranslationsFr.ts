@@ -9,6 +9,7 @@ export const benefitTranslationsFr: Record<string, string> = {
   天気祈願: 'Prière pour le beau temps',
   厄除開運: 'Protection contre le Malheur et Bonne Fortune',
   縁結び: 'Bonnes Relations',
+  縁切り: 'Rompre les Mauvais Liens',
   縁起: 'Bon Présage',
   家内安全: 'Sécurité du Foyer',
   商売繁盛: 'Prospérité des Affaires',

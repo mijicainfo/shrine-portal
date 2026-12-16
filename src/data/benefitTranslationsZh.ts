@@ -9,6 +9,7 @@ export const benefitTranslationsZh: Record<string, string> = {
   天気祈願: '祈求好天氣',
   厄除開運: '消災解厄開運',
   縁結び: '締結良緣',
+  縁切り: '斬斷惡緣',
   縁起: '吉祥如意',
   家内安全: '闔家平安',
   商売繁盛: '生意興隆',

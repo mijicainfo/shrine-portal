@@ -9,6 +9,7 @@ export const benefitTranslations: Record<string, string> = {
   天気祈願: 'Prayers for Good Weather',
   諸願成就: 'Fulfillment of Wishes',
   縁結び: 'Good Relationships',
+  縁切り: 'Cutting Bad Ties',
   家内安全: 'Household Safety',
   商売繁盛: 'Business Prosperity',
   必勝祈願: 'Victory in Competition',

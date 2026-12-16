@@ -9,6 +9,7 @@ export const benefitTranslationsKo: Record<string, string> = {
   天気祈願: '날씨 기원',
   厄除開運: '액막이·개운',
   縁結び: '인연 맺기',
+  縁切り: '악연 끊기',
   縁起: '길운',
   家内安全: '가내 안전',
   商売繁盛: '사업 번창',

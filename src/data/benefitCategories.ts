@@ -72,7 +72,7 @@ export const benefitCategories: BenefitCategory[] = [
   {
     id: 'yakuyoke',
     label: { ja: '厄除け・方除け', en: 'Warding off Misfortune', zh: '消災解厄', es: 'Protección contra la mala suerte', fr: 'Protection contre le malheur', ko: '액막이·방위 액막이' },
-    aliases: ['厄除け', '厄除開運', '厄除け・厄払い', '開運厄除', '厄除け・浄化', '方除け', '八方除け'],
+    aliases: ['厄除け', '厄除開運', '厄除け・厄払い', '開運厄除', '厄除け・浄化', '方除け', '八方除け', '縁切り'],
     landing: {
       heading: '厄除け・方除けの神社',
       intro: [

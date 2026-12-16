@@ -8,6 +8,7 @@ export const benefitTranslationsEs: Record<string, string> = {
   開運: 'Buena Fortuna',
   天気祈願: 'Oración por el Buen Tiempo',
   縁結び: 'Buenas Relaciones',
+  縁切り: 'Cortar Malos Vínculos',
   家内安全: 'Seguridad del Hogar',
   商売繁盛: 'Prosperidad en los Negocios',
   必勝祈願: 'Victoria en la Competencia',
