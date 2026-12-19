@@ -77,6 +77,8 @@ A la derecha del salón de culto se encuentran los santuarios Suitengu y Kotohir
 
 Los edificios actuales del santuario se terminaron en septiembre de 1957, después de que los anteriores ardieran durante la guerra en junio de 1945.
 
+El santuario aparece como uno de los escenarios del episodio 1 del drama de Nippon TV «Getsuyakouro» (según la sinopsis del sitio web oficial del programa).
+
 ## Consejos para la Visita
 
 El recinto abre de 6:00 a 24:00 y la oficina del santuario de 9:00 a 18:00. Al entrar por la puerta sur, el salón de culto queda de frente. Las oraciones rituales se pueden consultar y reservar en la oficina o por teléfono, entre otros medios, con recepción de 9:00 a 17:00. Como se esperan aglomeraciones para las oraciones de Año Nuevo, el santuario atiende las consultas sobre ellas por teléfono.

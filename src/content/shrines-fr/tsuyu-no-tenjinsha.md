@@ -77,6 +77,8 @@ Le puits « Shinsen Tsuyu no Ido », que l'on dit également à l'origine du nom
 
 Les bâtiments actuels du sanctuaire ont été construits en septembre 1957, après que les précédents eurent brûlé pendant la guerre en juin 1945.
 
+Le sanctuaire apparaît comme l’un des décors de l’épisode 1 du drame de Nippon TV « Getsuyakouro » (d’après le synopsis du site officiel de l’émission).
+
 ## Conseils de Visite
 
 L'enceinte est ouverte de 6h00 à minuit et le bureau du sanctuaire de 9h00 à 18h00. En entrant par la porte sud, on fait face au hall de prière. Les prières rituelles peuvent être demandées et réservées au bureau, ou par téléphone et d'autres moyens ; elles sont reçues de 9h00 à 17h00. En raison de l'affluence attendue pour les prières du Nouvel An, le sanctuaire renseigne à leur sujet par téléphone.

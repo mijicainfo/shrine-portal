@@ -77,6 +77,8 @@ To the right of the worship hall are the Suitengu and Kotohiragu shrines, presen
 
 The present shrine buildings were completed in September 1957, after the previous ones burned down in the war in June 1945.
 
+Tsuyu-no-Tenjinsha appears as a setting in episode 1 of the Nippon TV drama "Getsuyakouro" (according to the synopsis on the program’s official website).
+
 ## Visiting Tips
 
 The grounds are open 6:00 AM–midnight and the shrine office 9:00 AM–6:00 PM. Entering through the south gate, you face the worship hall. Prayer services can be discussed and booked at the office or by phone and other means, with reception from 9:00 AM to 5:00 PM. Because crowds are expected for New Year prayer services, the shrine handles inquiries about them by phone.
