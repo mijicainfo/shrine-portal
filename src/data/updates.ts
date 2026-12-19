@@ -44,6 +44,10 @@ export interface UpdateEntry {
 export const updates: UpdateEntry[] = [
   {
     date: '2026-12-20',
+    shrineSlugs: ['yamauchi-jinja-kochi', 'iyataka-jinja', 'onominato-jinja', 'aoshi-jinja-nagaoka', 'isagawa-jinja', 'itakiso-jinja', 'shinagawa-jinja', 'awa-jinja', 'bizen-no-kuni-sojagu', 'oyamato-jinja'],
+  },
+  {
+    date: '2026-12-20',
     shrineSlugs: ['obihiro-jinja', 'heisenji-hakusan-jinja', 'ako-oishi-jinja', 'chiriku-hachimangu', 'mononobe-jinja-oda', 'asakakunitsuko-jinja', 'oimata-kubo-hachiman-jinja', 'shitori-jinja-tottori', 'kandani-jinja', 'omi-jinja-hyuga'],
   },
   {
