@@ -43,6 +43,10 @@ export interface UpdateEntry {
 // translated line per locale (and an optional `href`).
 export const updates: UpdateEntry[] = [
   {
+    date: '2026-12-20',
+    shrineSlugs: ['obihiro-jinja', 'heisenji-hakusan-jinja', 'ako-oishi-jinja', 'chiriku-hachimangu', 'mononobe-jinja-oda', 'asakakunitsuko-jinja', 'oimata-kubo-hachiman-jinja', 'shitori-jinja-tottori', 'kandani-jinja', 'omi-jinja-hyuga'],
+  },
+  {
     date: '2026-12-16',
     shrineSlugs: ['sakisaki-jinja', 'namba-yasaka-jinja', 'yasui-konpiragu', 'fukutoku-jinja', 'washio-atago-jinja'],
   },
