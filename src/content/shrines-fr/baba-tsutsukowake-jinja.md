@@ -13,10 +13,6 @@ founded: "On dit qu'il trouve son origine dans la consécration par Yamato Taker
 hours: "Les horaires de visite ne figurent ni sur la page touristique de la ville ni sur la page de présentation de la préfecture"
 access: "Environ 17 min à pied (environ 1,1 km) ou environ 4 min en taxi depuis la gare d'Iwaki-Tanagura, sur la ligne JR Suigun (page touristique de la ville) ; en voiture, environ 40 min depuis l'échangeur de Shirakawa ou de Yabuki, sur l'autoroute du Tohoku"
 parking: "Le sanctuaire ne dispose pas de parking. Les visiteurs sont orientés vers le parking situé au nord de l'hôtel de ville de Tanagura (environ 6 min à pied)"
-goshuin:
-  available: true
-  hours: "Les horaires de réception ne figurent pas sur la page touristique de la ville. D'après le témoignage d'un visiteur, une feuille préparée à l'avance a été reçue à la maison du prêtre en chef, à droite juste avant les marches de pierre (visite de novembre 2020)"
-  fee: "¥500 selon un site de guide des sanctuaires"
 themeColor: "gold"
 featured: false
 order: 501
@@ -41,7 +37,7 @@ faq:
   - question: "Quels sont les horaires de visite ?"
     answer: "Les horaires de visite ne figurent ni sur la page touristique de la ville ni sur la page de présentation de la préfecture de Fukushima. Si vous souhaitez un goshuin ou une prière rituelle, le plus sûr est de vérifier à l'avance auprès du sanctuaire (tél. 0247-33-7219)."
   - question: "Peut-on obtenir un goshuin ?"
-    answer: "Selon des témoignages de visiteurs, on peut en recevoir un à la maison du prêtre en chef, à droite juste avant les marches de pierre qui montent vers l'enceinte (une feuille préparée à l'avance lors d'une visite de novembre 2020). Un site de guide des sanctuaires indique une offrande de ¥500. Les horaires de réception ne figurent pas sur la page touristique de la ville ; si vous voulez être sûr d'en recevoir un, vérifiez donc par téléphone (0247-33-7219)."
+    answer: "Des témoignages de visiteurs font état de goshuin reçus ici. Vérifiez à l'avance auprès du sanctuaire (tél. 0247-33-7219) s'il est proposé, à quel endroit et pour quel montant."
   - question: "Comment s'y rendre, et y a-t-il un parking ?"
     answer: "La page touristique de la ville indique environ 17 minutes à pied (environ 1,1 km), ou environ 4 minutes en taxi, depuis la gare d'Iwaki-Tanagura (ligne JR Suigun / JR Bus Kanto). En voiture, comptez environ 40 minutes depuis l'échangeur de Shirakawa ou de Yabuki, sur l'autoroute du Tohoku. Le sanctuaire ne dispose pas de parking ; les visiteurs sont orientés vers celui situé au nord de l'hôtel de ville de Tanagura (environ 6 minutes à pied)."
   - question: "Est-ce un sanctuaire différent de Yatsuki Tsutsukowake Shrine ?"
@@ -74,7 +70,7 @@ Parmi les trésors du sanctuaire figurent deux sabres tachi de type nagafukurin 
 
 Le bourg qualifie Ajisukitakahikone no Mikoto de « dieu de l'agriculture des régions du Kanto et d'Ou », une divinité tout indiquée pour prier en vue d'une récolte abondante.
 
-Les horaires de visite ne figurent pas sur la page touristique de la ville. Selon des témoignages de visiteurs, on peut recevoir un goshuin à la maison du prêtre en chef, à droite juste avant les marches de pierre. Au cas où personne ne serait là, vérifiez à l'avance par téléphone (0247-33-7219) si vous voulez être sûr d'en recevoir un.
+Les horaires de visite ne figurent pas sur la page touristique de la ville. Des visiteurs témoignent avoir reçu un goshuin, mais vérifiez à l'avance par téléphone (0247-33-7219) s'il est proposé.
 
 Le sanctuaire est à environ 17 minutes à pied de la gare d'Iwaki-Tanagura, sur la ligne JR Suigun. Il n'a pas de parking : les automobilistes doivent utiliser celui situé au nord de l'hôtel de ville de Tanagura, puis marcher environ 6 minutes. L'allée comporte des marches de pierre ; des chaussures confortables sont donc conseillées.
 

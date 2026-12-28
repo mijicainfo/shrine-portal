@@ -15,10 +15,6 @@ founded: "Se desconoce el año de fundación. La Jinjacho (asociación de santua
 hours: "La página de la Jinjacho de Hyogo y las páginas de turismo de la ciudad de Asago no indican un horario de visita"
 access: "Unos 10 min en taxi desde la estación Yanase (línea principal San'in de JR; no hay taxis esperando en la estación, así que llame antes) o unos 20 min en taxi desde la estación Wadayama (según la Jinjacho de Hyogo); en coche, unos 5–10 min desde el enlace de Santo de la autopista Kita-Kinki Toyooka (las guías difieren)"
 parking: "Disponible. La Jinjacho de Hyogo y el portal de la ciudad indican 60 plazas, mientras que la asociación de turismo de Asago indica 45 plazas gratuitas (las fuentes difieren, también sobre la tarifa)"
-goshuin:
-  available: true
-  hours: "La página de la Jinjacho de Hyogo y las páginas de turismo de la ciudad de Asago no indican un horario de atención. Algunas publicaciones de visitantes señalan que a veces no hay nadie en la oficina del santuario"
-  fee: "La página de la Jinjacho de Hyogo y las páginas de turismo de la ciudad de Asago no indican el importe de la ofrenda"
 themeColor: "gold"
 featured: false
 order: 509

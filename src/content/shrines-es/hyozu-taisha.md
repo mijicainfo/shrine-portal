@@ -14,10 +14,6 @@ founded: "Según la tradición del santuario, la deidad Hyozu venerada en Anashi
 hours: "Para la visita al jardín, la Asociación de Turismo y Productos de la ciudad de Yasu indica de 9:00 a 17:00 y el sitio de información turística de Shiga y el lago Biwa de 9:00 a 16:00 (las indicaciones difieren). Una de las indicaciones señala además que el jardín solo abre en determinados períodos"
 access: "Unos 13 min en autobús desde la estación Yasu (línea Biwako de JR) hasta «Hyozu Taisha-mae» y luego unos 5 min a pie; en coche, unos 25–30 min desde los enlaces de Ritto o Ryuo de la autopista Meishin"
 parking: "Gratuito; 40 plazas para turismos y 5 para vehículos grandes (según la Asociación de Turismo y Productos de la ciudad de Yasu y otras fuentes)"
-goshuin:
-  available: true
-  hours: "El sitio de publicaciones de visitantes Hotokami indica que el mostrador de amuletos atiende de 9:00 a 17:00 (consulte en la oficina del santuario)"
-  fee: "Una publicación de un visitante de noviembre de 2024 menciona una ofrenda de 300 yenes (consulte en la oficina del santuario)"
 themeColor: "gold"
 featured: false
 order: 508
@@ -42,7 +38,7 @@ faq:
   - question: "¿Cuál es el horario de visita del jardín y cuánto cuesta la entrada?"
     answer: "Según la Asociación de Turismo y Productos de la ciudad de Yasu, la entrada cuesta 200 yenes para adultos y 100 yenes para estudiantes de bachillerato y universidad, y es gratuita para alumnos de secundaria básica y menores. La asociación indica un horario de 9:00 a 17:00, mientras que el sitio de información turística de Shiga y el lago Biwa indica de 9:00 a 16:00, así que lo más seguro es prever la entrada antes de las 16:00. Una de las indicaciones señala además que el jardín solo abre en determinados períodos, por lo que conviene consultar antes en la oficina del santuario (077-589-2072)."
   - question: "¿Puedo conseguir un goshuin en Hyozu Taisha?"
-    answer: "El sitio de publicaciones de visitantes Hotokami recoge goshuin recibidos en Hyozu Taisha, y una publicación de noviembre de 2024 menciona una ofrenda de 300 yenes. Pregunte en la oficina del santuario (077-589-2072) si se ofrecen goshuin y en qué horario."
+    answer: "Algunas publicaciones de visitantes recogen goshuin recibidos en Hyozu Taisha. Pregunte en la oficina del santuario (077-589-2072) si se ofrecen, el importe y el horario."
   - question: "¿Cómo se llega y hay aparcamiento?"
     answer: "Tome el autobús durante unos 13 minutos desde la estación Yasu de la línea Biwako de JR hasta «Hyozu Taisha-mae» y camine unos 5 minutos. En coche, son unos 25–30 minutos desde los enlaces de Ritto o Ryuo de la autopista Meishin. El aparcamiento es gratuito, con 40 plazas para turismos y 5 para vehículos grandes."
   - question: "¿Por qué bendiciones se conoce a Hyozu Taisha?"
@@ -75,7 +71,7 @@ Hyozu Taisha y el rito Yagasaki forman parte además del relato de Patrimonio de
 
 La entrada al jardín cuesta 200 yenes para adultos y 100 yenes para estudiantes de bachillerato y universidad, y es gratuita para alumnos de secundaria básica y menores (Asociación de Turismo y Productos de la ciudad de Yasu). Las indicaciones difieren sobre si la visita termina a las 16:00 o a las 17:00, y una señala que el jardín solo abre en determinados períodos, así que, si el jardín es su principal objetivo, consulte en la oficina del santuario (077-589-2072) antes de ir. Reserve tiempo de sobra para pasear y contemplar el musgo y el estanque.
 
-Hay publicaciones de visitantes que dan cuenta de goshuin recibidos aquí. Para las últimas noticias del santuario, también puede orientarse con la <a href="https://www.facebook.com/hyouzu/" target="_blank" rel="noopener noreferrer">página de Facebook de Hyozu Taisha</a>, que la asociación de turismo indica como el sitio web del santuario.
+Hay publicaciones de visitantes que dan cuenta de goshuin recibidos aquí, pero confirme antes en la oficina del santuario si se ofrecen. Para las últimas noticias del santuario, también puede orientarse con la <a href="https://www.facebook.com/hyouzu/" target="_blank" rel="noopener noreferrer">página de Facebook de Hyozu Taisha</a>, que la asociación de turismo indica como el sitio web del santuario.
 
 En transporte público, tome un autobús desde la estación Yasu de JR hasta «Hyozu Taisha-mae» y camine unos 5 minutos. Quienes vayan en coche pueden usar el aparcamiento gratuito (40 plazas para turismos y 5 para vehículos grandes).
 

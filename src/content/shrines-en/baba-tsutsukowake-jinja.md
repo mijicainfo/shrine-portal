@@ -13,10 +13,6 @@ founded: "Said to have begun when Yamato Takeru enshrined a halberd on Mount Tat
 hours: "Visiting hours are not listed on the town's tourism page or the prefecture's introduction page"
 access: "About 17 min on foot (about 1.1 km) or about 4 min by taxi from Iwaki-Tanagura Station on the JR Suigun Line (town tourism page); by car, about 40 min from the Shirakawa IC or Yabuki IC on the Tohoku Expressway"
 parking: "The shrine has no parking lot. Visitors are directed to the parking lot on the north side of Tanagura Town Hall (about 6 min on foot)"
-goshuin:
-  available: true
-  hours: "Reception hours are not listed on the town's tourism page. In one visitor post, a pre-written sheet was received at the chief priest's house, to the right just before the stone steps (visit in November 2020)"
-  fee: "¥500 according to a shrine-visit guide site"
 themeColor: "gold"
 featured: false
 order: 501
@@ -41,7 +37,7 @@ faq:
   - question: "What are the visiting hours?"
     answer: "Visiting hours are not listed on the town's tourism page or the Fukushima Prefecture introduction page. If you would like a goshuin or a prayer service, it is safest to check with the shrine in advance (phone 0247-33-7219)."
   - question: "Can I get a goshuin?"
-    answer: "According to visitor posts, you can receive one at the chief priest's house, to the right just before the stone steps up to the grounds (a pre-written sheet on a November 2020 visit). One shrine-visit guide site gives the offering as ¥500. Reception hours are not listed on the town's tourism page, so if you want to be sure of receiving one, check by phone (0247-33-7219)."
+    answer: "Some visitor posts report receiving a goshuin here. Check with the shrine in advance (phone 0247-33-7219) whether it is offered, where, and for how much."
   - question: "How do I get there, and is there parking?"
     answer: "The town's tourism page gives about 17 minutes on foot (about 1.1 km), or about 4 minutes by taxi, from Iwaki-Tanagura Station (JR Suigun Line / JR Bus Kanto). By car it is about 40 minutes from the Shirakawa IC or Yabuki IC on the Tohoku Expressway. The shrine has no parking lot; visitors are directed to the lot on the north side of Tanagura Town Hall (about 6 minutes on foot)."
   - question: "Is it different from Yatsuki Tsutsukowake Shrine?"
@@ -74,7 +70,7 @@ The shrine treasures include two nagafukurin tachi swords and the remains of a s
 
 The town describes Ajisukitakahikone no Mikoto as "the agricultural deity of the Kanto and Ou regions," a fitting deity to pray to for a bountiful harvest.
 
-Visiting hours are not listed on the town's tourism page. According to visitor posts, you can receive a goshuin at the chief priest's house, to the right just before the stone steps. In case no one is home, check by phone in advance (0247-33-7219) if you want to be sure of receiving one.
+Visiting hours are not listed on the town's tourism page. Some visitor posts report receiving a goshuin, but check by phone in advance (0247-33-7219) whether one is offered.
 
 The shrine is about a 17-minute walk from Iwaki-Tanagura Station on the JR Suigun Line. It has no parking lot, so drivers should use the lot on the north side of Tanagura Town Hall and walk about 6 minutes from there. The approach has stone steps, so comfortable shoes are a good idea.
 

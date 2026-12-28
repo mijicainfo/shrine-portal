@@ -14,10 +14,6 @@ founded: "According to shrine tradition, the Hyozu deity worshipped at Anashi in
 hours: "Garden viewing is listed as 9:00 AM–5:00 PM by the Yasu City Tourism and Products Association and 9:00 AM–4:00 PM by the Shiga–Biwako tourism information site (the listings differ). One listing also says the garden is open only during certain periods"
 access: "About 13 min by bus from Yasu Station (JR Biwako Line) to \"Hyozu Taisha-mae,\" then about 5 min on foot; by car, about 25–30 min from the Ritto or Ryuo interchange on the Meishin Expressway"
 parking: "Free; 40 spaces for cars and 5 for large vehicles (as listed by the Yasu City Tourism and Products Association and others)"
-goshuin:
-  available: true
-  hours: "The visitor-post site Hotokami lists the amulet office as 9:00 AM–5:00 PM (please ask at the shrine office)"
-  fee: "A visitor's post from November 2024 reports an offering of ¥300 (please ask at the shrine office)"
 themeColor: "gold"
 featured: false
 order: 508
@@ -42,7 +38,7 @@ faq:
   - question: "What are the garden's viewing hours and admission fee?"
     answer: "According to the Yasu City Tourism and Products Association, admission is ¥200 for adults, ¥100 for high school and university students, and free for junior high school students and younger. The association lists the hours as 9:00 AM–5:00 PM while the Shiga–Biwako tourism information site lists 9:00 AM–4:00 PM, so it is safest to plan on entering by 4:00 PM. One listing also says the garden is open only during certain periods, so check with the shrine office (077-589-2072) beforehand."
   - question: "Can I get a goshuin at Hyozu Taisha?"
-    answer: "The visitor-post site Hotokami has records of goshuin received at Hyozu Taisha, and a post from November 2024 reports an offering of ¥300. Ask the shrine office (077-589-2072) whether and when goshuin are offered."
+    answer: "Some visitor posts record goshuin received at Hyozu Taisha. Ask the shrine office (077-589-2072) whether they are offered, the offering and the hours."
   - question: "How do I get there, and is there parking?"
     answer: "Take a bus for about 13 minutes from Yasu Station on the JR Biwako Line to \"Hyozu Taisha-mae,\" then walk about 5 minutes. By car it is about 25–30 minutes from the Ritto or Ryuo interchange on the Meishin Expressway. Parking is free, with 40 spaces for cars and 5 for large vehicles."
   - question: "What blessings is Hyozu Taisha known for?"
@@ -75,7 +71,7 @@ Hyozu Taisha and the Yagasaki rite are also a component of the Japan Heritage st
 
 Garden admission is ¥200 for adults, ¥100 for high school and university students, and free for junior high school students and younger (Yasu City Tourism and Products Association). Listings differ on whether viewing ends at 4:00 PM or 5:00 PM, and one says the garden is open only during certain periods, so if the garden is your main goal, check with the shrine office (077-589-2072) before you go. Allow plenty of time to stroll and take in the moss and the pond.
 
-Visitor posts record that goshuin have been received here. For the latest news from the shrine, the <a href="https://www.facebook.com/hyouzu/" target="_blank" rel="noopener noreferrer">Hyozu Taisha Facebook page</a>, which the tourism association lists as the shrine's website, is also a useful lead.
+Visitor posts record that goshuin have been received here, but check with the shrine office beforehand whether they are offered. For the latest news from the shrine, the <a href="https://www.facebook.com/hyouzu/" target="_blank" rel="noopener noreferrer">Hyozu Taisha Facebook page</a>, which the tourism association lists as the shrine's website, is also a useful lead.
 
 By public transport, take a bus from JR Yasu Station to "Hyozu Taisha-mae" and walk about 5 minutes. Drivers can use the free parking lot (40 spaces for cars and 5 for large vehicles).
 

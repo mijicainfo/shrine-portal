@@ -15,10 +15,6 @@ founded: "The founding year is unknown. The Hyogo Prefecture Jinjacho (shrine as
 hours: "Visiting hours are not stated on the Hyogo Jinjacho page or the Asago City tourism pages"
 access: "About 10 min by taxi from Yanase Station (JR San'in Main Line; no taxis wait at the station, so phone ahead) or about 20 min by taxi from Wadayama Station (per the Hyogo Jinjacho); by car, about 5–10 min from the Santo IC on the Kita-Kinki Toyooka Expressway (guides differ)"
 parking: "Available. The Hyogo Jinjacho and the city portal site list 60 spaces, while the Asago tourism association lists 45 free spaces (sources differ, including on fees)"
-goshuin:
-  available: true
-  hours: "Reception hours are not stated on the Hyogo Jinjacho page or the Asago City tourism pages. Visitor posts report that the shrine office is sometimes unattended"
-  fee: "The offering is not stated on the Hyogo Jinjacho page or the Asago City tourism pages"
 themeColor: "gold"
 featured: false
 order: 509
