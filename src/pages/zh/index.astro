@@ -2,6 +2,7 @@
 import TravelDestinations from '../../components/TravelDestinations.astro';
 import Layout from '../../layouts/Layout.astro';
 import CalendarPromo from '../../components/CalendarPromo.astro';
+import NewYearGreeting from '../../components/NewYearGreeting.astro';
 import HomeQuickNav from '../../components/HomeQuickNav.astro';
 import SupervisorPromo from '../../components/SupervisorPromo.astro';
 import { benefitCategories } from '../../data/benefitCategories';
@@ -183,6 +184,8 @@ const featuredPrefectures = [
     <span class="mx-1">/</span>
     <a href="/ko/" class="font-medium text-shrine-vermillion hover:underline">한국어</a>
   </div>
+
+  <NewYearGreeting />
 
   <HomeQuickNav />
 
