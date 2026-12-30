@@ -13,12 +13,12 @@ benefits:
   - "Protection from Misfortune"
   - "Business Prosperity"
 founded: "Before the relocation of the capital to Heian-kyo in 794 (according to tradition)"
-hours: "Open around the clock for worship (grant office 9:00–17:00)"
-access: "Get off at the \"Gion\" city bus stop, or about 5 min on foot from Keihan Gion-Shijo Station"
+hours: "Open around the clock for worship (grant office usually 9:00–17:00)"
+access: "By the \"Gion\" city bus stop; about 5 min on foot from Keihan Gion-Shijo Station, about 8 min from Hankyu Kyoto-Kawaramachi Station"
 parking: "Paid parking available nearby"
 goshuin:
   available: true
-  hours: "9:00–17:00"
+  hours: "Usually 9:00–17:00 (written directly into your book until 16:00, on paper after that)"
   fee: "From ¥500"
 officialUrl: "https://www.yasaka-jinja.or.jp/"
 themeColor: "vermillion"
@@ -32,15 +32,15 @@ imageCredit:
   sourceUrl: "https://commons.wikimedia.org/wiki/File:Yasaka-Jinja_Shrine,_Kyoto,_Japan_(48923326768).jpg"
 faq:
   - question: "What are the visiting hours?"
-    answer: "The grounds are open around the clock, but the amulet office keeps hours of 9:00–17:00."
+    answer: "The grounds are open around the clock. The grant office is usually open 9:00–17:00, with different hours around New Year and on some other occasions."
   - question: "When is the goshuin office open?"
-    answer: "9:00–17:00, for ¥500."
+    answer: "Goshuin are given at the grant office, usually 9:00–17:00. The handwritten main shrine goshuin is ¥500. It is written directly into your book until 16:00 and given on paper after that. From January 1 to 15, 2027, nothing is written into books; only special paper versions are given."
   - question: "Is there parking?"
     answer: "Yes, paid parking is available nearby."
   - question: "What is the Gion Matsuri?"
     answer: "A month-long festival held throughout July with over a thousand years of history — on July 17, portable shrines process through the parish alongside the float procession."
   - question: "How do I get there?"
-    answer: "Get off at the \"Gion\" city bus stop, or about a 5-minute walk from Keihan Gion-Shijo Station."
+    answer: "Get off at the \"Gion\" city bus stop. It is about 5 minutes on foot from Keihan Gion-Shijo Station and about 8 minutes from Hankyu Kyoto-Kawaramachi Station."
 ---
 
 ## History

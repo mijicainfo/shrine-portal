@@ -12,7 +12,7 @@ benefits:
   - "Good Health"
 founded: "Traditionally 506. According to the Miyagi Prefecture Shrine Association's history, after Emperor Buretsu died (December 8, 506), Kano Kamonnosuke and Koga Daimuraji (狩野掃部之祐 and 久我大連; readings not given in the source), who had served him, made a pilgrimage to the foot of Higashi-Komagata-yama, built a shrine in remembrance of the emperor, and called it \"Yama Jinja\""
 hours: "Visiting hours are not listed in the Miyagi Prefecture Shrine Association's entry, and no official website could be found (contact: 0228-45-3623)"
-access: "For public transport, a guide site gives the Kurihara City bus \"Sakurada Line\" stop \"Takagi\" or the \"Iwagasaki Line\" stop \"Arigasawa\" as the nearest; by car it is about 14 km from Kurikoma-kogen Station on the Tohoku Shinkansen (same site). These are not official details, so check current bus information beforehand"
+access: "By public transport: about 15 min on foot (about 1 km, estimated from a map walking route) from the 有賀沢 stop on the Iwagasaki Line of the Kurihara City bus, which runs direct from Kurikoma-kogen Station in about 35 minutes. Buses are few (3 round trips a day on weekends and holidays) and do not run from December 31 to January 3. By car, about 14 km from Kurikoma-kogen Station on the Tohoku Shinkansen (according to a guide site)"
 parking: "Whether parking is available, and its capacity or fee, is not stated in the Miyagi Prefecture Shrine Association's entry and is unconfirmed"
 goshuin:
   available: true
@@ -33,7 +33,7 @@ faq:
   - question: "Can I get a goshuin?"
     answer: "Goshuin are confirmed to exist through media reports. According to Daily Sports on October 17, 2026, Kano Eiko said on a radio show that he takes time off from his entertainment work to help prepare for New Year and with the first days of January, and that writing goshuin outdoors is so cold the ink freezes. However, the offering amount, the hours, and whether they are always available could not be confirmed from official sources."
   - question: "How do I get there?"
-    answer: "The address is 106 Sakurada Yamashimo, Kurikoma, Kurihara, Miyagi (Miyagi Prefecture Shrine Association). According to a guide site, the nearest bus stops are \"Takagi\" on the Kurihara City bus Sakurada Line or \"Arigasawa\" on the Iwagasaki Line, and the shrine is about 14 km from Kurikoma-kogen Station on the Tohoku Shinkansen. These are not official details, so check the buses beforehand."
+    answer: "The shrine is about 15 minutes on foot (about 1 km, estimated from a map walking route) from the 有賀沢 stop on the Iwagasaki Line of the Kurihara City bus. The bus runs direct from Kurikoma-kogen Station on the Tohoku Shinkansen in about 35 minutes, but there are only 3 round trips a day on weekends and holidays, and no service from December 31 to January 3. Check the city's Iwagasaki Line timetable  before you go. By car it is about 14 km from the same station (according to a guide site)."
   - question: "What is the connection with Kano Eiko?"
     answer: "According to the profile on the Miyagi Prefectural Government's interview page with Kano Eiko (\"Miyagi 12 Samurais\"), he is the 39th head priest (kannushi) of Sakuradasan Shrine, obtained his priest qualification in 2016, and often works as a priest at his family's shrine. In the interview he says that, alongside his comedy career, he now spends more time serving as a priest at his family home in Kurihara. PRESIDENT Online (2025) also reports that his family home is Sakuradasan Shrine and that he is its 39th head priest. Note that the Shrine Association's shrine search lists no head priest's name, so his title and the generation number come from the interview page and media reports above. He is not necessarily at the shrine when you visit."
   - question: "What blessings is this shrine known for?"
@@ -64,7 +64,7 @@ Visiting hours, parking and the hours of the amulet office are not listed in the
 
 The existence of goshuin is confirmed through media reports. The offering amount and whether they are always available are unknown, and it is reported that Kano Eiko sometimes writes them around New Year. He is not necessarily at the shrine when you visit.
 
-According to a guide site, the nearest bus stops are "Takagi" on the Kurihara City bus Sakurada Line or "Arigasawa" on the Iwagasaki Line, and the shrine is about 14 km from Kurikoma-kogen Station on the Tohoku Shinkansen. These are not official details, so check current bus information beforehand.
+The shrine is about 15 minutes on foot (about 1 km, estimated from a map walking route) from the 有賀沢 stop on the Iwagasaki Line of the Kurihara City bus. The bus runs direct from Kurikoma-kogen Station on the Tohoku Shinkansen in about 35 minutes, but there are only 3 round trips a day on weekends and holidays, and no service from December 31 to January 3. Check the <a href="https://www.kuriharacity.jp/w010/010/010/020/001/iwagasaki.pdf" target="_blank" rel="noopener noreferrer">city's Iwagasaki Line timetable (PDF, Japanese)</a> before you go. By car it is about 14 km from the same station (according to a guide site).
 
 ## Annual Festivals
 

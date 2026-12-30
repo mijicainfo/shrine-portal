@@ -13,12 +13,12 @@ benefits:
   - "厄除け"
   - "商売繁盛"
 founded: "Antes del traslado de la capital a Heian-kyo en 794 (según la tradición)"
-hours: "Abierto las 24 horas para el culto (oficina de amuletos 9:00–17:00)"
-access: "Bájate en la parada de autobús municipal «Gion», o unos 5 min a pie desde la estación Keihan Gion-Shijo"
+hours: "Abierto las 24 horas para el culto (oficina de amuletos, normalmente 9:00–17:00)"
+access: "Junto a la parada de autobús municipal «Gion»; unos 5 min a pie desde la estación Keihan Gion-Shijo y unos 8 min desde Hankyu Kyoto-Kawaramachi"
 parking: "Aparcamiento de pago disponible cerca"
 goshuin:
   available: true
-  hours: "9:00–17:00"
+  hours: "Normalmente 9:00–17:00 (escrito en su libreta hasta las 16:00; después, en papel)"
   fee: "Desde ¥500"
 officialUrl: "https://www.yasaka-jinja.or.jp/"
 themeColor: "vermillion"
@@ -32,15 +32,15 @@ imageCredit:
   sourceUrl: "https://commons.wikimedia.org/wiki/File:Yasaka-Jinja_Shrine,_Kyoto,_Japan_(48923326768).jpg"
 faq:
   - question: "¿Cuál es el horario de visita?"
-    answer: "Los terrenos están abiertos las 24 horas, pero la oficina de amuletos abre de 9:00 a 17:00."
+    answer: "El recinto está abierto las 24 horas. La oficina de amuletos abre normalmente de 9:00 a 17:00, con horarios distintos en Año Nuevo y otras ocasiones."
   - question: "¿Cuándo está abierta la oficina de goshuin?"
-    answer: "De 9:00 a 17:00, por ¥500."
+    answer: "El goshuin se entrega en la oficina de amuletos, normalmente de 9:00 a 17:00. El goshuin manuscrito del santuario principal cuesta ¥500. Se escribe en su libreta hasta las 16:00; después se entrega en papel. Del 1 al 15 de enero de 2027 no se escribe en libretas, solo se entregan versiones en papel especial."
   - question: "¿Hay estacionamiento?"
     answer: "Sí, hay aparcamiento de pago disponible cerca."
   - question: "¿Qué es el Gion Matsuri?"
     answer: "Un festival de un mes de duración celebrado a lo largo de julio, con más de mil años de historia; el 17 de julio, los santuarios portátiles desfilan por la parroquia junto con la procesión de carrozas."
   - question: "¿Cómo llegar?"
-    answer: "Bájate en la parada de autobús municipal «Gion», o camina unos 5 minutos desde la estación Keihan Gion-Shijo."
+    answer: "Bájese en la parada de autobús municipal «Gion». Está a unos 5 minutos a pie de la estación Keihan Gion-Shijo y a unos 8 minutos de Hankyu Kyoto-Kawaramachi."
 ---
 
 ## Historia

@@ -13,12 +13,12 @@ benefits:
   - "厄除け"
   - "商売繁盛"
 founded: "Avant le transfert de la capitale à Heian-kyo en 794 (selon la tradition)"
-hours: "Ouvert en permanence pour le culte (bureau des amulettes 9h00–17h00)"
-access: "Descendez à l'arrêt de bus municipal « Gion », ou environ 5 min à pied depuis la gare Keihan Gion-Shijo"
+hours: "Ouvert en permanence pour le culte (bureau des amulettes en général 9h00–17h00)"
+access: "Près de l'arrêt de bus municipal « Gion » ; environ 5 min à pied depuis la gare Keihan Gion-Shijo et environ 8 min depuis Hankyu Kyoto-Kawaramachi"
 parking: "Parking payant disponible à proximité"
 goshuin:
   available: true
-  hours: "9h00–17h00"
+  hours: "En général 9h00–17h00 (inscrit dans votre carnet jusqu’à 16h00, sur papier ensuite)"
   fee: "À partir de ¥500"
 officialUrl: "https://www.yasaka-jinja.or.jp/"
 themeColor: "vermillion"
@@ -32,15 +32,15 @@ imageCredit:
   sourceUrl: "https://commons.wikimedia.org/wiki/File:Yasaka-Jinja_Shrine,_Kyoto,_Japan_(48923326768).jpg"
 faq:
   - question: "Quels sont les horaires de visite ?"
-    answer: "Le domaine est ouvert 24 heures sur 24, mais le bureau des amulettes est ouvert de 9h00 à 17h00."
+    answer: "Le domaine est ouvert 24 heures sur 24. Le bureau des amulettes est en général ouvert de 9h00 à 17h00, avec des horaires différents au Nouvel An et à d’autres occasions."
   - question: "Quand le bureau du goshuin est-il ouvert ?"
-    answer: "De 9h00 à 17h00, pour ¥500."
+    answer: "Le goshuin est délivré au bureau des amulettes, en général de 9h00 à 17h00. Le goshuin calligraphié du sanctuaire principal coûte ¥500. Il est inscrit dans votre carnet jusqu’à 16h00, puis remis sur papier. Du 1er au 15 janvier 2027, rien n’est inscrit dans les carnets : seules des versions sur papier spécial sont remises."
   - question: "Y a-t-il un parking ?"
     answer: "Oui, un parking payant est disponible à proximité."
   - question: "Qu'est-ce que le Gion Matsuri ?"
     answer: "Une fête d'un mois célébrée tout au long de juillet, forte de plus de mille ans d'histoire — le 17 juillet, des sanctuaires portatifs défilent dans la paroisse aux côtés du cortège des chars."
   - question: "Comment s'y rendre ?"
-    answer: "Descendez à l'arrêt de bus municipal « Gion », ou environ 5 minutes à pied depuis la gare Keihan Gion-Shijo."
+    answer: "Descendez à l'arrêt de bus municipal « Gion ». Comptez environ 5 minutes à pied depuis la gare Keihan Gion-Shijo et environ 8 minutes depuis Hankyu Kyoto-Kawaramachi."
 ---
 
 ## Histoire
