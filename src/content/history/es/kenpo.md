@@ -2,7 +2,7 @@
 title: "Una Constitución en un día de nieve: el Japón de Meiji"
 order: 11
 year: "1889"
-description: "El día en que se promulgó la Constitución del Imperio del Japón. La jornada de Ginji, un muchacho que vende periódicos, contada a modo de novela."
+description: "El día en que se promulgó la Constitución del Imperio del Japón, Ginji, un muchacho que vende periódicos, pregunta: «¿Y yo también podré votar?». Los años que siguieron se recorren también con los ojos de los niños que vivían en Hanseong y en Shanghái."
 shrines:
   - id: meiji-jingu
     note: "Santuario dedicado al emperador Meiji, que otorgó la Constitución"
@@ -68,11 +68,9 @@ El tabernero deshizo la nieve con la punta del pie y se encogió de hombros.
 - **1931 y 1937**: tras el incidente de Manchuria, comienza la guerra a gran escala contra China (segunda guerra sino-japonesa).
 - **1941**: empieza la guerra contra Estados Unidos, Gran Bretaña y otros países (guerra del Pacífico).
 
-## Mañanas al otro lado del mar
+Pasó el tiempo desde el día en que Ginji vendió la edición extraordinaria sobre la Constitución. En el Hanseong (la actual Seúl) de 1910 y en el Shanghái de 1937 también había niños que, como Ginji, tenían algo que preguntar a los mayores.
 
-Los años 1910 y 1937 de la lista anterior también se vivieron al otro lado del mar. Estas son dos de aquellas mañanas: la de Min-su, un niño de Hanseong (la actual Seúl), y la de Lin, una niña de Shanghái.
-
-### I. Hanseong, agosto de 1910
+#### Hanseong, agosto de 1910
 
 Min-su, hijo de un vendedor de pinceles, barría la entrada de la tienda cuando pegaron un papel en el muro de enfrente. Los mayores lo leían en silencio. A su lado había un gendarme japonés.
 
@@ -88,7 +86,7 @@ El padre no respondió. Cerró a medias la puerta de la tienda. Aquella noche le
 
 —Este es tu nombre. No lo olvides.
 
-### II. Shanghái, agosto de 1937
+#### Shanghái, agosto de 1937
 
 Con su hermano pequeño de la mano, Lin avanzaba entre la marea de gente que iba hacia el puente. A sus espaldas retumbaban los cañones. Su madre solo llevaba un saco de arroz y la tablilla funeraria de la abuela.
 
@@ -105,4 +103,4 @@ La madre no miró atrás.
 > - En Corea no se celebraron elecciones de diputados de la Dieta Imperial.
 > - Durante la batalla de Shanghái, muchos habitantes huyeron a las concesiones extranjeras (zonas administradas por otros países).
 
-**Próximo capítulo:** la guerra se prolonga, Japón queda acorralado y llega el verano de 1945.
+**Próximo capítulo:** habían pasado ocho años desde el verano en que Lin caminó hacia el puente con su hermano de la mano. El 15 de agosto de 1945, en un pueblo de Japón, Haru, de doce años, esperaba con sus vecinos la emisión del mediodía.

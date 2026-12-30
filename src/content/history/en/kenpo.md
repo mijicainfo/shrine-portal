@@ -2,7 +2,7 @@
 title: "A Constitution on a Snowy Day: Building the Meiji State"
 order: 11
 year: "1889"
-description: "The day the Constitution of the Empire of Japan was proclaimed. A novel-style day in the life of Ginji, a newsboy."
+description: "On the day the Constitution of the Empire of Japan was proclaimed, Ginji, a newsboy, asks, “Can I go and vote too?” The years that followed are also seen through the eyes of children living in Hanseong and Shanghai."
 shrines:
   - id: meiji-jingu
     note: "A shrine honoring Emperor Meiji, who granted the constitution"
@@ -66,11 +66,9 @@ The man nudged the snow apart with the tip of his foot and shrugged. "Who knows?
 - **1931 and 1937**: The Manchurian Incident is followed by all-out war with China (the Second Sino-Japanese War).
 - **1941**: War begins with the United States, Britain and other nations (the Pacific War).
 
-## Mornings Across the Sea
+Time passed after the day Ginji sold the extra about the constitution. In Hanseong (today’s Seoul) in 1910, and in Shanghai in 1937, there were also children who, like Ginji, had something to ask the grown-ups.
 
-The years 1910 and 1937 in the list above were also lived through on the other side of the sea. Here are two of those mornings: one seen by Min-su, a boy in Hanseong (today’s Seoul), the other by Lin, a girl in Shanghai.
-
-### I. Hanseong, August 1910
+#### Hanseong, August 1910
 
 Min-su, the brush seller’s son, was sweeping in front of the shop when a notice was pasted on the wall across the street. The grown-ups read it in silence. A Japanese military policeman stood beside it.
 
@@ -86,7 +84,7 @@ His father did not answer. He closed the shop door halfway. That night he taught
 
 "This is your name. Do not forget it."
 
-### II. Shanghai, August 1937
+#### Shanghai, August 1937
 
 Holding her little brother’s hand, a girl named Lin was caught in a wave of people pushing toward the bridge. Guns boomed behind them. All her mother carried was a bag of rice and Grandmother’s memorial tablet.
 
@@ -103,4 +101,4 @@ Her mother did not look back.
 > - No elections for members of the Imperial Diet were held in Korea.
 > - During the battle of Shanghai, many residents fled into the foreign settlements (districts run by foreign powers).
 
-**Next chapter:** The war drags on, Japan is driven into a corner, and the summer of 1945 arrives.
+**Next chapter:** Eight years have passed since the summer when Lin led her little brother by the hand toward the bridge. On 15 August 1945, in a town in Japan, twelve-year-old Haru was waiting with her neighbours for the noon broadcast.

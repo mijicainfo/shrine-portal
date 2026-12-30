@@ -2,7 +2,7 @@
 title: "Une Constitution un jour de neige : la construction du Japon de Meiji"
 order: 11
 year: "1889"
-description: "Le jour de la promulgation de la Constitution de l'Empire du Japon. La journée de Ginji, un jeune vendeur de journaux, racontée à la manière d'un roman."
+description: "Le jour de la promulgation de la Constitution de l’Empire du Japon, Ginji, un jeune vendeur de journaux, demande : « Et moi, je pourrai voter ? » Les années qui suivirent sont aussi parcourues à travers les yeux d’enfants vivant à Hanseong et à Shanghai."
 shrines:
   - id: meiji-jingu
     note: "Sanctuaire dédié à l'empereur Meiji, qui octroya la Constitution"
@@ -66,11 +66,9 @@ Le patron écrasa la neige du bout du pied et haussa les épaules. « Va savoir.
 - **1931 et 1937** : après l'incident de Mandchourie commence une guerre totale contre la Chine (la guerre sino-japonaise).
 - **1941** : début de la guerre contre les États-Unis, la Grande-Bretagne et d'autres pays (la guerre du Pacifique).
 
-## Des matins de l’autre côté de la mer
+Le temps a passé depuis le jour où Ginji vendit l’édition spéciale sur la Constitution. À Hanseong (l’actuelle Séoul) en 1910 comme à Shanghai en 1937, il y avait aussi des enfants qui, comme Ginji, avaient une question à poser aux adultes.
 
-Les années 1910 et 1937 de la liste ci-dessus ont aussi été vécues de l’autre côté de la mer. Voici deux de ces matins : celui de Min-su, un garçon de Hanseong (l’actuelle Séoul), et celui de Lin, une fillette de Shanghai.
-
-### I. Hanseong, août 1910
+#### Hanseong, août 1910
 
 Min-su, le fils du marchand de pinceaux, balayait devant la boutique quand on colla une affiche sur le mur d’en face. Les adultes la lisaient sans un mot. Un gendarme japonais se tenait à côté.
 
@@ -86,7 +84,7 @@ Son père ne répondit pas. Il referma à moitié la porte de la boutique. Ce so
 
 « Ceci est ton nom. Ne l’oublie pas. »
 
-### II. Shanghai, août 1937
+#### Shanghai, août 1937
 
 Tenant son petit frère par la main, Lin était prise dans le flot des gens qui se pressaient vers le pont. Le canon tonnait dans leur dos. Sa mère ne serrait contre elle qu’un sac de riz et la tablette funéraire de la grand-mère.
 
@@ -103,4 +101,4 @@ Sa mère ne se retourna pas.
 > - Aucune élection de membres de la Diète impériale n’eut lieu en Corée.
 > - Pendant la bataille de Shanghai, de nombreux habitants se réfugièrent dans les concessions étrangères (des quartiers administrés par d’autres pays).
 
-**Vers le chapitre suivant :** la guerre s'éternise, le Japon est acculé, et arrive l'été 1945.
+**Vers le chapitre suivant :** huit ans avaient passé depuis l’été où Lin avait marché vers le pont en tenant son petit frère par la main. Le 15 août 1945, dans une ville du Japon, Haru, douze ans, attendait avec ses voisins l’allocution de midi.
