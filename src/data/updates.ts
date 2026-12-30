@@ -44,6 +44,19 @@ export interface UpdateEntry {
 export const updates: UpdateEntry[] = [
   {
     date: '2026-12-30',
+    category: 'other',
+    note: {
+      ja: '小説風の日本通史「日本の歴史」を公開しました（序章2本と全12章。ゆかりの神社も紹介）',
+      en: 'New: Japanese history told as a story (2 prologues and 12 chapters, with related shrines)',
+      zh: '新增「日本歷史」：小說風格的日本通史（2篇序章與全12章，附相關神社）',
+      es: 'Nuevo: la historia de Japón como relato (2 prólogos y 12 capítulos, con santuarios relacionados)',
+      fr: 'Nouveau : l’histoire du Japon racontée comme un récit (2 prologues et 12 chapitres, avec des sanctuaires liés)',
+      ko: '새 읽을거리 「일본의 역사」: 소설로 읽는 일본 통사(서장 2편과 전 12장, 인연 있는 신사 소개)',
+      href: '/history/',
+    },
+  },
+  {
+    date: '2026-12-30',
     shrineSlugs: [
       'isobe-inamura-jinja',
       'kamikura-jinja',
@@ -140,19 +153,6 @@ export const updates: UpdateEntry[] = [
   {
     date: '2026-12-13',
     shrineSlugs: ['kabushima-jinja', 'ikaho-jinja', 'koinoki-jinja', 'egara-tenjinsha', 'karasawayama-jinja'],
-  },
-  {
-    date: '2026-12-13',
-    category: 'other',
-    note: {
-      ja: '陰陽師・橋本慧氏のスーパーバイザー就任と紹介ページを公開しました',
-      en: 'New page introducing our supervisor, onmyoji Kei Hashimoto',
-      zh: '公開督導介紹頁面：陰陽師橋本慧',
-      es: 'Nueva página: el onmyoji Kei Hashimoto, en la supervisión del sitio',
-      fr: 'Nouvelle page : Kei Hashimoto, onmyoji, à la supervision du site',
-      ko: '슈퍼바이저로 취임한 음양사 하시모토 케이 씨의 소개 페이지를 공개했습니다',
-      href: '/supervisor/',
-    },
   },
   {
     date: '2026-12-04',

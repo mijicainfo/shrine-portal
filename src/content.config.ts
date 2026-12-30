@@ -155,7 +155,48 @@ const guidesKo = defineCollection({
   schema: guideSchema,
 });
 
+// 日本の歴史（/history/）。order 0 は「はじめに」、0.1 と 0.2 が序章、1〜12 が章、13 が終章。
+const historySchema = z.object({
+  title: z.string(),
+  order: z.number(),
+  year: z.string(),
+  description: z.string(),
+  // この章にゆかりのある神社（同じ言語の神社コレクションの id と、ゆかりの一言）
+  shrines: z.array(z.object({ id: z.string(), note: z.string() })).default([]),
+});
+
+const history = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/history/ja' }),
+  schema: historySchema,
+});
+
+const historyEn = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/history/en' }),
+  schema: historySchema,
+});
+
+const historyZh = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/history/zh' }),
+  schema: historySchema,
+});
+
+const historyEs = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/history/es' }),
+  schema: historySchema,
+});
+
+const historyFr = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/history/fr' }),
+  schema: historySchema,
+});
+
+const historyKo = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/history/ko' }),
+  schema: historySchema,
+});
+
 export const collections = {
   shrines, shrinesEn, shrinesZh, shrinesEs, shrinesFr, shrinesKo,
   guides, guidesEn, guidesZh, guidesEs, guidesFr, guidesKo,
+  history, historyEn, historyZh, historyEs, historyFr, historyKo,
 };

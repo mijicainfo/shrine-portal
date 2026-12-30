@@ -1,0 +1,109 @@
+---
+// 日本の歴史の章ページ（/history/<章>/ と各言語版）。本文 → ゆかりの神社 → 次の章まで → 前後の章。
+import Layout from '../../layouts/Layout.astro';
+import ShrineCard from '../ShrineCard.astro';
+import XFollow from '../XFollow.astro';
+import HistoryRouteMap from './HistoryRouteMap.astro';
+import { historyText } from '../../data/historyText';
+import { historyChapters } from '../../lib/history';
+import { getPublishedEntry } from '../../lib/content';
+import type { Lang } from '../../lib/content';
+
+interface Props {
+  lang: Lang;
+  id: string;
+}
+const { lang, id } = Astro.props;
+const base = lang === 'ja' ? '' : `/${lang}`;
+const t = historyText[lang];
+const shrineCollection = ({ ja: 'shrines', en: 'shrinesEn', zh: 'shrinesZh', es: 'shrinesEs', fr: 'shrinesFr', ko: 'shrinesKo' } as const)[lang];
+
+const chapters = await historyChapters(lang);
+const index = chapters.findIndex((c) => c.id === id);
+const chapter = chapters[index];
+const { data } = chapter;
+const prev = chapters[index - 1];
+const next = chapters[index + 1];
+const label = data.order < 1 ? t.prologue(data.order) : data.order <= 12 ? t.chapter(data.order) : t.epilogue;
+
+const shrines = (
+  await Promise.all(data.shrines.map(async (s) => ({ note: s.note, shrine: await getPublishedEntry(shrineCollection, s.id) })))
+).filter((s) => s.shrine);
+
+// 序章と第1〜11章は、本文の最後の h3 が「次の章まで」。神社カードをその前に置くため、そこで分ける
+const html = chapter.rendered?.html ?? '';
+const bridgeAt = data.order <= 11 ? html.lastIndexOf('<h3') : -1;
+let main = bridgeAt > 0 ? html.slice(0, bridgeAt) : html;
+const bridge = bridgeAt > 0 ? html.slice(bridgeAt) : '';
+
+// 第1章は、舞台の説明（最初の段落）のあとに地図を入れる
+let lead = '';
+if (data.order === 1) {
+  const at = main.indexOf('</p>') + '</p>'.length;
+  lead = main.slice(0, at);
+  main = main.slice(at);
+}
+
+const proseClass =
+  'prose prose-neutral max-w-none prose-headings:font-serif-jp prose-headings:text-shrine-ink prose-strong:text-shrine-ink prose-blockquote:rounded-xl prose-blockquote:border-l-4 prose-blockquote:border-shrine-gold prose-blockquote:bg-white prose-blockquote:px-5 prose-blockquote:py-1 prose-blockquote:font-normal prose-blockquote:not-italic [&_blockquote_p]:before:content-none [&_blockquote_p]:after:content-none';
+---
+
+<Layout title={`${data.title}｜${label}・${t.name}`} description={data.description}>
+  <section class="bg-shrine-indigo-dark py-12 text-shrine-paper">
+    <div class="mx-auto max-w-3xl px-4 sm:px-6">
+      <p class="text-xs text-shrine-paper/70">
+        <a href={`${base}/history/`} class="hover:underline">{t.name}</a> / {label}　{data.year}
+      </p>
+      <h1 class="mt-2 font-serif-jp text-2xl font-bold sm:text-3xl">{data.title}</h1>
+      <p class="mt-3 text-sm leading-relaxed text-shrine-paper/85">{data.description}</p>
+    </div>
+  </section>
+
+  <article class="mx-auto max-w-3xl px-4 py-10 sm:px-6">
+    {lead && (
+      <>
+        <div class={proseClass} set:html={lead} />
+        <HistoryRouteMap lang={lang} />
+      </>
+    )}
+    <div class={proseClass} set:html={main} />
+
+    {shrines.length > 0 && (
+      <section class="mt-10" data-link-block="history-shrines">
+        <h2 class="font-serif-jp text-xl font-bold text-shrine-ink">{t.shrines}</h2>
+        <ul class="mt-4 grid gap-6 sm:grid-cols-2">
+          {shrines.map(({ note, shrine }) => (
+            <li class="flex flex-col">
+              <p class="mb-3 text-sm leading-relaxed text-shrine-ink-soft">{note}</p>
+              <div class="mt-auto">
+                <ShrineCard shrine={shrine} />
+              </div>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
+
+    {bridge && <div class:list={[proseClass, 'mt-10 rounded-2xl border border-shrine-gold/30 bg-shrine-paper-dark px-5 py-2']} set:html={bridge} />}
+
+    <nav class="mt-10 grid gap-3 sm:grid-cols-2" data-link-block="history-nav">
+      {prev ? (
+        <a href={`${base}/history/${prev.id}/`} class="rounded-2xl border border-shrine-gold/30 bg-white p-4 transition hover:border-shrine-vermillion">
+          <span class="text-xs text-shrine-ink-soft">← {t.prev}</span>
+          <span class="mt-1 block font-serif-jp text-sm font-bold text-shrine-ink">{prev.data.title}</span>
+        </a>
+      ) : <span class="hidden sm:block" />}
+      {next && (
+        <a href={`${base}/history/${next.id}/`} class="rounded-2xl border border-shrine-vermillion bg-shrine-vermillion-light p-4 text-right transition hover:shadow-md">
+          <span class="text-xs text-shrine-vermillion-dark">{t.next} →</span>
+          <span class="mt-1 block font-serif-jp text-sm font-bold text-shrine-ink">{next.data.title}</span>
+        </a>
+      )}
+    </nav>
+    <p class="mt-5 text-center text-sm">
+      <a href={`${base}/history/`} class="text-shrine-vermillion hover:underline">{t.backToIndex}</a>
+    </p>
+
+    <XFollow />
+  </article>
+</Layout>

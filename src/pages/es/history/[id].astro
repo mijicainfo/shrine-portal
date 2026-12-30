@@ -1,0 +1,13 @@
+---
+// 日本の歴史の章ページ（/es/history/<章>/）。中身は共通部品 HistoryChapterPage。
+import HistoryChapterPage from '../../../components/history/HistoryChapterPage.astro';
+import { historyChapters } from '../../../lib/history';
+
+export async function getStaticPaths() {
+  return (await historyChapters('es')).map((c) => ({ params: { id: c.id } }));
+}
+
+const { id } = Astro.params;
+---
+
+<HistoryChapterPage lang="es" id={id!} />

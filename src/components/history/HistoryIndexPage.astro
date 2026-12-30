@@ -1,0 +1,106 @@
+---
+// 日本の歴史の入口（/history/ と各言語版）。表紙・はじめに・年表・目次。
+import Layout from '../../layouts/Layout.astro';
+import XFollow from '../XFollow.astro';
+import HistoryCover from './HistoryCover.astro';
+import { render } from 'astro:content';
+import { historyText } from '../../data/historyText';
+import { historyChapters, historyIntro } from '../../lib/history';
+import type { Lang } from '../../lib/content';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const base = lang === 'ja' ? '' : `/${lang}`;
+const t = historyText[lang];
+
+const chapters = await historyChapters(lang);
+const intro = await historyIntro(lang);
+const Intro = intro ? (await render(intro)).Content : undefined;
+const byOrder = new Map(chapters.map((c) => [c.data.order, c]));
+const href = (id: string) => `${base}/history/${id}/`;
+const label = (order: number) => (order < 1 ? t.prologue(order) : order <= 12 ? t.chapter(order) : t.epilogue);
+const first = byOrder.get(1);
+---
+
+<Layout title={t.indexTitle} description={t.indexDescription}>
+  <section class="border-b border-shrine-gold/25 bg-shrine-paper-dark py-10 text-center">
+    <div class="mx-auto max-w-3xl px-4 sm:px-6">
+      <p class="text-sm tracking-widest text-shrine-ink-soft">{t.catch}</p>
+      <h1 class="mt-3 font-serif-jp text-shrine-ink">
+        <span class="block text-4xl font-bold tracking-wide sm:text-5xl">{t.mainTitle}</span>
+        <span class="mt-2 block text-2xl sm:text-3xl">{t.subTitle}</span>
+      </h1>
+      <HistoryCover />
+      <p class="mt-4 text-sm text-shrine-ink">{t.span}</p>
+      <p class="mt-1 text-xs text-shrine-ink-soft">{t.count}</p>
+      {first && (
+        <a href={href(first.id)} class="mt-5 inline-block rounded-full bg-shrine-vermillion px-6 py-2.5 text-sm font-bold text-white transition hover:bg-shrine-vermillion-dark">
+          {t.readFirst}
+        </a>
+      )}
+    </div>
+  </section>
+
+  <div class="mx-auto max-w-3xl px-4 py-10 sm:px-6">
+    {Intro && (
+      <section>
+        <h2 class="font-serif-jp text-xl font-bold text-shrine-ink">{t.intro}</h2>
+        <div class="prose prose-neutral mt-4 max-w-none prose-strong:text-shrine-ink">
+          <Intro />
+        </div>
+      </section>
+    )}
+
+    <section class="mt-12">
+      <h2 class="font-serif-jp text-xl font-bold text-shrine-ink">{t.timelineHeading}</h2>
+      <p class="mt-1 text-xs text-shrine-ink-soft">{t.timelineNote}</p>
+      <ol class="mt-4 space-y-3">
+        {t.timeline.map((era) => (
+          <li class="flex flex-col gap-2 sm:flex-row sm:gap-4">
+            <p class="shrink-0 rounded-lg bg-shrine-paper-dark px-3 py-1.5 text-center font-serif-jp text-sm font-bold text-shrine-ink sm:w-36 sm:self-stretch sm:py-2">{era.name}</p>
+            <ul class="min-w-0 flex-1 space-y-1.5 border-l-2 border-shrine-gold/40 pl-4">
+              {era.items.map((item) => {
+                if ('chapter' in item) {
+                  const c = byOrder.get(item.chapter);
+                  return c && (
+                    <li>
+                      <a href={href(c.id)} class="block rounded-lg bg-shrine-vermillion-light px-3 py-2 text-sm text-shrine-ink transition hover:bg-shrine-vermillion hover:text-white">
+                        <span class="mr-2 font-bold">{c.data.year}</span>
+                        <span class="mr-2 text-xs">{label(c.data.order)}</span>
+                        {c.data.title}
+                      </a>
+                    </li>
+                  );
+                }
+                return (
+                  <li class="px-3 text-sm text-shrine-ink-soft">
+                    <span class="mr-2">{item.year}</span>{item.text}
+                  </li>
+                );
+              })}
+            </ul>
+          </li>
+        ))}
+      </ol>
+    </section>
+
+    <section class="mt-12">
+      <h2 class="font-serif-jp text-xl font-bold text-shrine-ink">{t.toc}</h2>
+      <ol class="mt-4 space-y-3" data-link-block="history-toc">
+        {chapters.map((c) => (
+          <li>
+            <a href={href(c.id)} class="block rounded-2xl border border-shrine-gold/30 bg-white p-4 transition hover:-translate-y-0.5 hover:border-shrine-vermillion hover:shadow-md">
+              <span class="text-xs text-shrine-vermillion-dark">{label(c.data.order)}　{c.data.year}</span>
+              <span class="mt-1 block font-serif-jp text-lg font-bold text-shrine-ink">{c.data.title}</span>
+              <span class="mt-1 block text-sm leading-relaxed text-shrine-ink-soft">{c.data.description}</span>
+            </a>
+          </li>
+        ))}
+      </ol>
+    </section>
+
+    <XFollow />
+  </div>
+</Layout>

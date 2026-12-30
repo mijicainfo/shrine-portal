@@ -1,0 +1,16 @@
+---
+// 日本の歴史の表紙絵（朝日・富士山・帆船・12の章の点）。文字は見出し側で出す。
+const dots = Array.from({ length: 12 }, (_, i) => i);
+---
+
+<svg viewBox="142 270 476 430" class="mx-auto w-full max-w-sm" aria-hidden="true">
+  <circle cx="380" cy="396" r="96" fill="#e8887a" />
+  <path d="M160 580C250 540 322 450 354 406H406C438 450 510 540 600 580Z" fill="#7fb0c9" />
+  <path d="M354 406H406L432 440L414 434L400 452L383 434L366 454L351 436L329 441Z" fill="#fdf8f1" />
+  <rect x="142" y="578" width="476" height="72" fill="#7fb0c9" fill-opacity="0.25" />
+  <path d="M160 598q18 -10 36 0t36 0M392 608q18 -10 36 0t36 0t36 0t36 0M180 634q18 -10 36 0t36 0t36 0M420 636q18 -10 36 0t36 0t36 0" fill="none" stroke="#4d84a3" stroke-width="2" />
+  <line x1="276" x2="276" y1="520" y2="592" stroke="#5c4f45" stroke-width="3" />
+  <path d="M279 526Q330 552 279 580Z" fill="#fdf8f1" stroke="#5c4f45" stroke-width="1.5" />
+  <path d="M230 588H326L308 614H250Z" fill="#5c4f45" />
+  {dots.map((i) => <circle cx={248 + i * 24} cy="680" r="5" fill={i === 0 || i === 11 ? '#e8887a' : '#ddb877'} />)}
+</svg>
