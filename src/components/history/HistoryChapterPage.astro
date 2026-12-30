@@ -5,6 +5,7 @@ import Layout from '../../layouts/Layout.astro';
 import ShrineCard from '../ShrineCard.astro';
 import XFollow from '../XFollow.astro';
 import HistoryRouteMap from './HistoryRouteMap.astro';
+import HistoryEmperors from './HistoryEmperors.astro';
 import { historyText } from '../../data/historyText';
 import { historyImage } from '../../data/historyImages';
 import { historyChapters } from '../../lib/history';
@@ -110,6 +111,8 @@ const proseClass =
     {bridge && <div class:list={[proseClass, 'mt-10 rounded-2xl border border-shrine-gold/30 bg-shrine-paper-dark px-5 py-2']} set:html={bridge} />}
 
     {scene && <div class:list={[proseClass, 'mt-10 prose-h2:text-xl']} set:html={scene} />}
+
+    <HistoryEmperors lang={lang} id={id} />
 
     <nav class="mt-10 grid gap-3 sm:grid-cols-2" data-link-block="history-nav">
       {prev ? (
