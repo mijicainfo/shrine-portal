@@ -4,18 +4,12 @@ kana: "Kusado Inari Jinja"
 prefecture: "Hiroshima"
 city: "Fukuyama"
 address: "1467 Kusado-cho, Fukuyama, Hiroshima, Japan"
-deities:
-  - "Ukanomitama no Kami"
-  - "Ukemochi no Kami"
-  - "Onamuchi no Kami"
-benefits:
-  - "Business Prosperity"
-  - "Protection from Misfortune"
-  - "Safe Childbirth"
-founded: "Traditionally dated to 807 (Daido 2), when Kukai, who opened the temple Myoo-in, is said to have enshrined the deity as the temple's guardian (per the shrine's official site)"
-hours: "Grounds open at all times. Main hall open 8:00 AM–4:00 PM; prayer services 9:00 AM–12:00 noon and 1:00–4:00 PM; amulets and talismans 9:00 AM–4:00 PM (per the official site; hours differ at New Year)"
-access: "About 10 min by car from JR Fukuyama Station; about 30 min from the Fukuyama-Higashi or Fukuyama-Nishi interchange and about 10 min from the Fukuyama SA Smart IC (official site). By bus, take the Tomotetsu Bus Tomo Line from the south exit of Fukuyama Station to \"Kusado Ohashi\" and walk about 15 min (per a Fukuyama tourism website)"
-parking: "About 100 spaces (per the official site); a tourism website says parking is free. Large vehicles use marked spaces in the second lot, and tour buses should contact the shrine in advance"
+deities: []
+benefits: []
+founded: "Introduced as a shrine dating back to the Heian period (Hiroshima Prefecture website)"
+hours: "Main hall open 8:00 AM–4:00 PM; prayer services accepted 9:00 AM–4:00 PM (none on December 30 and 31). Open daily (per the Hiroshima tourism website)"
+access: "10 min by car from the south exit of JR Fukuyama Station. By bus, take the Tomotetsu Bus Tomo Line to \"Kusado Ohashi\" and walk 15 min (per the Hiroshima tourism website)"
+parking: "100 spaces, free (per the Hiroshima tourism website). There is a separate lot for car purification; large vehicles use marked spaces in the second lot"
 officialUrl: "https://kusadoinari.com/"
 themeColor: "gold"
 featured: false
@@ -39,53 +33,47 @@ gallery:
       sourceUrl: "https://commons.wikimedia.org/wiki/File:Kusado_Inari-jinja,_Panoramic_Views_001.jpg"
 faq:
   - question: "What are the visiting hours at Kusado Inari Shrine?"
-    answer: "According to the official site, the grounds can be visited at any time. The main hall is open 8:00 AM–4:00 PM, prayer services are accepted 9:00 AM–12:00 noon and 1:00–4:00 PM, and amulets and talismans are available 9:00 AM–4:00 PM. No prayer services are accepted on December 30 and 31, and hours change at New Year."
-  - question: "Can I get a goshuin?"
-    answer: "The official site's menu has an \"amulets and goshuin\" (お守り・御朱印) item, but the fee and hours for the Kusado Inari Shrine goshuin are not stated on the official site. For Kusado Hachiman Shrine, within the grounds, a 2017 notice announced a goshuin offered only in September, written on paper. Check with the shrine (084-951-2030) before you visit."
+    answer: "The main hall is open 8:00 AM–4:00 PM, and prayer services are accepted 9:00 AM–4:00 PM. The shrine is open daily and admission is free. No prayer services are accepted on December 30 and 31."
   - question: "How do I get there, and is there parking?"
-    answer: "It is about 10 minutes by car from JR Fukuyama Station. By bus, take the Tomotetsu Bus Tomo Line from the station's south exit, get off at \"Kusado Ohashi\" and walk about 15 minutes. There are about 100 parking spaces. If you are coming by tour bus, contact the shrine in advance."
-  - question: "What is the main hall like?"
-    answer: "The official site highlights the main hall's high position, with a view over Fukuyama, and the vermilion shrine buildings. According to the Japanese Wikipedia, the main hall was moved onto a concrete foundation in the kake-zukuri (overhanging) manner toward the end of the Showa era."
-  - question: "When are the Setsubun Festival and the 卯之大祭?"
-    answer: "According to notices on the official site, the 2026 Setsubun Festival was on February 3, with bean throwing at 11:00 AM and 2:00 PM. The 卯之大祭 was held on May 10–11 in 2025 and May 9–10 in 2026, with the 御福くじ lottery and the Konkon procession. Check the official site for the next dates."
+    answer: "It is 10 minutes by car from the south exit of JR Fukuyama Station. By bus, take the Tomotetsu Bus Tomo Line, get off at \"Kusado Ohashi\" and walk 15 minutes. There are 100 free parking spaces."
+  - question: "What is the main hall of Kusado Inari Shrine like?"
+    answer: "The Hiroshima Prefecture website describes a large shrine building with an unusual design, with the main hall set above the worship hall. From the main hall you can look out over the city of Fukuyama."
+  - question: "How crowded is the New Year visit?"
+    answer: "The official Hiroshima tourism website says the New Year visit is said to draw 300,000 to 500,000 people."
+  - question: "Are there cultural properties in the grounds?"
+    answer: "The main hall of Kusado Atago Shrine, within the grounds, was designated a Fukuyama City cultural property on October 10, 1964."
 ---
 
 ## History
 
-Kusado Inari Shrine (read "Kusado Inari Jinja" according to the Japanese Wikipedia) is an Inari shrine in Kusado-cho, Fukuyama, Hiroshima Prefecture, on the west bank of the Ashida River. The deity page of the official site names Ukanomitama no Kami, Ukemochi no Kami and Onamuchi no Kami.
+Kusado Inari Shrine (Kusado Inari Jinja) is an Inari shrine in Kusado-cho, Fukuyama, Hiroshima Prefecture. Nearby is Myoo-in temple, whose main hall and five-story pagoda are National Treasures. The Hiroshima Prefecture website introduces the shrine as dating back to the Heian period.
 
-According to the history on the official site, the shrine is said to have begun in 807 (Daido 2), in the reign of Emperor Heizei, when Kukai, who opened the temple Myoo-in, enshrined the deity as the temple's guardian. In early times the shrine stood on a sandbank in the Ashida River and was repeatedly washed away or damaged by floods. In 1633 (Kan'ei 10) Mizuno Katsunari of the Fukuyama domain rebuilt the shrine buildings. Then in 1655 (Joo 4), Katsusada, the third head of the Mizuno family, praying for the recovery of his father Katsutoshi, the second head, moved the shrine to its present site.
+The official Hiroshima tourism website, Dive! Hiroshima, describes it as one of five Japanese Inari shrines in the line of Kyoto's Fushimi Inari.
 
-Kusado Hachiman Shrine, within the grounds, enshrines Homutawake no Mikoto (Emperor Ojin). According to the official site, it received its divided spirit from Fukui Hachiman Shrine in Nagawa, Seto-cho, Fukuyama. Also, according to the Japanese Wikipedia, Kusado Atago Shrine on Mount Atago behind the grounds was originally a guardian shrine of Myoo-in and, following the Meiji-era separation of Shinto and Buddhism, now belongs to Kusado Inari Shrine. You can walk the neighboring Myoo-in as well, with a sense of the days when shrine and temple were one.
+The main hall of Kusado Atago Shrine, within the grounds, is a Fukuyama City designated cultural property (designated October 10, 1964).
 
 ## Highlights
 
-A highlight is the vermilion shrine complex standing against a green hillside. The main hall sits high up, and the official site points to its view over the city of Fukuyama. According to the Japanese Wikipedia, the main hall was moved onto a concrete foundation in the kake-zukuri (overhanging) manner toward the end of the Showa era. From the main hall, the Ashida River and central Fukuyama spread out beyond the torii gates of the grounds. A vermilion arched bridge crosses the water in front of the shrine, and a Fukuyama tourism website recommends the view of the shrine buildings from it.
+The highlight is the large vermilion shrine building. Seen from the arched bridge, it has the solemn air of a shrine.
 
-The grounds also hold many auxiliary shrines. The official site introduces 三喜稲荷 (Sanki Inari) for recovery from illness, 五社稲荷 for good fortune, the Jusha Inari (十社稲荷) group, which includes 松尾稲荷 for healthy legs and hips, Ganriki-sha for healing eye ailments, 笠守稲荷 for safe childbirth and the blessing of children, 葛木稲荷 for safety at sea and good catches, and Konpira-sha, among others. You can visit them according to your wishes.
+Its unusual design, with the main hall set above the worship hall, is another feature. From the main hall you can look out over Fukuyama and enjoy the view of the Ashida River and the city.
 
-## Visiting Tips
+The grounds hold a variety of shrines said to bring blessings. The Hiroshima Prefecture website also introduces it as one of the few shrines in Japan where the fortune slips include "dai-dai-kichi" (great-great blessing). Why not draw one as a memory of your visit?
 
-The official site offers prayer services for safe childbirth, warding off misfortune and business prosperity. Prayers are accepted 9:00 AM–12:00 noon and 1:00–4:00 PM, and you need to register at least 20 minutes before the end of each session. Reservations are generally unnecessary, but higher-offering prayer services held in the main hall must be booked in advance. Some times are unavailable because of rites, and no prayer services are accepted on December 30 and 31 (in 2026 the shrine also announced that amulets and talismans would not be offered on those days, for a major cleaning).
+## Tips for Visiting
 
-As for goshuin, the official site's menu has an "amulets and goshuin" (お守り・御朱印) item, but the fee and hours for the Kusado Inari Shrine goshuin are not stated. A 2017 notice announced a Kusado Hachiman Shrine goshuin offered only in September, to coincide with its annual festival.
+The main hall is open 8:00 AM–4:00 PM, and prayer services are accepted 9:00 AM–4:00 PM. The shrine is open daily and admission is free. No prayer services are accepted on December 30 and 31. Ask the shrine (084-951-2030) about prayer services and goshuin.
 
-According to the official access page, omikuji fortune slips can be drawn at any time to the right of the offering box, and cashless and smartphone payments are accepted (some payment apps need to be downloaded beforehand).
+It is 10 minutes by car from the south exit of JR Fukuyama Station, and parking is free with 100 spaces. There is a separate lot for those having their car purified, so check the signs. Large vehicles use the marked spaces in the second lot.
 
-By car it is about 10 minutes from JR Fukuyama Station, and there are about 100 parking spaces. There is a dedicated spot for car purification, so follow the signs on site. Large vehicles use the marked spaces in the second lot, and tour buses should contact the shrine in advance. Visitors from far away are also advised to use public transport via JR Fukuyama Station.
+## Annual Events
 
-## Annual Festivals
+- **New Year visit (January)**: said to draw 300,000 to 500,000 people.
 
-- **New Year's visit (January)**: A Fukuyama tourism website says the crowds are put at anywhere from 300,000 to 500,000 people. For New Year 2027, the shrine announced that the main hall is open 0:00–5:00 PM on January 1 and 8:00 AM–5:00 PM on January 2 and 3.
-- **Setsubun Festival**: In 2026 it was held on February 3, with bean throwing twice, at 11:00 AM and 2:00 PM.
-- **卯之大祭 (May)**: In 2026 it was held on May 9–10, with the 御福くじ lottery and the Konkon procession. The procession is cancelled in rain.
-- **Nagoshi no Oharae summer purification (June)**: In 2018 it was held on June 30. In 2020 passing through the chinowa ring was offered from June 30 to July 5.
-- **Kusado Hachiman Shrine annual festival (September)**: In 2019 there was an eve festival on September 7 (with offerings including Bitchu kagura), followed by the annual festival and a mikoshi procession on the 8th.
+Opening hours and event dates can change, so check <a href="https://kusadoinari.com/" target="_blank" rel="noopener noreferrer">the shrine's official site</a> before you go.
 
-Dates vary by year, so check <a href="https://kusadoinari.com/" target="_blank" rel="noopener noreferrer">the shrine's official site</a> before you go.
+## Nearby Food and Sights
 
-## Nearby Food & Sightseeing
-
-- <a href="https://www.google.com/maps/search/?api=1&query=Myooin%20Temple%2C%20Kusadocho%2C%20Fukuyama%2C%20Hiroshima" target="_blank" rel="noopener noreferrer"><strong>Myoo-in</strong></a>: The neighboring temple for which Kusado Inari Shrine once served as guardian shrine. Both its main hall and its five-story pagoda are National Treasures.
-- <a href="https://www.google.com/maps/search/?api=1&query=Hiroshima%20Prefectural%20Museum%20of%20History%2C%20Fukuyama" target="_blank" rel="noopener noreferrer"><strong>Fukuyama Kusado Sengen Museum (Hiroshima Prefectural Museum of History)</strong></a>: Its exhibits include a full-size reconstruction of the streets of Kusado Sengen, a medieval settlement that lay buried in the Ashida River. It is about 400 m west of the north exit of JR Fukuyama Station and is closed on Mondays and over the year-end and New Year holidays.
-- <a href="https://www.google.com/maps/search/?api=1&query=Fukuyama%20Castle%2C%20Marunouchi%2C%20Fukuyama%2C%20Hiroshima" target="_blank" rel="noopener noreferrer"><strong>Fukuyama Castle</strong></a>: The castle built by Mizuno Katsunari, just north of JR Fukuyama Station. Together with the shrine, it lets you trace places connected with the Mizuno family.
+- <a href="https://www.google.com/maps/search/?api=1&query=%E6%98%8E%E7%8E%8B%E9%99%A2%20%E5%BA%83%E5%B3%B6%E7%9C%8C%E7%A6%8F%E5%B1%B1%E5%B8%82%E8%8D%89%E6%88%B8%E7%94%BA1473" target="_blank" rel="noopener noreferrer"><strong>Myoo-in</strong></a>: a historic temple of the Daikaku-ji branch of Shingon Buddhism, whose main hall and five-story pagoda are both National Treasures. It is said to have been opened by Kobo Daishi in 807 (Daido 2).
+- <a href="https://www.google.com/maps/search/?api=1&query=%E3%81%B5%E3%81%8F%E3%82%84%E3%81%BE%E8%8D%89%E6%88%B8%E5%8D%83%E8%BB%92%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0%20%E5%BA%83%E5%B3%B6%E7%9C%8C%E7%AB%8B%E6%AD%B4%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A8%20%E7%A6%8F%E5%B1%B1%E5%B8%82%E8%A5%BF%E7%94%BA" target="_blank" rel="noopener noreferrer"><strong>Fukuyama Kusado Sengen Museum (Hiroshima Prefectural Museum of History)</strong></a>: a museum centered on the Kusado Sengen site, a medieval town found on a sandbar in the Ashida River, with a full-size reconstruction of its streets. About 400 m west of the north exit of JR Fukuyama Station; closed Mondays (the next day if Monday is a holiday) and over the New Year period.
+- <a href="https://www.google.com/maps/search/?api=1&query=%E7%A6%8F%E5%B1%B1%E5%9F%8E%20%E5%BA%83%E5%B3%B6%E7%9C%8C%E7%A6%8F%E5%B1%B1%E5%B8%82%E4%B8%B8%E4%B9%8B%E5%86%85" target="_blank" rel="noopener noreferrer"><strong>Fukuyama Castle</strong></a>: a castle built by Mizuno Katsunari, very close to JR Fukuyama Station.
