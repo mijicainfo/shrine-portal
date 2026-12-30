@@ -16,7 +16,7 @@ shrines:
 
 Les sirènes d'alerte aérienne ne la faisaient plus sursauter. Le riz était rare, et dans les bols il y avait plus de patates que de grains. Son père, parti au front, n'était pas revenu, et aucune lettre n'arrivait.
 
-Le 6 août, une bombe d'un genre nouveau fut lâchée sur Hiroshima. Le 8, l'Union soviétique déclara la guerre, et le 9, elle passa à l'attaque. Le même jour, une bombe atomique tomba également sur Nagasaki.
+Le 6 août, une arme nouvelle, la bombe atomique, fut lâchée sur Hiroshima. Le 8, l'Union soviétique déclara la guerre, et le 9, elle passa à l'attaque. Le même jour, une bombe atomique tomba également sur Nagasaki.
 
 Les voix des adultes se faisaient de plus en plus basses.
 

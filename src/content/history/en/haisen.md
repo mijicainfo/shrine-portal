@@ -16,7 +16,7 @@ shrines:
 
 She was no longer startled by the air-raid sirens. Rice was scarce, and there was more potato than rice in her bowl. Her father had gone to the front and not come back, and no letters came.
 
-On August 6 a new kind of bomb was dropped on Hiroshima. On the 8th the Soviet Union declared war, and on the 9th it invaded. That same day an atomic bomb was dropped on Nagasaki as well.
+On August 6 a new weapon, the atomic bomb, was dropped on Hiroshima. On the 8th the Soviet Union declared war, and on the 9th it invaded. That same day an atomic bomb was dropped on Nagasaki as well.
 
 The grown-ups' voices grew smaller and smaller.
 

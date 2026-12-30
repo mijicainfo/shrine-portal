@@ -16,7 +16,7 @@ shrines:
 
 Las sirenas de alarma antiaérea ya no la asustaban. El arroz escaseaba, y en el cuenco había más boniato que otra cosa. Su padre se había ido al frente y no llegaban cartas.
 
-El 6 de agosto cayó sobre Hiroshima una bomba de un tipo nuevo. El día 8, la Unión Soviética declaró la guerra, y el 9 invadió. Ese mismo día, una bomba atómica cayó también sobre Nagasaki.
+El 6 de agosto cayó sobre Hiroshima un arma nueva: la bomba atómica. El día 8, la Unión Soviética declaró la guerra, y el 9 invadió. Ese mismo día, una bomba atómica cayó también sobre Nagasaki.
 
 Las voces de los mayores se hacían cada vez más bajas.
 
