@@ -43,6 +43,16 @@ export interface UpdateEntry {
 // translated line per locale (and an optional `href`).
 export const updates: UpdateEntry[] = [
   {
+    date: '2026-12-31',
+    category: 'other',
+    note: {
+      ja: '京都の神社を半日で巡る参拝コース（東山・岡崎）と、5社の「参拝早見欄」を公開しました',
+      en: 'New (Japanese pages): a half-day shrine walk in Kyoto and at-a-glance visit boxes for five shrines',
+      onlyLangs: ['ja'],
+      href: '/travel/kyoto/',
+    },
+  },
+  {
     date: '2026-12-30',
     category: 'other',
     note: {

@@ -1,0 +1,19 @@
+---
+// 半日コースに入っている神社のページ（日本語版）から、旅行ページ内のコースへ直接リンクする。
+import { kyotoCourse } from '../data/kyotoCourse';
+
+interface Props {
+  shrineId: string;
+}
+
+const inCourse = kyotoCourse.stops.some((s) => s.id === Astro.props.shrineId);
+---
+
+{inCourse && (
+  <aside class="mt-8 rounded-2xl border border-shrine-gold/30 bg-white p-5" data-link-block="kyoto-course-link">
+    <h2 class="font-serif-jp text-lg font-bold text-shrine-ink">この神社を含む参拝コース</h2>
+    <p class="mt-2 text-sm">
+      <a href={`/travel/kyoto/#${kyotoCourse.id}`} class="text-shrine-vermillion-dark underline hover:text-shrine-vermillion">{kyotoCourse.title}</a>
+    </p>
+  </aside>
+)}

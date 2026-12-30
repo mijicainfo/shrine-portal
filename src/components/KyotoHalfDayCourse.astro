@@ -1,0 +1,70 @@
+---
+// 京都の旅行ページ（日本語版）の半日参拝コース。歩きながら見られるよう、冒頭に出発地・順番・所要時間をまとめる。
+import { kyotoCourse as c } from '../data/kyotoCourse';
+
+const [y, m, d] = c.confirmedOn.split('-').map(Number);
+const linkClass = 'text-shrine-vermillion underline hover:text-shrine-vermillion-dark';
+---
+
+<section id={c.id} class="mb-12 scroll-mt-24" aria-labelledby={`${c.id}-title`} data-link-block="kyoto-course">
+  <h2 id={`${c.id}-title`} class="font-serif-jp text-xl font-bold text-shrine-ink">{c.title}</h2>
+
+  <div class="mt-4 rounded-2xl border border-shrine-vermillion/40 bg-white p-4 text-sm sm:p-5">
+    <dl class="space-y-2">
+      <div><dt class="inline font-bold text-shrine-vermillion-dark">出発地：</dt><dd class="inline">{c.start}</dd></div>
+      <div>
+        <dt class="font-bold text-shrine-vermillion-dark">順番：</dt>
+        <dd class="mt-1">
+          {c.stops.map((s, i) => `${'①②③'[i]} ${s.name}`).join(' → ')} → {c.goal}
+        </dd>
+      </div>
+      <div><dt class="inline font-bold text-shrine-vermillion-dark">所要時間の目安：</dt><dd class="inline">{c.total}</dd></div>
+      <div><dt class="inline font-bold text-shrine-vermillion-dark">出発の目安：</dt><dd class="inline">{c.departure}</dd></div>
+    </dl>
+  </div>
+
+  <ol class="mt-4 space-y-3 text-sm">
+    {c.stops.map((s, i) => (
+      <li>
+        <p class="mb-2 pl-4 text-shrine-ink-soft">↓ {s.legBefore}</p>
+        <div class="rounded-2xl border border-shrine-gold/30 bg-white p-4 sm:p-5">
+          <h3 class="font-serif-jp text-lg font-bold text-shrine-ink">
+            {'①②③'[i]} <a href={`/shrines/${s.id}/`} class="underline hover:text-shrine-vermillion">{s.name}</a>
+          </h3>
+          <dl class="mt-2 space-y-2 text-shrine-ink-soft">
+            <div><dt class="font-bold text-shrine-ink">見ておきたいもの</dt><dd>{s.see}</dd></div>
+            <div><dt class="font-bold text-shrine-ink">参拝できる時間</dt><dd>{s.hours}</dd></div>
+            <div><dt class="font-bold text-shrine-ink">御朱印の受付</dt><dd>{s.goshuin}</dd></div>
+            <div><dt class="font-bold text-shrine-ink">参拝の目安</dt><dd>{s.stay}</dd></div>
+          </dl>
+          <p class="mt-3 flex flex-wrap gap-x-4 gap-y-1">
+            <a href={`/shrines/${s.id}/`} class={`${linkClass} py-1`}>{s.name}のページ →</a>
+            <a href={s.official} target="_blank" rel="noopener noreferrer" class={`${linkClass} py-1`}>公式案内 ↗</a>
+          </p>
+        </div>
+      </li>
+    ))}
+  </ol>
+  <p class="mt-3 pl-4 text-sm text-shrine-ink-soft">↓ {c.legAfter}</p>
+
+  <div class="mt-5 rounded-2xl border border-shrine-gold/30 bg-shrine-paper-dark p-4 text-sm sm:p-5">
+    <h3 class="font-bold text-shrine-ink">この順番で回る理由</h3>
+    <ul class="mt-2 list-disc space-y-1 pl-5 text-shrine-ink-soft">
+      {c.reasons.map((r) => <li>{r}</li>)}
+    </ul>
+    <h3 class="mt-4 font-bold text-shrine-ink">{c.newYear.heading}</h3>
+    <ul class="mt-2 list-disc space-y-1 pl-5 text-shrine-ink-soft">
+      {c.newYear.items.map((r) => <li>{r}</li>)}
+    </ul>
+  </div>
+
+  <div class="mt-4 text-xs text-shrine-ink-soft">
+    <p>情報確認日：{y}年{m}月{d}日。徒歩の分数は地図の徒歩ルートによる目安、参拝の目安は当サイトで見積もった時間です。</p>
+    <p class="mt-1">公式案内：</p>
+    <ul>
+      {c.sources.map((s) => (
+        <li><a href={s.url} target="_blank" rel="noopener noreferrer" class={`${linkClass} inline-block py-0.5`}>{s.label} ↗</a></li>
+      ))}
+    </ul>
+  </div>
+</section>

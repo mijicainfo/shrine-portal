@@ -5,6 +5,7 @@ import Layout from '../layouts/Layout.astro';
 import ShrineCard from './ShrineCard.astro';
 import PrepSection from './PrepSection.astro';
 import TripWideBanner from './TripWideBanner.astro';
+import KyotoHalfDayCourse from './KyotoHalfDayCourse.astro';
 import { showTripBanners } from '../data/tripcom';
 import { destinations, travelText, type Lang } from '../data/monetization';
 import { getDestinationShrines } from '../lib/travel';
@@ -49,6 +50,8 @@ const title = travelText.pageTitle(name)[lang];
   </section>
 
   <div class="mx-auto max-w-6xl px-4 py-10 sm:px-6">
+    {lang === 'ja' && dest.slug === 'kyoto' && <KyotoHalfDayCourse />}
+
     <section aria-labelledby="travel-shrines">
       <h2 id="travel-shrines" class="font-serif-jp text-xl font-bold text-shrine-ink">
         {travelText.shrinesHeading[lang]}

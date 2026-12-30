@@ -17,6 +17,8 @@ import VisitPractical from '../../components/VisitPractical.astro';
 import FeaturedInGuides from '../../components/FeaturedInGuides.astro';
 import PrepSection from '../../components/PrepSection.astro';
 import XFollow from '../../components/XFollow.astro';
+import VisitQuickFacts from '../../components/VisitQuickFacts.astro';
+import CourseLink from '../../components/CourseLink.astro';
 import { Image, getImage } from 'astro:assets';
 import { render } from 'astro:content';
 import { buildShrineDescription, buildShrineStructuredData, buildFaqStructuredData } from '../../lib/seo';
@@ -96,6 +98,8 @@ const faqStructuredData = data.faq.length > 0 ? buildFaqStructuredData(data.faq)
     )}
   </section>
 
+  <VisitQuickFacts shrineId={shrine.id} address={data.address} />
+
   <TripBar mode="shrine" shrineName={data.name} city={data.city} prefecture={data.prefecture} bookingCity={data.bookingCity} bookingPrefecture={data.bookingPrefecture} trip={trip} />
 
   <PhotoGallery photos={photos} />
@@ -133,6 +137,7 @@ const faqStructuredData = data.faq.length > 0 ? buildFaqStructuredData(data.faq)
 
       <XFollow />
 
+      <CourseLink shrineId={shrine.id} />
       <FeaturedInGuides shrineId={shrine.id} />
       <RelatedShrines shrines={relatedShrines} heading="関連する神社" />
 
@@ -146,7 +151,7 @@ const faqStructuredData = data.faq.length > 0 ? buildFaqStructuredData(data.faq)
         <VisitedButton shrineId={shrine.id} />
       </div>
 
-      <div class="mt-6 rounded-2xl border border-shrine-gold/30 bg-white p-6 shadow-sm">
+      <div id="basic-info" class="mt-6 scroll-mt-24 rounded-2xl border border-shrine-gold/30 bg-white p-6 shadow-sm">
         <h2 class="font-serif-jp text-lg font-bold text-shrine-ink">基本情報</h2>
         <dl class="mt-4 space-y-4 text-sm">
           {data.deities.length > 0 && (
@@ -207,7 +212,7 @@ const faqStructuredData = data.faq.length > 0 ? buildFaqStructuredData(data.faq)
       <VisitPractical visit={data.visit} />
 
       {data.goshuin && (
-        <div class="mt-6 rounded-2xl border border-shrine-gold/30 bg-shrine-vermillion-light p-6">
+        <div id="goshuin-info" class="mt-6 scroll-mt-24 rounded-2xl border border-shrine-gold/30 bg-shrine-vermillion-light p-6">
           <h2 class="font-serif-jp text-lg font-bold text-shrine-vermillion-dark">御朱印情報</h2>
           <dl class="mt-4 space-y-3 text-sm">
             <div>
@@ -236,7 +241,7 @@ const faqStructuredData = data.faq.length > 0 ? buildFaqStructuredData(data.faq)
         </div>
       )}
 
-      <div class="mt-6">
+      <div id="map" class="mt-6 scroll-mt-24">
         <h2 class="mb-3 font-serif-jp text-lg font-bold text-shrine-ink">地図</h2>
         <GoogleMap query={`${data.name} ${data.address}`} />
       </div>
