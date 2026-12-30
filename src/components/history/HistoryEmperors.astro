@@ -30,10 +30,12 @@ const data = chapterEmperors(Astro.props.id, Astro.props.lang);
         ))}
       </ul>
     )}
+    {data.femaleNote && <p class="mt-3 text-xs leading-relaxed text-shrine-ink-soft">{data.femaleNote}</p>}
     {data.north && (
-      <p class="mt-3 text-xs leading-relaxed text-shrine-ink-soft">
-        {data.north.heading}：{data.north.items.join(' / ')}
-      </p>
+      <div class="mt-3 text-xs leading-relaxed text-shrine-ink-soft">
+        <p>{data.north.heading}：{data.north.items.join(' / ')}</p>
+        <p class="mt-1">{data.north.note}</p>
+      </div>
     )}
   </section>
 )}

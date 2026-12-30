@@ -47,6 +47,26 @@ const RANGES: Record<string, [number, number]> = {
 // 中国語（繁体字）の字形
 const ZH: Record<string, string> = { 徳: '德', 霊: '靈', 応: '應', 顕: '顯', 継: '繼', 体: '體', 斉: '齊', 称: '稱', 円: '圓', 条: '條', 亀: '龜', 桜: '櫻', 厳: '嚴' };
 
+// 北朝とは何かの短い説明（北朝の一覧の下に出す）
+const NORTH_NOTE: Record<Lang, string> = {
+  ja: '北朝は、朝廷が二つに分かれた時代（1336〜1392年）の京都側の天皇で、足利氏が支えました。1392年に南北は一つになりました。今の公式な代数には含まれませんが、今の皇室は血筋のうえでは北朝の流れです。',
+  en: 'The Northern Court was the Kyoto side in the period when the imperial court was split in two (1336–1392), and it was backed by the Ashikaga family. The two courts were reunited in 1392. Its emperors are not counted in today’s official numbering, yet today’s imperial family descends by blood from the Northern line.',
+  zh: '北朝是朝廷一分為二的時代（1336～1392年）中，京都一方的天皇，由足利氏支持。1392年南北合一。現在的正式代數不包含北朝天皇，不過就血統而言，今日的皇室出自北朝一脈。',
+  es: 'La Corte del Norte era la de Kioto en la época en que la corte imperial estuvo dividida en dos (1336-1392), y la apoyaba el clan Ashikaga. Ambas cortes se unificaron en 1392. Sus emperadores no se cuentan en la numeración oficial actual, pero la familia imperial de hoy desciende por sangre de la línea del Norte.',
+  fr: 'La Cour du Nord était celle de Kyoto à l’époque où la cour impériale était divisée en deux (1336-1392) ; les Ashikaga la soutenaient. Les deux cours furent réunies en 1392. Ses empereurs ne figurent pas dans la numérotation officielle actuelle, mais la famille impériale d’aujourd’hui descend par le sang de la lignée du Nord.',
+  ko: '북조는 조정이 둘로 나뉘었던 시대(1336~1392년)의 교토 쪽 천황으로, 아시카가 가문이 뒷받침했습니다. 1392년에 남북은 하나가 되었습니다. 오늘날의 공식 대수에는 들어가지 않지만, 지금의 황실은 혈통상 북조의 흐름입니다.',
+};
+
+// 女性天皇がいる章の一覧の下に出す説明
+const FEMALE_NOTE: Record<Lang, string> = {
+  ja: "女性天皇は、これまでに8人（10代）います。全員が、父方をたどると天皇につながる「男系」の天皇です。母方だけで皇統につながる「女系天皇」は、これまでに例がありません。",
+  en: "There have been eight female emperors (ten reigns). All of them belonged to the male line: traced through their fathers, they go back to an emperor. There has never been a female-line emperor, one linked to the imperial line only through the mother.",
+  zh: "歷史上的女性天皇共有8位（10代）。她們全都是「男系」天皇，即沿父系可上溯至天皇。僅經由母系承繼皇統的「女系天皇」，至今沒有先例。",
+  es: "Ha habido ocho mujeres en el trono (diez reinados). Todas eran de línea masculina: por parte de padre descendían de un emperador. Nunca ha habido un monarca de línea femenina, unido a la dinastía solo por parte de madre.",
+  fr: "Huit femmes ont régné, pour dix règnes. Toutes appartenaient à la lignée masculine : par leur père, elles descendaient d’un empereur. Il n’y a jamais eu de souverain de lignée féminine, rattaché à la dynastie par la mère seulement.",
+  ko: "지금까지 여성 천황은 8명(10대)입니다. 모두 아버지 쪽을 거슬러 올라가면 천황에 이어지는 '남계' 천황입니다. 어머니 쪽으로만 황통에 이어지는 '여계 천황'은 지금까지 예가 없습니다.",
+};
+
 const UI: Record<Lang, { between: string; during: string; early: string; earlyNote: string; female: string; north: string; retired: string; current: string }> = {
   ja: { between: 'この間の天皇（かっこ内は即位の年）', during: 'この時代の天皇（かっこ内は即位の年）', early: '神武天皇から崇峻天皇まで（初代〜第32代）', earlyNote: 'このころの年代は伝承で、歴史の年代とは考えられていません。', female: '※女性天皇', north: '同じ時期の北朝', retired: '上皇陛下（平成）', current: '天皇陛下（令和）' },
   en: { between: 'Emperors of this period (year of accession)', during: 'Emperor of this period (year of accession)', early: 'From Emperor Jimmu to Emperor Sushun (1st to 32nd)', earlyNote: 'The dates of these early reigns come from legend and are not regarded as historical.', female: '※female emperor', north: 'Northern Court in the same period', retired: 'His Majesty the Emperor Emeritus (Heisei)', current: 'His Majesty the Emperor (Reiwa)' },
@@ -84,7 +104,8 @@ export function chapterEmperors(id: string, lang: Lang) {
     early,
     heading: early ? ui.early : id === 'haisen' ? ui.during : ui.between,
     note: early ? ui.earlyNote : undefined,
+    femaleNote: !early && list.some((e) => e.female) ? FEMALE_NOTE[lang] : undefined,
     items: list.map((e) => ({ text: label(e, lang), mark: e.female ? ui.female : undefined })),
-    north: id === 'genko' ? { heading: ui.north, items: north.map((e) => label(e, lang)) } : undefined,
+    north: id === 'genko' ? { heading: ui.north, items: north.map((e) => label(e, lang)), note: NORTH_NOTE[lang] } : undefined,
   };
 }
