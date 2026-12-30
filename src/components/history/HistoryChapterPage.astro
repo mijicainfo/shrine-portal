@@ -39,7 +39,11 @@ const shrines = (
 ).filter((s) => s.shrine);
 
 // 序章と第1〜11章は、本文の最後の h3 が「次の章まで」。神社カードをその前に置くため、そこで分ける
-const html = chapter.rendered?.html ?? '';
+const full = chapter.rendered?.html ?? '';
+// h2 から後ろは、年表（次の章まで）に続けて読む場面。分けておき、年表の下に表示する
+const sceneAt = full.indexOf('<h2');
+const html = sceneAt > 0 ? full.slice(0, sceneAt) : full;
+const scene = sceneAt > 0 ? full.slice(sceneAt) : '';
 const bridgeAt = data.order <= 11 ? html.lastIndexOf('<h3') : -1;
 let main = bridgeAt > 0 ? html.slice(0, bridgeAt) : html;
 const bridge = bridgeAt > 0 ? html.slice(bridgeAt) : '';
@@ -104,6 +108,8 @@ const proseClass =
     )}
 
     {bridge && <div class:list={[proseClass, 'mt-10 rounded-2xl border border-shrine-gold/30 bg-shrine-paper-dark px-5 py-2']} set:html={bridge} />}
+
+    {scene && <div class:list={[proseClass, 'mt-10 prose-h2:text-xl']} set:html={scene} />}
 
     <nav class="mt-10 grid gap-3 sm:grid-cols-2" data-link-block="history-nav">
       {prev ? (

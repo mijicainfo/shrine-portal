@@ -66,4 +66,41 @@ Le patron écrasa la neige du bout du pied et haussa les épaules. « Va savoir.
 - **1931 et 1937** : après l'incident de Mandchourie commence une guerre totale contre la Chine (la guerre sino-japonaise).
 - **1941** : début de la guerre contre les États-Unis, la Grande-Bretagne et d'autres pays (la guerre du Pacifique).
 
+## Des matins de l’autre côté de la mer
+
+Les années 1910 et 1937 de la liste ci-dessus ont aussi été vécues de l’autre côté de la mer. Voici deux de ces matins : celui de Min-su, un garçon de Hanseong (l’actuelle Séoul), et celui de Lin, une fillette de Shanghai.
+
+### I. Hanseong, août 1910
+
+Min-su, le fils du marchand de pinceaux, balayait devant la boutique quand on colla une affiche sur le mur d’en face. Les adultes la lisaient sans un mot. Un gendarme japonais se tenait à côté.
+
+« Père, qu’est-ce qui est écrit ? »
+
+Son père leva longtemps les yeux vers le papier.
+
+« Que ce pays devient une partie du Japon. »
+
+« Alors je vais être japonais ? »
+
+Son père ne répondit pas. Il referma à moitié la porte de la boutique. Ce soir-là, il apprit à son fils ses lettres plus longtemps que d’habitude.
+
+« Ceci est ton nom. Ne l’oublie pas. »
+
+### II. Shanghai, août 1937
+
+Tenant son petit frère par la main, Lin était prise dans le flot des gens qui se pressaient vers le pont. Le canon tonnait dans leur dos. Sa mère ne serrait contre elle qu’un sac de riz et la tablette funéraire de la grand-mère.
+
+« Quand est-ce qu’on pourra rentrer ? »
+
+Sa mère ne se retourna pas.
+
+« Nous y penserons quand nous aurons traversé le pont. »
+
+> **Histoire et fiction dans cette scène**
+>
+> - Min-su, Lin et leurs familles sont des personnages inventés.
+> - En 1919, le mouvement du 1er Mars pour l’indépendance s’étendit en Corée ; l’armée et la police japonaises le réprimèrent.
+> - Aucune élection de membres de la Diète impériale n’eut lieu en Corée.
+> - Pendant la bataille de Shanghai, de nombreux habitants se réfugièrent dans les concessions étrangères (des quartiers administrés par d’autres pays).
+
 **Vers le chapitre suivant :** la guerre s'éternise, le Japon est acculé, et arrive l'été 1945.

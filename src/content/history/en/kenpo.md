@@ -66,4 +66,41 @@ The man nudged the snow apart with the tip of his foot and shrugged. "Who knows?
 - **1931 and 1937**: The Manchurian Incident is followed by all-out war with China (the Second Sino-Japanese War).
 - **1941**: War begins with the United States, Britain and other nations (the Pacific War).
 
+## Mornings Across the Sea
+
+The years 1910 and 1937 in the list above were also lived through on the other side of the sea. Here are two of those mornings: one seen by Min-su, a boy in Hanseong (today’s Seoul), the other by Lin, a girl in Shanghai.
+
+### I. Hanseong, August 1910
+
+Min-su, the brush seller’s son, was sweeping in front of the shop when a notice was pasted on the wall across the street. The grown-ups read it in silence. A Japanese military policeman stood beside it.
+
+"Father, what does it say?"
+
+His father gazed up at the paper for a long time.
+
+"This country is to become part of Japan."
+
+"Then will I be Japanese?"
+
+His father did not answer. He closed the shop door halfway. That night he taught his son his letters for longer than usual.
+
+"This is your name. Do not forget it."
+
+### II. Shanghai, August 1937
+
+Holding her little brother’s hand, a girl named Lin was caught in a wave of people pushing toward the bridge. Guns boomed behind them. All her mother carried was a bag of rice and Grandmother’s memorial tablet.
+
+"When can we go home?"
+
+Her mother did not look back.
+
+"We will think about that once we are across the bridge."
+
+> **Fact and Fiction in This Scene**
+>
+> - Min-su, Lin and their families are fictional.
+> - In 1919 the March First Movement for independence spread across Korea, and Japanese troops and police suppressed it.
+> - No elections for members of the Imperial Diet were held in Korea.
+> - During the battle of Shanghai, many residents fled into the foreign settlements (districts run by foreign powers).
+
 **Next chapter:** The war drags on, Japan is driven into a corner, and the summer of 1945 arrives.
