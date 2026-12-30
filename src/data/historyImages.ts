@@ -109,6 +109,22 @@ const alts: Record<string, Record<Lang, string>> = {
     fr: 'Un garçon avec son cartable passe près d’un torii ; au loin, la ville, un Shinkansen et le mont Fuji',
     ko: '책가방을 멘 소년이 도리이 곁을 걷고, 마을과 신칸센 너머로 후지산이 솟아 있는 모습',
   },
+  isshi: {
+    ja: '大雨の朝の宮殿で、槍を握る中大兄と弓を持つ鎌足が、柱の陰に身を潜める',
+    en: 'On a morning of heavy rain, Naka no Oe with a spear and Kamatari with a bow crouch behind a palace pillar',
+    zh: '大雨的早晨，持槍的中大兄與持弓的鎌足潛伏在宮殿的柱子後方',
+    es: 'En una mañana de lluvia torrencial, Naka no Oe, con una lanza, y Kamatari, con un arco, se ocultan tras una columna del palacio',
+    fr: 'Par un matin de pluie battante, Naka no Oe, une lance à la main, et Kamatari, avec son arc, se cachent derrière un pilier du palais',
+    ko: '큰비가 내리는 아침, 창을 쥔 나카노오에와 활을 든 가마타리가 궁전 기둥 뒤에 몸을 숨긴 모습',
+  },
+  michinaga: {
+    ja: '満月の夜の宴で、道長が庇のきわに立って月を見上げ、杯を手にした実資が座って見つめる',
+    en: 'At a banquet on a full-moon night, Michinaga stands at the edge of the veranda gazing at the moon while Sanesuke sits watching, cup in hand',
+    zh: '滿月之夜的宴席上，道長站在廊邊仰望明月，實資手持酒杯坐著凝視',
+    es: 'En un banquete una noche de luna llena, Michinaga, de pie al borde de la galería, contempla la luna mientras Sanesuke lo observa sentado, con una copa en la mano',
+    fr: 'Lors d’un banquet par une nuit de pleine lune, Michinaga, debout au bord de la galerie, contemple la lune tandis que Sanesuke l’observe, assis, une coupe à la main',
+    ko: '보름달이 뜬 밤의 연회에서 미치나가가 툇마루 끝에 서서 달을 올려다보고, 사네스케가 술잔을 든 채 앉아 바라보는 모습',
+  },
 };
 
 export function historyImage(id: string, lang: Lang) {
