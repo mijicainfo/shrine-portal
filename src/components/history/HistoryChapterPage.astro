@@ -4,6 +4,7 @@ import { Image, getImage } from 'astro:assets';
 import Layout from '../../layouts/Layout.astro';
 import ShrineCard from '../ShrineCard.astro';
 import XFollow from '../XFollow.astro';
+import AdSlot from '../AdSlot.astro';
 import HistoryRouteMap from './HistoryRouteMap.astro';
 import HistoryEmperors from './HistoryEmperors.astro';
 import { historyText } from '../../data/historyText';
@@ -45,7 +46,15 @@ const html = chapter.rendered?.html ?? '';
 const emperorsFirst = id === 'kenpo';
 const bridgeAt = data.order <= 11 ? html.lastIndexOf('<h3') : -1;
 let main = bridgeAt > 0 ? html.slice(0, bridgeAt) : html;
-const bridge = bridgeAt > 0 ? html.slice(bridgeAt) : '';
+let bridge = bridgeAt > 0 ? html.slice(bridgeAt) : '';
+
+// 第11章は「次の章へ」の段落を、第12章へのリンクのすぐ上に置く
+let closing = '';
+const closingAt = id === 'kenpo' ? bridge.lastIndexOf('<p><strong>') : -1;
+if (closingAt > 0) {
+  closing = bridge.slice(closingAt);
+  bridge = bridge.slice(0, closingAt);
+}
 
 // 第1章は、舞台の説明（最初の段落）のあとに地図を入れる
 let lead = '';
@@ -114,21 +123,26 @@ const proseClass =
 
     <nav class="mt-10 grid gap-3 sm:grid-cols-2" data-link-block="history-nav">
       {prev ? (
-        <a href={`${base}/history/${prev.id}/`} class="rounded-2xl border border-shrine-gold/30 bg-white p-4 transition hover:border-shrine-vermillion">
+        <a href={`${base}/history/${prev.id}/`} class:list={['rounded-2xl border border-shrine-gold/30 bg-white p-4 transition hover:border-shrine-vermillion', closing && 'sm:self-end']}>
           <span class="text-xs text-shrine-ink-soft">← {t.prev}{paren(labelOf(prev.data.order))}</span>
           <span class="mt-1 block font-serif-jp text-sm font-bold text-shrine-ink">{prev.data.title}</span>
         </a>
       ) : <span class="hidden sm:block" />}
       {next && (
-        <a href={`${base}/history/${next.id}/`} class="rounded-2xl border border-shrine-vermillion bg-shrine-vermillion-light p-4 text-right transition hover:shadow-md">
-          <span class="text-xs text-shrine-vermillion-dark">{t.next}{paren(labelOf(next.data.order))} →</span>
-          <span class="mt-1 block font-serif-jp text-sm font-bold text-shrine-ink">{next.data.title}</span>
-        </a>
+        <div class="flex flex-col gap-3">
+          {closing && <div class:list={[proseClass, '[&_p]:my-0']} set:html={closing} />}
+          <a href={`${base}/history/${next.id}/`} class="rounded-2xl border border-shrine-vermillion bg-shrine-vermillion-light p-4 text-right transition hover:shadow-md">
+            <span class="text-xs text-shrine-vermillion-dark">{t.next}{paren(labelOf(next.data.order))} →</span>
+            <span class="mt-1 block font-serif-jp text-sm font-bold text-shrine-ink">{next.data.title}</span>
+          </a>
+        </div>
       )}
     </nav>
     <p class="mt-5 text-center text-sm">
       <a href={`${base}/history/`} class="text-shrine-vermillion hover:underline">{t.backToIndex}</a>
     </p>
+
+    <AdSlot placement="history-end" />
 
     <XFollow />
   </article>
