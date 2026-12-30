@@ -59,4 +59,5 @@ export const benefitTranslations: Record<string, string> = {
   子育て: 'Child Rearing',
   工事安全: 'Safety in Construction',
   良縁: 'Good Relationships & Matchmaking',
+  温泉守護: 'Hot Spring Protection',
 };

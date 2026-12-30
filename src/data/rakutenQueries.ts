@@ -145,4 +145,7 @@ export const rakutenQueryOverrides: Record<string, string> = {
   '高麗神社 埼玉県日高市': '埼玉県 飯能市', // 17件 koma-jinja（日高市は5件のため隣接の飯能市）
   '丹生川上神社（中社） 奈良県東吉野村': '奈良県 吉野町', // 49件 niukawakami-jinja-nakasha（東吉野村は3件のため隣接の吉野町）
   '丹生川上神社 奈良県東吉野村': '奈良県 吉野町', // 49件 同上（名前の括弧なし版）
+  "磯部稲村神社 茨城県桜川市": "茨城県 筑西", // 41件 isobe-inamura-jinja
+  "丹生川上神社（下社） 奈良県下市町": "下市 奈良", // 29件 niukawakami-jinja-shimosha
+  "石上布都魂神社 岡山県赤磐市": "岡山県 岡山市", // 430件 isonokami-futsumitama-jinja
 };

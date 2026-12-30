@@ -90,7 +90,8 @@ export interface TripHotelTarget {
 export function tripCityKey(prefecture: string, city: string): string {
   const c = city.replace(/[（(].*?[）)]/g, '').trim();
   if (prefecture === '東京都') return c.endsWith('区') ? '東京都|東京都' : `東京都|${c}`;
-  const m = c.match(/^(.+?市)/);
+  // 下市町・余市町のように町村名に「市」が入る場合は、そこで切らない
+  const m = c.match(/^(.+?市)(?![町村])/);
   return `${prefecture}|${m ? m[1] : c}`;
 }
 
@@ -408,6 +409,12 @@ export const tripCityIds: Record<string, number> = {
   "埼玉県|日高市": 99235,
   "奈良県|東吉野村": 111957,
   "兵庫県|朝来市": 79356,
+  "奈良県|下市町": 111900,
+  "岡山県|赤磐市": 99481,
+  "新潟県|新潟市": 1163,
+  "富山県|射水市": 111973,
+  "鹿児島県|姶良市": 95254,
+  "大分県|別府市": 4828,
 };
 
 /**
@@ -685,4 +692,10 @@ export const tripActivityCityIds: Record<string, number> = {
   "埼玉県|日高市": 56753,
   "奈良県|東吉野村": 60753,
   "兵庫県|朝来市": 57019,
+  "奈良県|下市町": 1453179,
+  "岡山県|赤磐市": 56971,
+  "新潟県|新潟市": 1830,
+  "富山県|射水市": 56571,
+  "鹿児島県|姶良市": 57438,
+  "大分県|別府市": 57513,
 };
