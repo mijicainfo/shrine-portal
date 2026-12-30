@@ -29,7 +29,10 @@ const next = chapters[index + 1];
 const picture = historyImage(id, lang);
 // 共有したときの画像（章の絵がなければサイト共通の画像のまま）
 const ogImage = picture ? (await getImage({ src: picture.src, width: 1200, height: 630, fit: 'cover', format: 'jpg' })).src : undefined;
-const label = data.order < 1 ? t.prologue(data.order) : data.order <= 12 ? t.chapter(data.order) : t.epilogue;
+const labelOf = (order: number) => (order < 1 ? t.prologue(order) : order <= 12 ? t.chapter(order) : t.epilogue);
+const label = labelOf(data.order);
+// 前後の章のリンクに、どの章かを添える（日本語・中国語は全角かっこ）
+const paren = (text: string) => (lang === 'ja' || lang === 'zh' ? `（${text}）` : ` (${text})`);
 
 const shrines = (
   await Promise.all(data.shrines.map(async (s) => ({ note: s.note, shrine: await getPublishedEntry(shrineCollection, s.id) })))
@@ -105,13 +108,13 @@ const proseClass =
     <nav class="mt-10 grid gap-3 sm:grid-cols-2" data-link-block="history-nav">
       {prev ? (
         <a href={`${base}/history/${prev.id}/`} class="rounded-2xl border border-shrine-gold/30 bg-white p-4 transition hover:border-shrine-vermillion">
-          <span class="text-xs text-shrine-ink-soft">← {t.prev}</span>
+          <span class="text-xs text-shrine-ink-soft">← {t.prev}{paren(labelOf(prev.data.order))}</span>
           <span class="mt-1 block font-serif-jp text-sm font-bold text-shrine-ink">{prev.data.title}</span>
         </a>
       ) : <span class="hidden sm:block" />}
       {next && (
         <a href={`${base}/history/${next.id}/`} class="rounded-2xl border border-shrine-vermillion bg-shrine-vermillion-light p-4 text-right transition hover:shadow-md">
-          <span class="text-xs text-shrine-vermillion-dark">{t.next} →</span>
+          <span class="text-xs text-shrine-vermillion-dark">{t.next}{paren(labelOf(next.data.order))} →</span>
           <span class="mt-1 block font-serif-jp text-sm font-bold text-shrine-ink">{next.data.title}</span>
         </a>
       )}
