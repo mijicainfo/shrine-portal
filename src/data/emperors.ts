@@ -69,6 +69,8 @@ const label = (e: Emperor, lang: Lang) => {
   const name = e.ja === '平成' ? ui.retired : e.ja === '令和' ? ui.current : nameOf(e, lang);
   if (!e.year) return name;
   const year = lang === 'ja' || lang === 'zh' ? `（${e.year}年）` : lang === 'ko' ? `(${e.year}년)` : ` (${e.year})`;
+  // 名前がかっこで終わる（上皇陛下（平成）など）ときは、かっこを一つにまとめる
+  if (/[）)]$/.test(name)) return name.slice(0, -1) + (lang === 'ja' || lang === 'zh' ? `・${e.year}年）` : lang === 'ko' ? `, ${e.year}년)` : `, ${e.year})`);
   return name + year;
 };
 
