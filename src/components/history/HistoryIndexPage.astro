@@ -4,7 +4,9 @@ import Layout from '../../layouts/Layout.astro';
 import XFollow from '../XFollow.astro';
 import HistoryCover from './HistoryCover.astro';
 import { render } from 'astro:content';
+import { Image } from 'astro:assets';
 import { historyText } from '../../data/historyText';
+import { historyImage } from '../../data/historyImages';
 import { historyChapters, historyIntro } from '../../lib/history';
 import type { Lang } from '../../lib/content';
 
@@ -89,15 +91,24 @@ const first = byOrder.get(1);
     <section class="mt-12">
       <h2 class="font-serif-jp text-xl font-bold text-shrine-ink">{t.toc}</h2>
       <ol class="mt-4 space-y-3" data-link-block="history-toc">
-        {chapters.map((c) => (
-          <li>
-            <a href={href(c.id)} class="block rounded-2xl border border-shrine-gold/30 bg-white p-4 transition hover:-translate-y-0.5 hover:border-shrine-vermillion hover:shadow-md">
-              <span class="text-xs text-shrine-vermillion-dark">{label(c.data.order)}　{c.data.year}</span>
-              <span class="mt-1 block font-serif-jp text-lg font-bold text-shrine-ink">{c.data.title}</span>
-              <span class="mt-1 block text-sm leading-relaxed text-shrine-ink-soft">{c.data.description}</span>
-            </a>
-          </li>
-        ))}
+        {chapters.map((c) => {
+          // 絵のある章だけ小さく添える。狭い画面では説明文を絵の下に回して、横幅を使う
+          const picture = historyImage(c.id, lang);
+          return (
+            <li>
+              <a href={href(c.id)} class:list={['rounded-2xl border border-shrine-gold/30 bg-white p-4 transition hover:-translate-y-0.5 hover:border-shrine-vermillion hover:shadow-md', picture ? 'grid grid-cols-[6rem_1fr] content-start gap-x-3 sm:grid-cols-[11rem_1fr] sm:grid-rows-[auto_1fr] sm:gap-x-4' : 'block']}>
+                {picture && (
+                  <Image src={picture.src} alt="" widths={[192, 352]} sizes="(min-width: 640px) 176px, 96px" class="aspect-video h-auto w-full self-start rounded-lg object-cover sm:row-span-2" />
+                )}
+                <span class="block">
+                  <span class="text-xs text-shrine-vermillion-dark">{label(c.data.order)}　{c.data.year}</span>
+                  <span class="mt-1 block font-serif-jp text-lg font-bold leading-snug text-shrine-ink">{c.data.title}</span>
+                </span>
+                <span class:list={['mt-1 block text-sm leading-relaxed text-shrine-ink-soft', picture && 'col-span-2 sm:col-span-1']}>{c.data.description}</span>
+              </a>
+            </li>
+          );
+        })}
       </ol>
     </section>
 
