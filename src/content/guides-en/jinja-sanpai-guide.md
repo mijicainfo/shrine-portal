@@ -199,6 +199,8 @@ They differ by shrine. For example, Ise Jingu accepts visitors from 5:00 AM, and
 
 According to the Japan Tourism Agency database (the commentary on Meiji Jingu), there is no recommended amount for the offering. What matters is that you pray with sincerity.
 
+For amounts and lucky numbers, see [how much to offer at hatsumode](/en/guides/saisen-hatsumode/).
+
 ### Is it rude if I get the etiquette wrong?
 
 Fine points of etiquette can differ by shrine. Some shrines, like Izumo Taisha, use a different number of claps. What matters is that you pray with respect and gratitude. When in doubt, follow the guidance of that shrine.

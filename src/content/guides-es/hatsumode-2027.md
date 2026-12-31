@@ -53,6 +53,8 @@ La guía del temizu del Meiji Jingu indica este orden: "primero se purifican amb
 
 En la guía del Meiji Jingu, el primer paso de la oración es "primero se hace la ofrenda de dinero (saisen) y se endereza la postura". En cuanto a la vestimenta, indica que se vista "con ropa adecuada para la visita al santuario" y que se pase el tiempo con serenidad.
 
+Sobre cantidades y números de la suerte, vea [cuánto se ofrece en el hatsumode](/es/guides/saisen-hatsumode/).
+
 ### 3. Orar (dos reverencias, dos palmadas, una reverencia)
 
 Los pasos que figuran en el sitio web oficial del Santuario de Ise (Jingu) son los siguientes.

@@ -53,6 +53,8 @@ Meiji Jingu's instructions are: first wash both hands, then pour water into your
 
 Meiji Jingu's guidance gives the first step of worship as "first offer a coin, and straighten your posture." For clothing, it asks visitors to dress in a way suited to visiting a shrine and to spend their time quietly.
 
+For amounts and lucky numbers, see [how much to offer at hatsumode](/en/guides/saisen-hatsumode/).
+
 ### 3. Bow and clap: two bows, two claps, one bow
 
 The steps published on the Ise Jingu website are:

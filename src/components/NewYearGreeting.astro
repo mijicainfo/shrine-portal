@@ -6,7 +6,7 @@ const supportedLangs: Lang[] = ['en', 'zh', 'es', 'fr', 'ko'];
 const lang: Lang = supportedLangs.includes(Astro.currentLocale as Lang) ? (Astro.currentLocale as Lang) : 'ja';
 const base = lang === 'ja' ? '' : `/${lang}`;
 
-const text: Record<Lang, { eyebrow: string; title: string | string[]; body: string[]; sign: string; links: [string, string, string] }> = {
+const text: Record<Lang, { eyebrow: string; title: string | string[]; body: string[]; sign: string; links: string[] }> = {
   ja: {
     eyebrow: '2027年　丁未（ひのとひつじ）',
     title: ['新年あけまして', 'おめでとうございます'],
@@ -16,7 +16,7 @@ const text: Record<Lang, { eyebrow: string; title: string | string[]; body: stri
       '本年も、日本の神社の魅力をていねいにお届けしてまいります。どうぞよろしくお願いいたします。',
     ],
     sign: '神社 The Pantheon',
-    links: ['初詣2027ガイド', '未年の参拝ガイド', '開運カレンダー2027'],
+    links: ['初詣2027ガイド', '未年の参拝ガイド', '開運カレンダー2027', 'お賽銭はいくら？'],
   },
   en: {
     eyebrow: '2027 · Year of the Sheep (Hinoto-Hitsuji)',
@@ -27,7 +27,7 @@ const text: Record<Lang, { eyebrow: string; title: string | string[]; body: stri
       'We will keep sharing the charm of Japan’s shrines with care, and we look forward to seeing you again this year.',
     ],
     sign: 'Shrine The Pantheon',
-    links: ['Hatsumode guide 2027', 'Year of the Sheep guide', 'Auspicious Days Calendar 2027'],
+    links: ['Hatsumode guide 2027', 'Year of the Sheep guide', 'Auspicious Days Calendar 2027', 'How much to offer?'],
   },
   zh: {
     eyebrow: '2027年　丁未（羊年）',
@@ -38,7 +38,7 @@ const text: Record<Lang, { eyebrow: string; title: string | string[]; body: stri
       '新的一年，我們仍會用心介紹日本神社的魅力，還請繼續指教。',
     ],
     sign: '神社 The Pantheon',
-    links: ['2027年初詣指南', '羊年參拜指南', '2027開運日曆'],
+    links: ['2027年初詣指南', '羊年參拜指南', '2027開運日曆', '賽錢要投多少？'],
   },
   es: {
     eyebrow: '2027 · Año de la Oveja (Hinoto-Hitsuji)',
@@ -49,7 +49,7 @@ const text: Record<Lang, { eyebrow: string; title: string | string[]; body: stri
       'Seguiremos compartiendo con esmero el encanto de los santuarios de Japón. Esperamos su visita también este año.',
     ],
     sign: 'Shrine The Pantheon',
-    links: ['Guía de hatsumode 2027', 'Guía del Año de la Oveja', 'Calendario de días propicios 2027'],
+    links: ['Guía de hatsumode 2027', 'Guía del Año de la Oveja', 'Calendario de días propicios 2027', '¿Cuánto ofrecer?'],
   },
   fr: {
     eyebrow: '2027 · Année du Mouton (Hinoto-Hitsuji)',
@@ -60,7 +60,7 @@ const text: Record<Lang, { eyebrow: string; title: string | string[]; body: stri
       'Nous continuerons à vous faire découvrir avec soin le charme des sanctuaires du Japon. Au plaisir de vous retrouver cette année.',
     ],
     sign: 'Shrine The Pantheon',
-    links: ['Guide du hatsumode 2027', 'Guide de l’année du Mouton', 'Calendrier des jours fastes 2027'],
+    links: ['Guide du hatsumode 2027', 'Guide de l’année du Mouton', 'Calendrier des jours fastes 2027', 'Combien offrir ?'],
   },
   ko: {
     eyebrow: '2027년 정미년(丁未) · 양의 해',
@@ -71,11 +71,11 @@ const text: Record<Lang, { eyebrow: string; title: string | string[]; body: stri
       '올해도 일본 신사의 매력을 정성껏 전해 드리겠습니다. 잘 부탁드립니다.',
     ],
     sign: '神社 The Pantheon',
-    links: ['2027년 하쓰모데 가이드', '양의 해 참배 가이드', '2027 개운 캘린더'],
+    links: ['2027년 하쓰모데 가이드', '양의 해 참배 가이드', '2027 개운 캘린더', '사이센은 얼마?'],
   },
 };
 const t = text[lang];
-const hrefs = [`${base}/guides/hatsumode-2027/`, `${base}/guides/hitsujidoshi-2027/`, `${base}/calendar/2027/`];
+const hrefs = [`${base}/guides/hatsumode-2027/`, `${base}/guides/hitsujidoshi-2027/`, `${base}/calendar/2027/`, `${base}/guides/saisen-hatsumode/`];
 ---
 
 <section id="new-year-greeting" hidden class="mx-auto max-w-6xl px-4 pt-8 sm:px-6" aria-labelledby="new-year-title" data-link-block="new-year">

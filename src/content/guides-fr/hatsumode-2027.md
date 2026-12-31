@@ -53,6 +53,8 @@ Les indications du Meiji Jingu pour le temizu sont : « purifier d'abord les deu
 
 Dans les indications du Meiji Jingu, la première étape de la prière est : « déposer d'abord une offrande (saisen) et se tenir droit ». Pour la tenue vestimentaire, il est demandé de venir « dans une tenue convenable pour une visite au sanctuaire, et de se recueillir dans le calme ».
 
+Sur les montants et les chiffres porte-bonheur, voir [combien offrir au hatsumode](/fr/guides/saisen-hatsumode/).
+
 ### 3. Prier (deux révérences, deux battements de mains, une révérence)
 
 Les étapes publiées sur le site officiel de l'Ise Jingu sont les suivantes :

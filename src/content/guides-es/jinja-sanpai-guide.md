@@ -199,6 +199,8 @@ Depende del santuario. Por ejemplo, el Santuario de Ise (Jingu) recibe visitas d
 
 Según la base de datos de la Agencia de Turismo de Japón (explicación del Meiji Jingu), no hay una cantidad recomendada para la ofrenda. Lo importante es rezar de todo corazón.
 
+Sobre cantidades y números de la suerte, vea [cuánto se ofrece en el hatsumode](/es/guides/saisen-hatsumode/).
+
 ### Si me equivoco en la etiqueta, ¿es una falta de respeto?
 
 La etiqueta detallada puede variar según el santuario. Hay santuarios, como el Izumo Taisha, con un número distinto de palmadas. Lo importante es rezar con respeto y gratitud. Si tiene dudas, siga las indicaciones del propio santuario.

@@ -199,6 +199,8 @@ Cela varie selon les sanctuaires. Par exemple, l’Ise Jingu accueille les visit
 
 D’après la base de données de l’Agence du tourisme du Japon (explication du Meiji Jingu), il n’existe pas de montant recommandé pour le saisen. L’essentiel est de prier de tout son cœur.
 
+Sur les montants et les chiffres porte-bonheur, voir [combien offrir au hatsumode](/fr/guides/saisen-hatsumode/).
+
 ### Est-ce impoli de se tromper dans les gestes ?
 
 Les usages précis peuvent différer d’un sanctuaire à l’autre. Certains sanctuaires, comme l’Izumo Taisha, ont un nombre de battements de mains différent. L’essentiel est de prier avec respect et gratitude. En cas de doute, suivez les indications du sanctuaire.

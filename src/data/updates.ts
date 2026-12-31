@@ -44,6 +44,19 @@ export interface UpdateEntry {
 export const updates: UpdateEntry[] = [
   {
     date: '2026-12-31',
+    category: 'guide',
+    note: {
+      ja: '特集記事「初詣のお賽銭はいくら？」を公開しました（金額の決まり・みんなの相場・語呂合わせ）',
+      en: 'New guide: how much to offer at hatsumode (amounts, surveys and lucky numbers)',
+      zh: '新增專題文章「初詣的賽錢要投多少？」（金額規定、行情與吉利諧音）',
+      es: 'Nuevo artículo: cuánto se ofrece en el hatsumode (cantidades, encuestas y números de la suerte)',
+      fr: 'Nouvel article : combien offrir au hatsumode (montants, sondages et chiffres porte-bonheur)',
+      ko: '새 특집 기사: 하쓰모데 사이센은 얼마? (금액 규정·시세·말놀이)',
+      href: '/guides/saisen-hatsumode/',
+    },
+  },
+  {
+    date: '2026-12-31',
     category: 'other',
     note: {
       ja: '京都の神社を半日で巡る参拝コース（東山・岡崎）と、5社の「参拝早見欄」を公開しました',
@@ -179,19 +192,6 @@ export const updates: UpdateEntry[] = [
       fr: 'Publication d’un nouvel article à la une : « Parcours goshuin : 4 sanctuaires à Kuramae, Asakusa et Imado »',
       ko: '새로운 특집 기사 "고슈인 순례 코스｜구라마에・아사쿠사・이마도의 신사 4곳"을 공개했습니다',
       href: '/guides/goshuin-course-asakusa/',
-    },
-  },
-  {
-    date: '2026-12-03',
-    category: 'guide',
-    note: {
-      ja: '特集記事「合格祈願の神社11選｜受験・資格試験で参拝したい神社」を公開しました',
-      en: 'Published a new featured guide: "11 Shrines for Exam Success: Where to Pray Before an Entrance or Certification Exam"',
-      zh: '發布了新的精選文章「合格祈願神社11選｜考試・資格測驗前想參拜的神社」',
-      es: 'Publicamos un nuevo artículo destacado: "11 santuarios para pedir éxito en los exámenes"',
-      fr: 'Publication d’un nouvel article à la une : « 11 sanctuaires pour réussir ses examens »',
-      ko: '새로운 특집 기사 "합격 기원 신사 11선｜입시・자격시험 전에 참배하고 싶은 신사"를 공개했습니다',
-      href: '/guides/goukaku-kigan-jinja/',
     },
   },
   {
