@@ -61,6 +61,8 @@ Por el contrario, algunos evitan los 10 yenes («vínculo lejano»), los 65 («n
 
 Son dichos populares, no normas de los santuarios. No hay por qué preocuparse si ofrece 10 o 500 yenes.
 
+<!-- ad -->
+
 ## ¿Cuánto dan algunos personajes conocidos?
 
 ### Tsuneyasu Takeda (escritor)

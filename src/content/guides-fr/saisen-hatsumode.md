@@ -61,6 +61,8 @@ Certains choisissent le montant d’après sa sonorité en japonais.
 
 Ce sont des dictons populaires, et non des règles des sanctuaires. Inutile de vous inquiéter si vous offrez 10 ou 500 yens.
 
+<!-- ad -->
+
 ## Combien donnent quelques personnalités ?
 
 ### Tsuneyasu Takeda (écrivain)

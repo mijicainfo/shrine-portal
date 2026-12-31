@@ -61,6 +61,8 @@ shareImage: "/images/guides/saisen/saisen-hatsumode-og.jpg"
 
 這些都是民間流傳的諧音，並不是神社的規定。投10日圓或500日圓，也不必介意。
 
+<!-- ad -->
+
 ## 名人投多少？
 
 ### 竹田恒泰（作家）

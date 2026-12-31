@@ -21,13 +21,15 @@ export function adsensePrivacyDateLabel(locale: string): string {
   return new Date(`${adsensePrivacyDate}T00:00:00Z`).toLocaleDateString(locale, { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
 }
 
-export type AdPlacement = 'shrine-mid' | 'shrine-end' | 'guide-end' | 'history-end';
+export type AdPlacement = 'shrine-mid' | 'shrine-end' | 'guide-end' | 'guide-mid' | 'history-end';
 
 /** 枠ごとの広告ユニット（data-ad-slot）。空文字の枠は出力されない。 */
 export const adsenseSlots: Record<AdPlacement, string> = {
   'shrine-mid': '7463571242',
   'shrine-end': '8220662875',
   'guide-end': '9371761319',
+  // 特集記事の本文の途中（本文に <!-- ad --> を書いた記事だけ）。広告ユニットは記事末と同じ
+  'guide-mid': '9371761319',
   // 日本の歴史の章末。専用の広告ユニットを作るまでは特集記事と同じものを使う
   'history-end': '9371761319',
 };

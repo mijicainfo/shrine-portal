@@ -61,6 +61,8 @@ On the other hand, some avoid 10 yen (a "distant connection"), 65 yen ("no decen
 
 These are folk sayings, not shrine rules. There is no need to worry if you offer 10 yen or 500 yen.
 
+<!-- ad -->
+
 ## What do some well-known people give?
 
 ### Tsuneyasu Takeda (author)
