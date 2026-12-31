@@ -2,7 +2,12 @@
 title: "Combien offrir au hatsumode ? Montants, sondages et chiffres porte-bonheur du saisen"
 description: "Aucun montant n’est fixé pour l’offrande d’argent (saisen) dans un sanctuaire japonais. Ce que dit l’Association des sanctuaires, ce que donnent les Japonais, les jeux de mots porte-bonheur, ce que donnent des personnalités et la manière d’offrir."
 publishDate: 2026-12-31
+shareImage: "/images/guides/saisen/saisen-hatsumode-og.jpg"
 ---
+
+<figure class="not-prose mb-8">
+<img src="/images/guides/saisen/saisen-hatsumode.jpg" alt="Illustration d’une mère et son enfant déposant doucement des pièces dans le coffre à offrandes d’un sanctuaire au Nouvel An" width="1200" height="675" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25" />
+</figure>
 
 ## En bref : aucun montant n’est fixé
 

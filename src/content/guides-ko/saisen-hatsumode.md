@@ -2,7 +2,12 @@
 title: "하쓰모데 사이센은 얼마? 금액 규정과 일본인의 시세, 행운의 말놀이"
 description: "하쓰모데 때 넣는 사이센(賽銭)에는 정해진 금액이 없습니다. 신사본청의 안내, 설문으로 본 일본인의 금액, '인연' 같은 말놀이, 유명인 이야기, 넣는 방법과 자주 묻는 질문을 정리했습니다."
 publishDate: 2026-12-31
+shareImage: "/images/guides/saisen/saisen-hatsumode-og.jpg"
 ---
+
+<figure class="not-prose mb-8">
+<img src="/images/guides/saisen/saisen-hatsumode.jpg" alt="새해 신사에서 엄마와 아이가 사이센함에 동전을 살며시 넣는 일러스트" width="1200" height="675" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25" />
+</figure>
 
 ## 결론: 정해진 금액은 없습니다
 

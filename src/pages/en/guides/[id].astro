@@ -42,7 +42,7 @@ const structuredData = buildItemListStructuredData(
 );
 ---
 
-<Layout title={data.title} description={data.description}>
+<Layout title={data.title} description={data.description} image={data.shareImage}>
   <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />
 
   <section class="bg-shrine-indigo-dark py-14 text-shrine-paper">

@@ -114,6 +114,8 @@ const guideSchema = z.object({
   title: z.string(),
   description: z.string(),
   publishDate: z.coerce.date(),
+  // リンクを貼ったときに出る絵（1200×630、/images/… のパス）。指定がなければサイト共通の絵。
+  shareImage: z.string().optional(),
   // Optional: "top N shrines" guides list entries here (rendered as a numbered
   // shrine list above the body). A guide with no shrine list (e.g. a how-to /
   // shopping article) omits this and puts everything in the markdown body.

@@ -2,7 +2,12 @@
 title: "初詣のお賽銭はいくら？ 金額の決まり・みんなの相場・縁起のよい語呂"
 description: "初詣のお賽銭に、決まった金額はありません。神社本庁の案内、アンケートに見るみんなの金額、「ご縁」などの語呂合わせ、著名人の話、納め方とよくある疑問をまとめました。"
 publishDate: 2026-12-31
+shareImage: "/images/guides/saisen/saisen-hatsumode-og.jpg"
 ---
+
+<figure class="not-prose mb-8">
+<img src="/images/guides/saisen/saisen-hatsumode.jpg" alt="お正月の神社で、親子がお賽銭箱に小銭をそっと入れているイラスト" width="1200" height="675" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25" />
+</figure>
 
 ## 結論：決まった金額はありません
 

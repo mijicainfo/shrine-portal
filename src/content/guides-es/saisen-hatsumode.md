@@ -2,7 +2,12 @@
 title: "¿Cuánto se ofrece en el hatsumode? Cantidades, encuestas y números de la suerte del saisen"
 description: "No hay una cantidad fijada para la ofrenda de dinero (saisen) en un santuario japonés. Lo que dice la Asociación de Santuarios, cuánto da la gente en Japón, los juegos de palabras de la suerte, lo que dan algunos famosos y cómo hacer la ofrenda."
 publishDate: 2026-12-31
+shareImage: "/images/guides/saisen/saisen-hatsumode-og.jpg"
 ---
+
+<figure class="not-prose mb-8">
+<img src="/images/guides/saisen/saisen-hatsumode.jpg" alt="Ilustración de una madre y un niño depositando monedas con suavidad en la caja de ofrendas de un santuario en Año Nuevo" width="1200" height="675" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25" />
+</figure>
 
 ## En resumen: no hay una cantidad fijada
 

@@ -2,7 +2,12 @@
 title: "How Much Should You Offer at Hatsumode? Saisen Amounts, Surveys and Lucky Numbers"
 description: "There is no set amount for the money offering (saisen) at a Japanese shrine. See what the Association of Shinto Shrines says, what people in Japan give, the lucky wordplay, what some well-known people give, and how to make the offering."
 publishDate: 2026-12-31
+shareImage: "/images/guides/saisen/saisen-hatsumode-og.jpg"
 ---
+
+<figure class="not-prose mb-8">
+<img src="/images/guides/saisen/saisen-hatsumode.jpg" alt="Illustration of a mother and child gently putting coins into a shrine offering box at New Year" width="1200" height="675" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25" />
+</figure>
 
 ## The short answer: there is no set amount
 

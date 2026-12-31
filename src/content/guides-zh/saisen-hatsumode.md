@@ -2,7 +2,12 @@
 title: "初詣的賽錢要投多少？金額規定、日本人的行情與吉利諧音"
 description: "初詣的賽錢沒有規定金額。整理神社本廳的說明、問卷中日本人投的金額、「緣分」等諧音講究、名人的做法，以及投賽錢的方式與常見問題。"
 publishDate: 2026-12-31
+shareImage: "/images/guides/saisen/saisen-hatsumode-og.jpg"
 ---
+
+<figure class="not-prose mb-8">
+<img src="/images/guides/saisen/saisen-hatsumode.jpg" alt="新年的神社裡，母子把硬幣輕輕放入賽錢箱的插圖" width="1200" height="675" decoding="async" class="w-full rounded-2xl border border-shrine-gold/25" />
+</figure>
 
 ## 結論：沒有規定金額
 
