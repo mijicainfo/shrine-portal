@@ -1,0 +1,98 @@
+---
+// 本文の「中段」に広告を1枠入れる（全ページ共通）。
+// 置き場所はページを表示した高さで決めるので、ブラウザ側で選んで差し込む。
+// すでに本文の途中に広告（data-ad-mid）があるページには入れない。
+// ルール: 最初の画面には出さない／提携リンクのすぐそばに置かない／見出しと本文の間を割らない。
+import AdSlot from './AdSlot.astro';
+import { adsenseEnabled, adsenseSlots } from '../data/adsense';
+
+const show = adsenseEnabled && !!adsenseSlots['page-mid'];
+---
+
+{show && (
+  <template id="mid-ad-template">
+    <AdSlot placement="page-mid" deferred />
+  </template>
+)}
+{show && (
+  <script is:inline>
+    (function () {
+      function place() {
+        var tpl = document.getElementById('mid-ad-template');
+        var main = document.querySelector('main');
+        if (!tpl || !main || main.querySelector('[data-ad-mid]')) return;
+
+        var view = window.innerHeight;
+        var yOf = function (el) { return el.getBoundingClientRect().top + window.scrollY; };
+        var start = yOf(main);
+        var height = main.offsetHeight;
+        var middle = start + height / 2;
+        var lowest = Math.max(view * 1.2, 900); // これより上は「最初の画面」とみなす
+        var highest = start + height - 300; // ページの一番下には置かない
+
+        var nearAffiliate = Array.prototype.map.call(
+          main.querySelectorAll('a[rel~="sponsored"], a[href*="affiliate"], a[href*="afl.rakuten"], a[href*="amazon.co.jp"], a[href*="trip.com"], a[href*="klook.com"], .trip-banner-box, .trip-wide-box'),
+          function (a) { var r = a.getBoundingClientRect(); return r.height ? [r.top + window.scrollY - 250, r.bottom + window.scrollY + 250] : null; }
+        ).filter(Boolean);
+        var otherAds = Array.prototype.map.call(main.querySelectorAll('.ad-slot'), yOf);
+
+        var best = null;
+        var SKIP = /^(TABLE|FIGURE|FORM|NAV|ASIDE|DETAILS|SVG|IFRAME|SCRIPT|STYLE|TEMPLATE|A|BUTTON|P|H[1-6]|DL|SELECT)$/i;
+
+        function walk(parent, depth) {
+          var style = getComputedStyle(parent);
+          var grid = style.display.indexOf('grid') >= 0;
+          var flex = style.display.indexOf('flex') >= 0;
+          if (/^(UL|OL)$/.test(parent.tagName) && style.listStyleType !== 'none') return; // 箇条書きの途中は割らない
+          var kids = Array.prototype.filter.call(parent.children, function (el) { return el.offsetHeight > 0; });
+          var oneColumn = kids.every(function (el) { return el.offsetWidth > parent.clientWidth * 0.9; });
+          var cards = grid && kids.length >= 8; // カードが並ぶ格子は、行の切れ目で区切る
+          var sideBySide = !oneColumn && !cards && (grid || (flex && style.flexDirection.indexOf('column') < 0));
+          if (sideBySide) {
+            // 本文と横の欄が並ぶ形は、割らずに本文の列の中を探す
+            kids.forEach(function (el) {
+              if (depth < 6 && el.offsetWidth > parent.clientWidth * 0.55) walk(el, depth + 1);
+            });
+            return;
+          }
+          var list = /^(UL|OL)$/.test(parent.tagName);
+          kids.forEach(function (el, i) {
+            var y = yOf(el);
+            var prev = kids[i - 1];
+            if (prev && y >= lowest && y <= highest) {
+              var newRow = yOf(prev) + 4 < y;
+              var afterHeading = /^H[1-6]$/.test(prev.tagName);
+              var blocked = nearAffiliate.some(function (r) { return y > r[0] && y < r[1]; }) ||
+                otherAds.some(function (a) { return Math.abs(a - y) < 700; });
+              if (newRow && !afterHeading && !blocked) {
+                // 見出しや節の切れ目を優先する
+                var score = Math.abs(y - middle) - (/^(H2|H3|SECTION|ARTICLE)$/.test(el.tagName) ? 250 : 0);
+                if (!best || score < best.score) best = { score: score, el: el, parent: parent, grid: grid, list: list };
+              }
+            }
+            if (depth < 6 && !SKIP.test(el.tagName) && !el.classList.contains('ad-slot') && el.offsetHeight > view * 0.7) {
+              walk(el, depth + 1);
+            }
+          });
+        }
+        walk(main, 0);
+        if (!best) return;
+
+        var ad = tpl.content.firstElementChild.cloneNode(true);
+        var box = ad;
+        if (best.list) { box = document.createElement('li'); box.style.listStyle = 'none'; box.appendChild(ad); }
+        ad.classList.add('not-prose');
+        ad.style.width = '100%';
+        ad.style.maxWidth = '56rem';
+        ad.style.marginLeft = 'auto';
+        ad.style.marginRight = 'auto';
+        if (best.parent === main || best.parent.parentElement === main) ad.style.paddingLeft = ad.style.paddingRight = '1rem';
+        if (best.grid) box.style.gridColumn = '1 / -1';
+        best.parent.insertBefore(box, best.el);
+        (window.adsbygoogle = window.adsbygoogle || []).push({});
+      }
+      if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', place);
+      else place();
+    })();
+  </script>
+)}

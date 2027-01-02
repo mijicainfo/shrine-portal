@@ -5,6 +5,7 @@ import Footer from '../components/Footer.astro';
 import CalendarStrip from '../components/CalendarStrip.astro';
 import { gaMeasurementId } from '../data/analytics';
 import { adsenseClient, adsenseEnabled } from '../data/adsense';
+import MidPageAd from '../components/MidPageAd.astro';
 import { availableLangs } from '../lib/content';
 
 interface Props {
@@ -57,6 +58,8 @@ const { title, description = defaultDescription[lang], image = '/og-image.png', 
 const fullTitle = title.includes('The Pantheon') ? title : `${title}${titleSeparator[lang]}${titleSuffix[lang]}`;
 const canonicalUrl = new URL(Astro.url.pathname, Astro.site).toString();
 const ogImageUrl = new URL(image, Astro.site).toString();
+// 中段の広告は、本文のないページ（404・お問い合わせ・プライバシー・マイページ）には入れない
+const midAd = !noindex && !/\/(contact|privacy|mypage|404)(\/|$)/.test(Astro.url.pathname);
 
 // Every page exists under the same path in all 6 locales (ja lives at the
 // root path with no prefix; see astro.config.mjs i18n.routing). Strip
@@ -152,6 +155,7 @@ const showCalendarStrip = basePath !== '/' && !basePath.startsWith('/calendar/')
       <slot />
     </main>
     <Footer />
+    {midAd && <MidPageAd />}
     <script src="../scripts/interactions.ts"></script>
   </body>
 </html>
