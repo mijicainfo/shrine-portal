@@ -83,11 +83,11 @@ const allDeities = [...new Set(shrines.flatMap((s) => s.data.deities ?? []))].so
           御朱印ありの神社のみ
         </label>
 
-        <label class="flex items-center gap-2 text-sm text-shrine-ink">
-          <span>ご祭神:</span>
+        <label class="flex w-full min-w-0 items-center gap-2 text-sm text-shrine-ink sm:w-auto">
+          <span class="shrink-0">ご祭神:</span>
           <select
             id="deity-select"
-            class="rounded-full border border-shrine-gold/40 px-3 py-1.5 text-sm text-shrine-ink focus:outline-none focus:ring-2 focus:ring-shrine-vermillion"
+            class="min-w-0 flex-1 sm:max-w-md rounded-full border border-shrine-gold/40 px-3 py-1.5 text-sm text-shrine-ink focus:outline-none focus:ring-2 focus:ring-shrine-vermillion"
           >
             <option value="">すべて</option>
             {allDeities.map((deity) => (
